@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "webflow-pd": {
+      "type": "http",
+      "url": "https://mcp.webflow.com/mcp"
+    },
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@1.10.1",
+        "--categoryExtensions",
+        "--userDataDir=D:\\Projects\\Clients\\pd\\.chrome-profile",
+        "--viewport=1440x900"
+      ],
+      "env": {}
+    }
+  }
+}

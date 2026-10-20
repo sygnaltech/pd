@@ -1,0 +1,31 @@
+---
+id: 1sGkXY4RBbmnfZurcxmCWN
+version: 2
+---
+
+<p></p>
+
+<p></p>
+
+<p></p>
+
+<p></p>
+
+<p></p>
+
+8 clinics, all live (none draft or archived) — from the fetch earlier in this session:
+
+| Name | Slug | Full name | Featured | Colour |
+| --- | --- | --- | --- | --- |
+| A&E Urgent Care Clinic | `urgent-care` | A&E Urgent Care | ✓ | `#d84343` |
+| Cosmetic Skin Clinic | `cosmetic-clinic` | Cosmetic Skin Clinic | ✓ | `#9b59b6` |
+| General Health Clinic | `general` | General Health | ✓ | `#3498db` |
+| Immigration Clinic | `immigration` | Immigration Clinic | ✓ | `#e8a723` |
+| Sexual Health Clinic | `sexual-health` | Sexual Health | ✓ | `#ff66b2` |
+| Skin Health Clinic | `skin` | Skin Health Clinic | ✓ | `#e0a076` |
+| Wellness & Mental Health Clinic | `wellness` | Wellness & Mental Health | ✓ | `#4caf50` |
+| Corporate Health Clinic | `corporate-health-clinic` | Corporate Health | ✗ | — |
+
+Corporate Health is the only one not featured, and the only one with no colour set.
+
+Two things I noticed while building the page that are worth flagging:

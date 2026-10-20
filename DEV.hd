@@ -1,0 +1,67 @@
+---
+id: 4pvnfh5cIIXTE98qrgyylM
+version: 2
+---
+
+<p></p>
+
+-   **A. Skin Consultation** — nothing named like a skin consultation. The only "consultation" items are PrEP and TeleHealth, both unrelated.
+
+-   **C. Surgical Procedure (mole / lesion / warts / skin tags)** — no distinct item. The closest is `skin-surgery`, but I've used that for B since its name leads with "Skin Checks". Note that item's name covers *both* B and C ("Skin Checks **& Mole Removal**"), so these two rows currently collapse onto one record.
+
+-   **D. Punch Biopsy** — no item contains "biopsy" anywhere in the collection.
+
+-   **G. Cryotherapy** — no item contains "cryo" anywhere.
+
+
+
+Here's the audit. I searched name, slug, and full-name across all 73 service records, drafts included.
+
+## Already have a service page (12 pages covering 15 rows)
+
+| Row | Existing page | Slug | Note |
+| --- | --- | --- | --- |
+| C. Resurfx | ResurFX Laser ( Fraxel ) | `resurfx-laser` |  |
+| D. Trilift Muscle Stimulation | triLift Facelift Treatments | `trilift` |  |
+| D. Endolift | EndoliftX® Advanced Non-Surgical Face & Body Lifting | `endolift` |  |
+| E. Ultraformer — Face | Ultraformer MPT | `ultraformer-mpt` | ⚠ one page for all 3 |
+| E. Ultraformer — Body | *(same page)* | `ultraformer-mpt` |  |
+| E. Ultraformer — Skin Booster | *(same page)* | `ultraformer-mpt` |  |
+| F. Dysport / Xeomin | Anti-Wrinkle Treatment Benefits | `anti-wrinkle` | ⚠ **DRAFT** |
+| F. HA Filler | Dermal Filler Treatment | `dermal-filler` |  |
+| F. Profhilo | Profhilo® Face & Body Treatment | `profhilo` | ⚠ plus a 2nd page, `profhilo-structura` |
+| F. Radiesse | Radiesse Dermal Fillers | `radiesse` |  |
+| F. Jalupro | Jalupro | `jalupro` |  |
+| F. Alidya | Alidya | `alidya` |  |
+| F. Aqualix | Aqualyx | `aqualyx` | spelling differs — CMS uses the brand spelling "Aqualyx" |
+| F. Bacio | Skinfill Bacio | `skinfill-bacio` |  |
+| F. HarmonyCa | HArmonyCa | `harmonyca` |  |
+
+## No page exists (14 rows)
+
+-   **A. Medical Peels — all four:** Crystal Peel, TCA Peel, Mela Peel, Intimate Peel
+
+-   **B. Microneedling — all three:** Skin Pen, RF Microneedling, Exomide / PDRN Serum
+
+-   **C. Laser — three of four:** Acupulse, IPL, Photofractional
+
+-   **F. Injectables — four:** Sculptra, Belkyra, Hyperhidrosis, Jaw Clenching / Masseter Sculpting
+
+## Your hunch is right — they are using category-level pages
+
+All 22 reassigned, verified — and the body content survived (merge, not replace), so no descriptions were lost.
+
+| Category | Services now assigned |
+| --- | --- |
+| **A. Medical Peels** | Medical Skin Peels |
+| **B. Microneedling** | *(none — no microneedling service exists)* |
+| **C. Laser** | ResurFX Laser (Fraxel) |
+| **D. Lifting** | EndoliftX, triLift |
+| **E. Sculpting** | Ultraformer MPT |
+| **F. Injectables** | Profhilo, Profhilo Structura, Radiesse, Dermal Filler, Aqualyx, Alidya, HarmonyCa, Jalupro, Skinfill Bacio, Rejuran, Sunekos Face/Body/Cell, Peptaxel, Rich PL, Anti-Wrinkle *(draft)*, Anti-Wrinkle Copy *(draft)* |
+
+**Two left untouched deliberately** — neither fits your A–F headings and I wasn't willing to guess:
+
+-   **Radiofrequency Surgitron** (`surgitron`) — an RF surgical device for lesion removal. Reads more like skin surgery than a cosmetic category. Still on "Skin & Cosmetic Services".
+
+-   **Nail Restoration Laser Therapy** (`laser-nail-restoration`) — sits on the Cosmetic clinic but its category is deliberately **General Medical**, and it treats fungal nail infection. It's laser-based, so C is arguable, but moving it would change its medical framing.

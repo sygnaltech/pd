@@ -4,3 +4,6 @@ node_modules
 
 dist/
 
+
+# Chrome DevTools MCP browser profile (machine-local)
+.chrome-profile/
