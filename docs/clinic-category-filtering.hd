@@ -1,0 +1,112 @@
+---
+id: 2aLVHmJaOHPtjC58vkTgiY
+title: "Clinic Category Filtering"
+version: 2
+date: 2026-10-20
+---
+
+# Clinic Category Filtering
+
+Client-side show/hide filtering of service cards on clinic pages, driven entirely by HTML attributes. A row of filter buttons sits above a Collection List of service cards; clicking a button shows the cards whose category matches and hides the rest.
+
+Implemented in [`src/filter.ts`](../src/filter.ts), wired up by [`src/page/clinic.ts`](../src/page/clinic.ts), which is routed from `/clinics/*` in [`src/routes.ts`](../src/routes.ts).
+
+## Attribute contract
+
+The feature is configured purely in Webflow via custom attributes. No classes or IDs are involved, so the markup and styling can change freely.
+
+### Buttons
+
+| Attribute | Purpose |
+| --- | --- |
+| `filter-to-set` | Names the filter set this button belongs to. Must match the cards' `filter-set`. |
+| `filter-to-group` | The group value to show. **Blank means show everything** in the set — this is the "All" button. |
+| `filter-to-current` | Written by the script. `true` on the active button, `""` on the others. |
+
+### Cards
+
+| Attribute | Purpose |
+| --- | --- |
+| `filter-set` | Which filter set this card belongs to. |
+| `filter-group` | The card's group value. Must be drawn from the same vocabulary as the buttons' `filter-to-group`. |
+
+> [!IMPORTANT]
+> `filter-group` on the card must bind to the **category's slug**, not the service's own slug. Binding it to the service slug is silent — every button simply yields zero cards, because no service slug can ever equal a category slug.
+
+## Behaviour
+
+1. On click, the button's `filter-to-set` and `filter-to-group` are read.
+2. Every button sharing that set has `filter-to-current` cleared to `""`; the clicked button gets `"true"`.
+3. Every card sharing that set is shown if the button's group is blank, or if the card's `filter-group` equals it. All others are hidden.
+4. On page load, whichever button is already marked `filter-to-current` in the markup has its filter applied, so the initial render matches the highlighted tab.
+
+Values are trimmed and lower-cased before comparison, so casing and stray whitespace in the CMS won't break a match.
+
+### Sets allow multiple filters per page
+
+All comparisons are scoped to the set, so two independent filter rows can coexist on one page without interfering. A button never touches cards — or other buttons — outside its own set.
+
+### Collection List wrappers
+
+Webflow wraps each Collection List card in `<div role="listitem" class="collection-item w-dyn-item">`. Hiding only the inner card leaves that wrapper occupying its grid or flex slot, producing gaps in the layout.
+
+So when a card is hidden, the script walks up one level: if the card's immediate parent carries `role="listitem"`, the **parent** is hidden instead of the card. Cards without such a parent are hidden directly.
+
+## Selected-state styling
+
+The script only manages the `filter-to-current` attribute; the appearance of the selected button is pure CSS, added as custom code on the page:
+
+```css
+/* Selected state - attribute present and not empty */
+.div-2[filter-to-current]:not([filter-to-current=""]) .div {
+  background-color: #0B5A94;
+  border-color: #0B5A94;
+  color: #ffffff;
+}
+
+/* Keep the border blue on hover so it doesn't revert to the unselected accent */
+.div-2[filter-to-current]:not([filter-to-current=""]) .div:hover {
+  border-color: #0B5A94;
+}
+```
+
+The `:not([filter-to-current=""])` test is what makes a blank value fall through to the unselected styling, so only a non-blank value triggers the override.
+
+The button icons are inline SVGs using `stroke="currentColor"`, so they inherit the chip's `color` and turn white in the selected state with no extra rule.
+
+## Cosmetic clinic
+
+The first page using this is `/clinics/cosmetic-clinic`, with `filter-set="service-category"` and seven buttons: All, Injectables, Sculpting, Lifting, Laser, Microneedling, Medical Peels.
+
+Verified counts against the live dev site, with `filter-group` correctly bound to the category slug:
+
+| Tab | Cards shown |
+| --- | --- |
+| All | 22 |
+| Injectables | 15 |
+| Sculpting | 1 |
+| Lifting | 2 |
+| Laser | 1 |
+| Microneedling | 0 |
+| Medical Peels | 1 |
+
+> [!NOTE]
+> Two of the 22 cards resolve to categories that have no button — Nail Restoration Laser Therapy sits under *General Medical Care*, and Radiofrequency Surgitron under *Skin & Cosmetic Services*. Both appear only under **All**. Microneedling shows zero because no microneedling service exists in the CMS yet.
+
+## Adding the filter to another clinic page
+
+No code change is needed — the page is already routed through `ClinicPage`.
+
+1. Add the filter buttons, each with `filter-to-set` (a name shared across the row) and `filter-to-group` (the category slug). Include one button with a blank `filter-to-group` for "All", and set `filter-to-current="true"` on it.
+2. On the card inside the Collection List, add `filter-set` matching the buttons, and bind `filter-group` to the category's slug.
+3. Add the selected-state CSS to the page if the buttons use different classes.
+
+## Troubleshooting
+
+| Symptom | Cause |
+| --- | --- |
+| Every tab shows zero cards, All shows all | `filter-group` bound to the service slug instead of the category slug. |
+| Nothing responds to clicks | `filter-to-set` on the buttons doesn't match `filter-set` on the cards. |
+| Gaps appear where hidden cards were | The card's parent isn't `role="listitem"` — check the card attributes sit on the element directly inside the Collection Item. |
+| A tab always shows every card | That button's `filter-to-group` is blank; only the All button should be. |
+| Selected styling never appears | The CSS is still targeting the old `current` attribute rather than `filter-to-current`. |
