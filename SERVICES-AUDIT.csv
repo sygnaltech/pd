@@ -1,0 +1,90 @@
+﻿Medical Services
+Clinic,Category,Service,Slug
+General Health,General Medical Care,🟢 General Medical Care Central Auckland,general-medical-conditions
+A&E Urgent Care,Accident & Urgent Care,🟢 Accident & Urgent Care,accident-emergency
+Sexual Health,Sexual Health,🟢 STI Checks & Treatment,sexual-health
+Sexual Health,Sexual Health,🟢 PrEP (Pre-Exposure Prophylaxis) Consultations - HIV Prevention,prep
+General Health,General Medical Care,🟢 Virtual TeleHealth Service - Telehealth Appointments,virtual-health-consult
+Wellness & Mental Health,Well-Person Checks,🟢 Well Person Check,well-person
+General Health,More,🟢 Commercial & Private Driver Licensing,driver-licensing
+General Health,General Medical Care,🟢 Travel Vaccination,travel-vaccination
+Immigration,General Medical Care,🟢 New Zealand Immigration Medicals,immigration-medicals
+Immigration,General Medical Care,🟢 Emigration Medicals,emigration-medicals
+
+Skin Services
+Clinic,Category,Service,Slug
+Skin Health,Skin & Cosmetic Services,🟢 Skin Consultation,skin-consultation
+Skin Health,Skin & Cosmetic Services,🟢 Skin Checks & Mole Removal,skin-surgery
+Skin Health,Skin & Cosmetic Services,🟢 Surgical Procedure (Removal of Mole / Lesion / Warts / Skin Tags),surgical-procedure
+Skin Health,Skin & Cosmetic Services,🟢 Punch Biopsy,punch-biopsy
+Skin Health,Skin & Cosmetic Services,🟢 Keloid Scar Surgery,keloid-scar-treatment-surgery
+Skin Health,Skin & Cosmetic Services,🟢 Keloid Scar Treatment Injection,keloid-scar-treatment
+Skin Health,Skin & Cosmetic Services,🟢 Cryotherapy,cryotherapy
+Skin Health,Skin & Cosmetic Services,🟢 Ingrown Toenail Surgical Treatment,ingrown-toenail-surgery
+
+Cosmetic Services
+Clinic,Category,Service,Slug
+Cosmetic Skin,Medical Peels,🟡 Medical Skin Peels,medical-skin-peels
+Cosmetic Skin,Medical Peels,🔴 Crystal Peel,—
+Cosmetic Skin,Medical Peels,🔴 TCA Peel,—
+Cosmetic Skin,Medical Peels,🔴 Mela Peel,—
+Cosmetic Skin,Medical Peels,🔴 Intimate Peel,—
+Cosmetic Skin,Microneedling,🔴 Microneedling,—
+Cosmetic Skin,Laser,🟢 ResurFX Laser ( Fraxel ),resurfx-laser
+Cosmetic Skin,Laser,🔴 Acupulse,—
+Cosmetic Skin,Laser,🔴 IPL,—
+Cosmetic Skin,Laser,🔴 Photofractional,—
+Cosmetic Skin,Lifting,🟢 triLift Facelift Treatments - Facelift Surgery without Surgery,trilift
+Cosmetic Skin,Lifting,🟢 EndoliftX® Advanced Non-Surgical Face & Body Lifting,endolift
+Cosmetic Skin,Sculpting,🟢 Ultraformer MPT,ultraformer-mpt
+Cosmetic Skin,Injectables,🔴 Dysport / Xeomin,—
+Cosmetic Skin,Injectables,🟢 Dermal Filler Treatment,dermal-filler
+Cosmetic Skin,Injectables,🟢 Profhilo® Face & Body Treatment - Cosmetic Injectables,profhilo
+Cosmetic Skin,Injectables,🔴 Sculptra,—
+Cosmetic Skin,Injectables,🟢 Radiesse Dermal Fillers,radiesse
+Cosmetic Skin,Injectables,🔴 Belkyra,—
+Cosmetic Skin,Injectables,🟢 Jalupro,jalupro
+Cosmetic Skin,Injectables,🟢 Alidya,alidya
+Cosmetic Skin,Injectables,🟢 Aqualyx,aqualyx
+Cosmetic Skin,Injectables,🟢 Skinfill Bacio,skinfill-bacio
+Cosmetic Skin,Injectables,🟢 HArmonyCa,harmonyca
+Cosmetic Skin,Injectables,🔴 Hyperhidrosis,—
+Cosmetic Skin,Injectables,🔴 Jaw Clenching / Masseter Sculpting,—
+
+Others
+Clinic,Category,Service,Slug
+Wellness & Mental Health,More,🟢 Iron Infusion,iron-infusion
+—,—,🔴 Tetanus Vaccine,—
+General Health,General Medical Care,🟢 Flu Vaccination,flu-vaccination
+—,—,🔴 Whooping Cough Vaccine,—
+General Health,General Medical Care,🟢 Home & Hotel Visits,home-visits
+—,—,🔴 ECG,—
+—,—,🔴 Crutches / Moon Boots,—
+—,—,🔴 Repeat Script,—
+—,—,🔴 Laboratory Form Request,—
+General Health,More,🟢 Medical Certificates,medical-certificates
+—,—,🔴 Phlebotomy,—
+
+Remaining
+Clinic,Category,Service,Slug
+A&E Urgent Care,Accident & Urgent Care,🔵 Wound Care,wound-care
+Corporate Health,General Medical Care,🔵 Corporate Flu Immunisation,corporate-flu-immunisation
+Corporate Health,General Medical Care,🔵 Corporate Skin Checks,corporate-skin-checks
+Corporate Health,More,🔵 Corporate Wellness Screening,corporate-wellness
+Cosmetic Skin,General Medical Care,🔵 Nail Restoration Laser Therapy -  Fungal Nail Infections,laser-nail-restoration
+Cosmetic Skin,Injectables,🔵 Peptaxel,peptaxel
+Cosmetic Skin,Injectables,🔵 Profhilo® Structura Face & Body Treatment,profhilo-structura
+Cosmetic Skin,Injectables,🔵 Rejuran Skin Treatment,rejuran-skin-treatment
+Cosmetic Skin,Injectables,🔵 Rich PL,rich-pl
+Cosmetic Skin,Injectables,🔵 Sunekos® Body,sunekos-body
+Cosmetic Skin,Injectables,🔵 Sunekos® Cell,sunekos-cell
+Cosmetic Skin,Injectables,🔵 Sunekos® Face,sunekos-face
+Cosmetic Skin,Skin & Cosmetic Services,🔵 Radiofrequency Surgitron Treatment,surgitron
+General Health,Imaging Services,🔵 Ultrasound Services,ultrasound
+General Health,Imaging Services,🔵 X-Ray Services,x-ray
+General Health,Well-Person Checks,🔵 Women's Health,women
+Sexual Health,Sexual Health,🔵 Birth Control,birth-control
+Sexual Health,Skin & Cosmetic Services,🔵 Feminine Health,vaginal-rejuvenation
+Wellness & Mental Health,Psychological Counseling,🔵 Anxiety & Depression,anxiety-depression
+Wellness & Mental Health,Psychological Counseling,🔵 Psychological Health & Wellness,psych
+Wellness & Mental Health,Ultrasound Guided Injections,🔵 Ultrasound Guided Injections,ultrasound-guided-injections

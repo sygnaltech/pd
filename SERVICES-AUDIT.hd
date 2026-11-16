@@ -96,24 +96,24 @@ Generated from the live Webflow CMS on 2026-10-20.
 
 | Clinic | Category | Service | Slug |
 | --- | --- | --- | --- |
-| A&E Urgent Care | Accident & Urgent Care | Wound Care | `wound-care` |
-| Corporate Health | General Medical Care | Corporate Flu Immunisation | `corporate-flu-immunisation` |
-| Corporate Health | General Medical Care | Corporate Skin Checks | `corporate-skin-checks` |
-| Corporate Health | More | Corporate Wellness Screening | `corporate-wellness` |
-| Cosmetic Skin | General Medical Care | Nail Restoration Laser Therapy -  Fungal Nail Infections | `laser-nail-restoration` |
-| Cosmetic Skin | Injectables | Peptaxel | `peptaxel` |
-| Cosmetic Skin | Injectables | Profhilo® Structura Face & Body Treatment | `profhilo-structura` |
-| Cosmetic Skin | Injectables | Rejuran Skin Treatment | `rejuran-skin-treatment` |
-| Cosmetic Skin | Injectables | Rich PL | `rich-pl` |
-| Cosmetic Skin | Injectables | Sunekos® Body | `sunekos-body` |
-| Cosmetic Skin | Injectables | Sunekos® Cell | `sunekos-cell` |
-| Cosmetic Skin | Injectables | Sunekos® Face | `sunekos-face` |
-| Cosmetic Skin | Skin & Cosmetic Services | Radiofrequency Surgitron Treatment | `surgitron` |
-| General Health | Imaging Services | Ultrasound Services | `ultrasound` |
-| General Health | Imaging Services | X-Ray Services | `x-ray` |
-| General Health | Well-Person Checks | Women's Health | `women` |
-| Sexual Health | Sexual Health | Birth Control | `birth-control` |
-| Sexual Health | Skin & Cosmetic Services | Feminine Health | `vaginal-rejuvenation` |
-| Wellness & Mental Health | Psychological Counseling | Anxiety & Depression | `anxiety-depression` |
-| Wellness & Mental Health | Psychological Counseling | Psychological Health & Wellness | `psych` |
-| Wellness & Mental Health | Ultrasound Guided Injections | Ultrasound Guided Injections | `ultrasound-guided-injections` |
+| A&E Urgent Care | Accident & Urgent Care | 🔵 Wound Care | `wound-care` |
+| Corporate Health | General Medical Care | 🔵 Corporate Flu Immunisation | `corporate-flu-immunisation` |
+| Corporate Health | General Medical Care | 🔵 Corporate Skin Checks | `corporate-skin-checks` |
+| Corporate Health | More | 🔵 Corporate Wellness Screening | `corporate-wellness` |
+| Cosmetic Skin | General Medical Care | 🔵 Nail Restoration Laser Therapy -  Fungal Nail Infections | `laser-nail-restoration` |
+| Cosmetic Skin | Injectables | 🔵 Peptaxel | `peptaxel` |
+| Cosmetic Skin | Injectables | 🔵 Profhilo® Structura Face & Body Treatment | `profhilo-structura` |
+| Cosmetic Skin | Injectables | 🔵 Rejuran Skin Treatment | `rejuran-skin-treatment` |
+| Cosmetic Skin | Injectables | 🔵 Rich PL | `rich-pl` |
+| Cosmetic Skin | Injectables | 🔵 Sunekos® Body | `sunekos-body` |
+| Cosmetic Skin | Injectables | 🔵 Sunekos® Cell | `sunekos-cell` |
+| Cosmetic Skin | Injectables | 🔵 Sunekos® Face | `sunekos-face` |
+| Cosmetic Skin | Skin & Cosmetic Services | 🔵 Radiofrequency Surgitron Treatment | `surgitron` |
+| General Health | Imaging Services | 🔵 Ultrasound Services | `ultrasound` |
+| General Health | Imaging Services | 🔵 X-Ray Services | `x-ray` |
+| General Health | Well-Person Checks | 🔵 Women's Health | `women` |
+| Sexual Health | Sexual Health | 🔵 Birth Control | `birth-control` |
+| Sexual Health | Skin & Cosmetic Services | 🔵 Feminine Health | `vaginal-rejuvenation` |
+| Wellness & Mental Health | Psychological Counseling | 🔵 Anxiety & Depression | `anxiety-depression` |
+| Wellness & Mental Health | Psychological Counseling | 🔵 Psychological Health & Wellness | `psych` |
+| Wellness & Mental Health | Ultrasound Guided Injections | 🔵 Ultrasound Guided Injections | `ultrasound-guided-injections` |
