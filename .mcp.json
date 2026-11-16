@@ -15,6 +15,14 @@
         "--viewport=1440x900"
       ],
       "env": {}
+    },
+    "studio-pd": {
+      "type": "http",
+      "url": "https://studio.sygnal.com/mcp"
+    },
+    "sanity-pd": {
+      "type": "http",
+      "url": "https://mcp.sanity.io"
     }
   }
 }

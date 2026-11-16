@@ -1,6 +1,7 @@
 {
+    "source": "https://www.ponsonbydoctors.co.nz/",
 	"sanity": {
-	  "projectId": "",
+	  "projectId": "1imswpwr",
 	  "dataset": "production",
 	  "studioHost": "pd"      
 //	  "studioHost": "ponsonbydoctors"
@@ -16,3 +17,6 @@
 		}
 	}
 }
+
+
+

@@ -1,0 +1,5 @@
+[mcp_servers.studio-pd]
+url = "https://studio.sygnal.com/mcp"
+
+[mcp_servers.sanity-pd]
+url = "https://mcp.sanity.io"
