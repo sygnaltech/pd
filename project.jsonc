@@ -1,0 +1,18 @@
+{
+	"sanity": {
+	  "projectId": "",
+	  "dataset": "production",
+	  "studioHost": "pd"      
+//	  "studioHost": "ponsonbydoctors"
+	},
+	"cloudflare": {
+		"accountId": "9095ee3415dc7ee4e497da2a3c8d1992", // Sygnal 
+		"zone": "sygnal.cloud", 
+		"routes": [
+			"pd.sygnal.cloud"
+		], 
+		"worker": {
+			"name": "site-pd"
+		}
+	}
+}
