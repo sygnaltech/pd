@@ -27,7 +27,9 @@
  *                      Sanity `url`: the site's own values include root-relative
  *                      paths and `#fragment` targets, which `url` rejects.
  *   color              a hex string
- *   video              Webflow VideoLink -> the URL alone
+ *   video              Webflow VideoLink -> the URL plus the embed details Webflow
+ *                      resolved for it (player markup, size, poster). The
+ *                      lightbox on the service page is built from all of them.
  *   option             `extra.options` maps Webflow option id -> stored value
  *   ref | refs         `extra.to` names the target collection
  *

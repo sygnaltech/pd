@@ -1,0 +1,27 @@
+// LOCAL PREVIEW config:  npm run preview   (build, then `wrangler dev`)
+//
+// The same Worker and assets as wrangler.prod.jsonc, with nothing that reaches
+// an account: no account id, no routes. It exists so the built site can be run
+// through the real Workers runtime locally — which is the only way to exercise
+// /search, the one route that renders on request, before deploying.
+//
+// Keep `main`, `assets`, the module rule and the bindings in step with
+// wrangler.prod.jsonc; both are read from web/dist/server/wrangler.json, which
+// the build writes. See the header of the production file.
+{
+	"name": "site-pd-preview",
+	"compatibility_date": "2026-11-10",
+
+	"main": "./web/dist/server/entry.mjs",
+	"no_bundle": true,
+	"rules": [{ "type": "ESModule", "globs": ["**/*.js", "**/*.mjs"] }],
+
+	"assets": {
+		"binding": "ASSETS",
+		"directory": "./web/dist/client"
+		// No `not_found_handling` — see wrangler.prod.jsonc for why.
+	},
+
+	"kv_namespaces": [{ "binding": "SESSION" }],
+	"images": { "binding": "IMAGES" }
+}

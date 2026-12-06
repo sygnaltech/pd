@@ -123,6 +123,15 @@ export const REDIRECTS = [
       'The only surviving link to it is on a ported page. Locations still holds 2 ' +
       'documents feeding address blocks; only its detail URL is gone.',
   },
+  {
+    from: '/contact-us',
+    to: '/contact',
+    why:
+      'A Webflow redirect rule that no static page links to, so the first link pass ' +
+      'missed it. It is linked from CMS rich text (the Travel Vaccination service), ' +
+      'which Webflow rewrites to /contact at render time and the CMS API does not. ' +
+      'Found by `npm run links`; already a 301 on the live site.',
+  },
 ];
 
 export const STATUS = 301;

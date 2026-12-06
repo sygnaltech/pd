@@ -1,0 +1,19 @@
+---
+/**
+ * /doctor/<slug>, one page per live Doctor document.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { store } from '../../lib/cms';
+import { renderDoctor } from '../../cms/doctor';
+
+export async function getStaticPaths() {
+  const cms = await store();
+  return cms.of('doctor').map((doc) => ({ params: { slug: doc.slug.current }, props: { id: doc._id } }));
+}
+
+const cms = await store();
+const doc = cms.all.find((d) => d._id === Astro.props.id)!;
+const bound = renderDoctor(doc);
+---
+
+<BaseLayout slug="tpl-doctor" bound={bound} />

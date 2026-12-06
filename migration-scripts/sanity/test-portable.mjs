@@ -49,12 +49,16 @@ const visible = (s) =>
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&#39;|&#x27;/g, "'")
+    .replace(/[​-‍﻿]/g, '')
     .replace(/\s+/g, '')
     .trim();
 
 const sourceText = (html) =>
   html
     .replace(/<[^>]+>/g, '')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/[​‍﻿]/g, '')
     .replace(/‌/g, '')
     .replace(/&nbsp;/g, ' ')
     .replace(/&zwnj;/g, '')
@@ -118,8 +122,10 @@ if (/<h[1-6]\b/i.test(sourceAll)) {
 
 if (/<br\b/i.test(sourceAll)) {
   check(
-    'paragraphs carry pre-line so <br> newlines render',
-    outAll.includes('white-space:pre-line'),
+    // This site's serializer mirrors Webflow's own markup, which uses a real
+    // <br>, rather than relying on `white-space: pre-line`.
+    'line breaks are emitted as <br>',
+    /<br\s*\/?>/.test(outAll),
     'without this a multi-line block collapses to one line',
   );
 }

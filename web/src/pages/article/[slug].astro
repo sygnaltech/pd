@@ -1,0 +1,19 @@
+---
+/**
+ * /article/<slug>, one page per live Article document.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { store } from '../../lib/cms';
+import { renderArticle } from '../../cms/article';
+
+export async function getStaticPaths() {
+  const cms = await store();
+  return cms.of('article').map((doc) => ({ params: { slug: doc.slug.current }, props: { id: doc._id } }));
+}
+
+const cms = await store();
+const doc = cms.all.find((d) => d._id === Astro.props.id)!;
+const bound = renderArticle(doc, cms);
+---
+
+<BaseLayout slug="tpl-article" bound={bound} />

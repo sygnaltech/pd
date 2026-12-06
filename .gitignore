@@ -31,6 +31,14 @@ dist/
 studio/dist/
 web/dist/
 
+# Wrangler's local state and the adapter's deploy redirect: machine-local,
+# rewritten by every build and every `wrangler dev`.
+.wrangler/
+
+# Cached copies of live Webflow pages, fetched by `npm run verify:cms` so a
+# template can be re-checked without re-fetching 126 pages. Re-derivable.
+migration/.cache/
+
 # ── COMMITTED ON PURPOSE — do not add these ───────────────────────────────
 #
 # web/src/html/        the extracted page fragments. These ARE the port: they

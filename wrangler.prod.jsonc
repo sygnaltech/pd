@@ -1,0 +1,65 @@
+// PRODUCTION deploy config:  npm run deploy   (dry run: npm run check:deploy)
+//
+// WRITTEN FROM WHAT THE BUILD EMITTED, not from a template. `npm run build`
+// with @astrojs/cloudflare v14 writes its own config to
+// web/dist/server/wrangler.json; `main`, the assets directory, the module rule,
+// `no_bundle` and the two bindings below are copied from it. If the adapter is
+// upgraded, rebuild and re-read that file before trusting this one.
+//
+// THIS IS A WORKER, NOT AN ASSETS-ONLY DEPLOYMENT, because exactly one route
+// renders on request: /search (web/src/pages/search.astro). Everything else is
+// prerendered into web/dist/client and served as static assets.
+{
+	"name": "site-pd",
+	"account_id": "9095ee3415dc7ee4e497da2a3c8d1992", // Sygnal
+	"compatibility_date": "2026-11-10",
+
+	// The adapter's server entry. Already bundled by the build, hence no_bundle.
+	"main": "./web/dist/server/entry.mjs",
+	"no_bundle": true,
+	"rules": [{ "type": "ESModule", "globs": ["**/*.js", "**/*.mjs"] }],
+	"upload_source_maps": true,
+
+	"assets": {
+		"binding": "ASSETS",
+		"directory": "./web/dist/client"
+
+		// `not_found_handling` IS DELIBERATELY ABSENT.
+		//
+		// "404-page" is answered by the asset layer BEFORE the Worker runs, and
+		// /search is by definition a path with no matching file — so that setting
+		// would intercept the one route the Worker exists to render, and serve the
+		// 404 page for every search. Without it, an unmatched path reaches the
+		// Worker, which renders /search or the ported 404 page with a real 404.
+	},
+
+	// Declared by the adapter. Neither is used by this site's own code; they are
+	// carried because the adapter's runtime expects the bindings to exist.
+	// The KV namespace has no id on purpose: Wrangler provisions it on first
+	// deploy.
+	"kv_namespaces": [{ "binding": "SESSION" }],
+	"images": { "binding": "IMAGES" },
+
+	"observability": { "enabled": true },
+
+	// Review on the *.workers.dev URL first.
+	"workers_dev": true
+
+	// ── ROUTES ARE COMMENTED OUT ON PURPOSE ────────────────────────────────────
+	//
+	// Attaching a custom domain takes that hostname the moment the deploy
+	// succeeds and replaces whatever DNS record serves it today. For the
+	// production domains THAT IS THE CUT-OVER from Webflow. Uncomment in two
+	// stages, and add the comma after `"workers_dev": true` above:
+	//
+	// "routes": [
+	//	// 1. Staging, on Sygnal's own zone. Safe at any time.
+	//	{ "pattern": "pd.sygnal.cloud", "custom_domain": true }
+	//
+	//	// 2. Cut-over. All four hostnames the Webflow site answers on.
+	//	// { "pattern": "www.ponsonbydoctors.co.nz", "custom_domain": true },
+	//	// { "pattern": "ponsonbydoctors.co.nz", "custom_domain": true },
+	//	// { "pattern": "www.ponsonbydoctors.nz", "custom_domain": true },
+	//	// { "pattern": "ponsonbydoctors.nz", "custom_domain": true }
+	// ]
+}

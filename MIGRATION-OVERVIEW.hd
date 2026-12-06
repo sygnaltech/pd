@@ -95,25 +95,54 @@ images**, verified field by field against the raw dump.
 
 - [x] Template samples picked by counting lists, not judgement
 - [x] Seams inventoried — 116 list regions across 50 pages, 6 nested
-- [ ] Extract the 6 collection templates at their `.w-dyn-list` seams
-- [ ] Seam helpers that **throw** on a missing handle
-- [ ] Bind the **images** per item, then diff one image per page
-- [ ] Serialize Portable Text into `.w-richtext`
-- [ ] Replace `/search` with a GROQ query *(the one on-demand route)*
+- [x] The 6 collection templates bound to Sanity — `web/src/cms/*.ts`
+- [x] Binding helpers that **throw** on a missing handle — `web/src/lib/tpl.ts`
+- [x] Images bound per item, and checked per page by asset identity
+- [x] Portable Text serialized into `.w-richtext` — `web/src/lib/portable.ts`
+- [x] **`npm run verify:cms` — 126/126 detail pages identical to live**, element
+      for element, head included *(doctor 8, category 17, article 12, service
+      56, partner 4, concern 29)*
+- [x] `/search` replaced with a GROQ query *(the one on-demand route)* — query
+      proven against the dataset; **not yet exercised through the Worker**,
+      which needs `npm run preview` or a deploy
+- [ ] **Static pages that embed CMS lists are still snapshots** from the
+      1 December extraction: home, `/doctors`, `/reviews`, `/services`,
+      `/article`, `/faqs`, `/photos`, `/consult`, the two `/reports/*` pages
+      and the shared nav. An edit in Sanity reaches the detail pages and not
+      these. `/consult`'s review list has already drifted from live.
 
-## 7. Sitemap, robots, redirects
+**How a block's visibility was decided.** Webflow keeps hidden blocks in the
+markup, so each conditional was measured against all live pages of its
+template rather than guessed: every rule in `web/src/cms/service.ts` held on
+56 of 56 services.
 
-- [ ] Generate the sitemap from the route sources
-- [ ] Exclude `/404` explicitly — it answers **200** on Webflow
-- [ ] `npm run redirects` → `_redirects` + middleware
-- [ ] `npm run sitemap` — matches live, every entry built
+**Search is narrower than Webflow's.** It covers the six routed collections.
+The static pages' text is ported HTML, not in the dataset, so a query cannot
+find it.
+
+## 7. Sitemap, robots, redirects — DONE
+
+- [x] Sitemap generated from the route sources — `web/src/pages/sitemap.xml.ts`
+- [x] `/404` excluded explicitly — it answers **200** on Webflow
+- [x] `robots.txt` — the same single line the live site serves
+- [x] `npm run redirects` → `_redirects` + middleware, 12 rules
+- [x] **`npm run sitemap` — matches live**: 163 URLs; the 329 zh/ko URLs are
+      set aside by scope and reported
+- [x] **`npm run links` — 17,697 internal links, all resolve.** It found one
+      Webflow redirect the first pass missed, `/contact-us` → `/contact`,
+      linked only from CMS rich text
 
 ## 8. Cut over
 
-- [ ] Build, then **read** what the adapter emitted
-- [ ] Write both wrangler configs from that build
-- [ ] Omit `not_found_handling` — `/search` renders on demand
-- [ ] `npm run preflight`
+- [x] Built, and what the adapter emitted read — `web/dist/server/wrangler.json`
+- [x] Both wrangler configs written from that build
+- [x] `not_found_handling` omitted — `/search` renders on demand
+- [x] `npm run check:deploy` — dry run green, 562 assets, 439 KB gzipped
+- [x] Every preflight step green when run on its own: `test`, `build`,
+      `verify` 38/38, `verify:cms` 126/126, `links`, `assets:check`,
+      `sitemap`, `sanity:verify`
+- [ ] `astro check` cannot run: it does not support the installed
+      TypeScript 7. The build and `tsc` on the Studio are clean.
 - [ ] Check DNS with `nslookup -type=NS`
 - [ ] **You:** deploy to `workers.dev` and review
 - [ ] **You:** attach the route — this is the cut-over

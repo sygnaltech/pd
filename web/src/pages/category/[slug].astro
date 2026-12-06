@@ -1,0 +1,27 @@
+---
+/**
+ * /category/<slug>, one page per live Category document.
+ *
+ * A category whose own URL is a redirect SOURCE gets no page: the document
+ * stays in the dataset, but the path belongs to redirects.config.mjs.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { store } from '../../lib/cms';
+import { BASE, renderCategory } from '../../cms/category';
+import { REDIRECTS } from '../../../../migration-scripts/redirects.config.mjs';
+
+export async function getStaticPaths() {
+  const cms = await store();
+  const redirected = new Set(REDIRECTS.map((r: { from: string }) => r.from));
+  return cms
+    .of('category')
+    .filter((doc) => !redirected.has(`${BASE}/${doc.slug.current}`))
+    .map((doc) => ({ params: { slug: doc.slug.current }, props: { id: doc._id } }));
+}
+
+const cms = await store();
+const doc = cms.all.find((d) => d._id === Astro.props.id)!;
+const bound = renderCategory(doc, cms);
+---
+
+<BaseLayout slug="tpl-category" bound={bound} />

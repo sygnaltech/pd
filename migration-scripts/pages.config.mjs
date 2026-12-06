@@ -167,6 +167,45 @@ export const PAGES = {
 };
 
 /**
+ * Pages that are BUILT but deliberately absent from the sitemap, by manifest
+ * key. Webflow omits a page marked "exclude from sitemap", and these are the
+ * ones the live sitemap leaves out: form success pages, the internal reports
+ * and /404. (`/search` IS in the live sitemap.) The sitemap route reads this, and
+ * `npm run sitemap` fails if the result differs from the live sitemap in
+ * either direction — so a page added here by mistake is caught, as is one
+ * left out.
+ */
+export const UNLISTED = new Set([
+  'equity',
+  'casual',
+  'casual__thank-you',
+  'contact__success',
+  'enrol__medical',
+  'enrol__thank-you',
+  'success',
+  'success__corporate',
+  'welcome__samoa__success',
+  'reports__fees',
+  'reports__services',
+  '404',
+]);
+
+/**
+ * Routes rendered by the Worker at request time, so there is no file for them
+ * in the built output. `/search` is the only one: it is a Sanity query, not a
+ * static index. Checks that assert "this URL was built" read this rather than
+ * failing on a route that is correct precisely because it has no file.
+ */
+export const ON_DEMAND = new Set(['/search']);
+
+/**
+ * Locale prefixes the live site serves that phase 1 does not build. Their URLs
+ * are in the live sitemap and not in ours, on purpose — see the scope decision
+ * at the top of this file.
+ */
+export const DEFERRED_LOCALES = ['zh', 'ko'];
+
+/**
  * Pages whose content comes from Sanity rather than the port, so the structural
  * verifier skips them by default.
  *
@@ -183,6 +222,7 @@ export const CMS_PAGES = new Set([
   'reviews',   // 89 Review documents
   'photos',    // 8 Photo documents
   'faqs',      // 15 FAQ documents, rendered as anchored sections
+  'consult',   // a Reviews list — it moved on live within days of extraction
   'search',    // GROQ results at request time; nothing to compare
   // The internal reports enumerate every Service and every fee, so they move
   // with the dataset too.

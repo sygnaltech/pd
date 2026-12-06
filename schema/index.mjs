@@ -121,6 +121,24 @@ const richText = {
   ],
 };
 
+/**
+ * A linked video. Only `url` is an editorial value; the rest is what Webflow's
+ * embed lookup returned for that URL, kept because the page's lightbox needs
+ * the player markup and dimensions and there is no lookup at build time.
+ */
+const videoEmbed = {
+  name: 'videoEmbed',
+  title: 'Video',
+  type: 'object',
+  fields: [
+    { name: 'url', title: 'Video URL', type: 'string' },
+    { name: 'html', title: 'Player markup', type: 'text', rows: 4 },
+    { name: 'width', title: 'Width', type: 'number' },
+    { name: 'height', title: 'Height', type: 'number' },
+    { name: 'thumbnailUrl', title: 'Poster image URL', type: 'string' },
+  ],
+};
+
 /** Where a document came from. Read-only: it is provenance, not content. */
 const legacyRef = {
   name: 'legacyRef',
@@ -145,8 +163,9 @@ function fieldFor([, name, kind, title, extra = {}]) {
     case 'string':
     case 'link':
     case 'color':
-    case 'video':
       return { ...base, type: 'string' };
+    case 'video':
+      return { ...base, type: 'videoEmbed' };
     case 'text':
       return { ...base, type: 'text', rows: 3 };
     case 'rich':
@@ -210,6 +229,6 @@ const documents = Object.entries(MODEL).map(([name, def]) => ({
 }));
 
 /** @type {unknown[]} */
-export const types = [richText, figure, htmlEmbed, divider, legacyRef, ...documents];
+export const types = [richText, figure, htmlEmbed, divider, videoEmbed, legacyRef, ...documents];
 
 export default types;

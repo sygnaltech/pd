@@ -162,7 +162,11 @@ export function toPortableText(html, { onWarn = () => {} } = {}) {
           href: normaliseHref(href),
           // Webflow records target in an attribute on some links and not
           // others; treat an explicit _blank as the only signal.
-          ...(child.getAttribute('target') === '_blank' ? { blank: true } : {}),
+          // `_blank`, or any named target such as the `_new` this site's
+          // editors typed: each opens a new browsing context.
+          ...(child.getAttribute('target') && child.getAttribute('target') !== '_self'
+            ? { blank: true }
+            : {}),
         });
         inline(child, [...marks, key], markDefs, spans, spanKey);
         continue;

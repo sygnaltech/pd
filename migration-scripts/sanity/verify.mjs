@@ -118,7 +118,9 @@ for (const type of TYPES) {
           break;
         case 'video':
           scalars++;
-          if (got !== want.url) scalarProblems.push(`${where}: value differs`);
+          if (got?.url !== want.url || got?.html !== want.metadata?.html) {
+            scalarProblems.push(`${where}: value differs`);
+          }
           break;
         case 'option':
           scalars++;

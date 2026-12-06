@@ -1,0 +1,19 @@
+---
+/**
+ * /concern/<slug>, one page per live Concern document.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { store } from '../../lib/cms';
+import { renderConcern } from '../../cms/concern';
+
+export async function getStaticPaths() {
+  const cms = await store();
+  return cms.of('concern').map((doc) => ({ params: { slug: doc.slug.current }, props: { id: doc._id } }));
+}
+
+const cms = await store();
+const doc = cms.all.find((d) => d._id === Astro.props.id)!;
+const bound = renderConcern(doc, cms);
+---
+
+<BaseLayout slug="tpl-concern" bound={bound} />

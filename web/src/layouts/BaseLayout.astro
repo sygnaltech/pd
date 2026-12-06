@@ -32,9 +32,28 @@ import { SITE_ORIGIN } from '../lib/project';
 interface Props {
   /** Manifest key, e.g. `hours` or `clinics__skin`. */
   slug: string;
+  /**
+   * A CMS detail page: the template's manifest entry and fragments, with the
+   * per-document parts replaced. `slug` then names the TEMPLATE (`tpl-doctor`)
+   * and everything a document changes arrives here — see src/cms/.
+   */
+  bound?: {
+    path: string;
+    main: string;
+    headExtra: string;
+    title?: string;
+    description?: string;
+    /** False for a template Webflow gives no Open Graph settings at all. */
+    social?: boolean;
+  };
+  /**
+   * A replacement body for a page that is otherwise the static port — used by
+   * /search, whose shell is ported and whose results are not.
+   */
+  body?: string;
 }
 
-const { slug } = Astro.props;
+const { slug, bound, body: bodyOverride } = Astro.props;
 
 const manifest = (await import('../data/pages.json')).default as {
   extractedFrom: string;
@@ -54,8 +73,20 @@ interface PageEntry {
   headExtra?: boolean;
 }
 
-const page = manifest.pages[slug];
-if (!page) {
+const entry = manifest.pages[slug];
+// Webflow derives og:title and og:description from the same fields as the
+// title and description on every template here, so a bound page sets both.
+const page: PageEntry = bound
+  ? {
+      ...entry,
+      path: bound.path,
+      title: bound.title,
+      description: bound.description,
+      ogTitle: bound.social === false ? undefined : bound.title,
+      ogDescription: bound.social === false ? undefined : bound.description,
+    }
+  : entry;
+if (!entry) {
   throw new Error(
     `BaseLayout: no manifest entry for "${slug}". ` +
       `Known slugs: ${Object.keys(manifest.pages).slice(0, 8).join(', ')}…`,
@@ -74,9 +105,10 @@ const frag = (name: string): string | undefined => fragments[`../html/${name}`];
 const headCustom = frag('head-custom.html') ?? '';
 const nav = frag('nav.html') ?? '';
 const footer = frag('footer.html') ?? '';
-const headExtra = page.headExtra ? (frag(`head-extra.${slug}.html`) ?? '') : '';
+const headExtra =
+  bound?.headExtra ?? (page.headExtra ? (frag(`head-extra.${slug}.html`) ?? '') : '');
 
-const main = frag(`main.${slug}.html`);
+const main = bound?.main ?? bodyOverride ?? frag(`main.${slug}.html`);
 if (main === undefined) {
   throw new Error(`BaseLayout: missing fragment main.${slug}.html — re-run npm run extract`);
 }
@@ -164,12 +196,32 @@ const canonical = new URL(page.path, SITE_ORIGIN).href;
       structural verifier caught.
     */}
     <title>{page.title}</title>
-    {page.description && <meta name="description" content={page.description} />}
+    {/*
+      `!== undefined`, not truthiness: Webflow emits these with an EMPTY content
+      for a CMS item whose bound field is blank, and a bound page passes ''.
+    */}
+    {page.description !== undefined && <meta name="description" content={page.description} />}
 
     {page.ogTitle && <meta property="og:title" content={page.ogTitle} />}
-    {page.ogDescription && <meta property="og:description" content={page.ogDescription} />}
+    {page.ogDescription !== undefined && (
+      <meta property="og:description" content={page.ogDescription} />
+    )}
+    {/*
+      The extractor removes Webflow's twitter:title / :description / :card from
+      the head fragments, on the understanding that they are re-emitted here,
+      so they are. Webflow fills them from the same values as the og: pair.
+    */}
+    {page.ogTitle && <meta name="twitter:title" content={page.ogTitle} />}
+    {page.ogDescription !== undefined && (
+      <meta name="twitter:description" content={page.ogDescription} />
+    )}
+    {(page.ogTitle || page.ogDescription !== undefined) && (
+      <meta name="twitter:card" content="summary_large_image" />
+    )}
     <meta property="og:url" content={canonical} />
-    <meta property="og:type" content="website" />
+    {(page.ogTitle || page.ogDescription !== undefined) && (
+      <meta property="og:type" content="website" />
+    )}
 
     {/*
       The stylesheet and the canonical link come from these fragments, not from

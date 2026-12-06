@@ -78,7 +78,14 @@ function convertField(type, item, [key, field, kind, , extra = {}]) {
     case 'datetime':
       return value;
     case 'video':
-      return value.url;
+      return clean({
+        _type: 'videoEmbed',
+        url: value.url,
+        html: value.metadata?.html,
+        width: value.metadata?.width,
+        height: value.metadata?.height,
+        thumbnailUrl: value.metadata?.thumbnail_url,
+      });
     case 'rich':
       return rich(value, where);
     case 'image':

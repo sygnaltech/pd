@@ -24,6 +24,7 @@ import { readFile, access } from 'node:fs/promises';
 import { join } from 'node:path';
 
 import { REDIRECTS } from './redirects.config.mjs';
+import { DEFERRED_LOCALES, ON_DEMAND } from './pages.config.mjs';
 import { WEBFLOW_SOURCE } from './lib/project.mjs';
 import { userAgent } from './lib/ua.mjs';
 import { distDir } from './lib/paths.mjs';
@@ -69,7 +70,21 @@ if (!liveRes.ok) {
 }
 
 const built = paths(builtXml);
-const live = paths(await liveRes.text());
+
+/**
+ * Locale URLs the migration is scoped NOT to build yet (pages.config.mjs).
+ * They are set aside with a count, stated out loud, rather than left to fail
+ * "all live URLs still listed" on every run — a check that is always red for a
+ * known reason stops being read.
+ */
+const deferred = new RegExp(`^/(${DEFERRED_LOCALES.join('|')})(/|$)`);
+const liveAll = paths(await liveRes.text());
+const live = DEFERRED_LOCALES.length ? liveAll.filter((p) => !deferred.test(p)) : liveAll;
+if (liveAll.length !== live.length) {
+  console.log(
+    `note  ${liveAll.length - live.length} live URLs under /${DEFERRED_LOCALES.join(', /')} are deferred by scope and not compared`,
+  );
+}
 
 /**
  * URLs the live sitemap has that ours deliberately does not, and why.
@@ -100,6 +115,8 @@ for (const [path, why] of intentionallyDropped) {
 
 const unbuilt = [];
 for (const path of built) {
+  // Rendered by the Worker on request: correct, and has no file by design.
+  if (ON_DEMAND.has(path)) continue;
   const file = path === '/' ? 'index.html' : `${path.replace(/^\//, '')}.html`;
   if (!(await exists(join(DIST, file)))) unbuilt.push(`${path} -> dist/${file}`);
 }
@@ -149,11 +166,15 @@ check(
  * without an explicit canonical, which makes the structural mistake impossible;
  * this check covers the one it cannot, a canonical that is present and wrong.
  */
-const canonicalOf = (html) => html.match(/<link rel="canonical" href="([^"]*)"/)?.[1];
+// Attribute order is not fixed: Webflow writes `href` before `rel`, and the
+// head fragments are ported verbatim. Find the tag, then read its href.
+const canonicalOf = (html) =>
+  html.match(/<link\b(?=[^>]*\brel="canonical")[^>]*\bhref="([^"]*)"/)?.[1];
 
 const wrongCanonical = [];
 const missingCanonical = [];
 for (const path of [...built, '/404']) {
+  if (ON_DEMAND.has(path)) continue;
   const file = join(DIST, `${path === '/' ? '/index' : path}.html`);
   const html = await readFile(file, 'utf8').catch(() => null);
   if (html === null) continue;

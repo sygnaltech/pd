@@ -32,7 +32,10 @@ import manifest from '../data/pages.json';
 
 export function getStaticPaths() {
   return Object.entries(manifest.pages)
-    .filter(([slug, page]) => !page.template && slug !== 'home' && slug !== '404')
+    // `search` has its own route file: it is the one page rendered on request.
+    .filter(
+      ([slug, page]) => !page.template && slug !== 'home' && slug !== '404' && slug !== 'search',
+    )
     .map(([slug, page]) => ({
       // Astro wants the path WITHOUT a leading slash for a rest parameter.
       params: { slug: page.path.replace(/^\//, '') },

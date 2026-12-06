@@ -1,0 +1,24 @@
+---
+/**
+ * /search — THE ONE ROUTE RENDERED ON REQUEST.
+ *
+ * Every other page on this site is prerendered. Search cannot be: its results
+ * are a query against the live dataset, so that what an editor publishes is
+ * findable without a deploy. That single `prerender = false` is what makes the
+ * production deployment a Worker rather than assets alone, and why its
+ * Wrangler config must NOT set `not_found_handling` — see wrangler.prod.jsonc.
+ *
+ * The shell (heading, form, layout) is the ported Webflow page. Only the
+ * results block and the input's value are replaced.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { renderSearch } from '../lib/search';
+import shell from '../html/main.search.html?raw';
+
+export const prerender = false;
+
+const query = (Astro.url.searchParams.get('query') ?? '').trim().slice(0, 256);
+const body = await renderSearch(shell, query);
+---
+
+<BaseLayout slug="search" body={body} />

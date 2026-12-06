@@ -1,0 +1,19 @@
+---
+/**
+ * /services/<slug>, one page per live Service document.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { store } from '../../lib/cms';
+import { renderService } from '../../cms/service';
+
+export async function getStaticPaths() {
+  const cms = await store();
+  return cms.of('service').map((doc) => ({ params: { slug: doc.slug.current }, props: { id: doc._id } }));
+}
+
+const cms = await store();
+const doc = cms.all.find((d) => d._id === Astro.props.id)!;
+const bound = renderService(doc, cms);
+---
+
+<BaseLayout slug="tpl-services" bound={bound} />

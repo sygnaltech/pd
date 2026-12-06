@@ -28,11 +28,13 @@
 		"sanity:verify": "node migration-scripts/sanity/verify.mjs",
 		"assets:check": "node migration-scripts/check-assets.mjs",
 		"verify": "node migration-scripts/verify-port.mjs",
+		"verify:cms": "node migration-scripts/verify-cms.mjs",
+		"links": "node migration-scripts/check-links.mjs",
 		"sitemap": "node migration-scripts/check-sitemap.mjs",
 		"redirects": "node migration-scripts/gen-redirects.mjs",
 		"prebuild": "npm run redirects",
 		"test": "node migration-scripts/sanity/test-converter.mjs && node migration-scripts/sanity/test-portable.mjs",
-		"preflight": "npm run test && npm run build && npm run verify && npm run assets:check && npm run sitemap && npm run sanity:verify"
+		"preflight": "npm run test && npm run build && npm run verify && npm run verify:cms && npm run links && npm run assets:check && npm run sitemap && npm run sanity:verify"
 	},
 	"dependencies": {
 		"jsdom": "^31.0.1",
