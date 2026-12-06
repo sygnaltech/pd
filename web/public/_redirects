@@ -25,3 +25,39 @@
 /loc/ponsonby /parking 301
 # A Webflow redirect rule that no static page links to, so the first link pass missed it. It is linked from CMS rich text (the Travel Vaccination service), which Webflow rewrites to /contact at render time and the CMS API does not. Found by `npm run links`; already a 301 on the live site.
 /contact-us /contact 301
+# Webflow redirect rule; already 301 on the live site.
+/review /reviews 301
+# Webflow redirect rule; already 301 on the live site.
+/login /365 301
+# Webflow redirect rule catching a trailing-dot mistyping; already 301 on the live site.
+/casual. /casual 301
+# Webflow redirect rule; already 301 on the live site.
+/contact/thank-you /contact/success 301
+# Doctor slug renamed; already 301 on the live site.
+/doctor/dr-foo /doctor/dr-jamie-foo 301
+# Doctor slug renamed; already 301 on the live site.
+/doctor/dr-lee /doctor/dr-rachel-lee 301
+# Doctor slug renamed; already 301 on the live site.
+/doctor/dr-hussin /doctor/dr-shafiq-hussin 301
+# Service slug renamed; already 301 on the live site.
+/services/laser-treatment-for-toenail-fungus /services/laser-nail-restoration 301
+# Service slug spelling corrected; already 301 on the live site.
+/services/vaginal-rejuvination /services/vaginal-rejuvenation 301
+# Service retired onto the enrol page; already 301 on the live site.
+/services/repeat-scripts /enrol 301
+# Service merged into Dermal Filler; already 301 on the live site.
+/services/anti-wrinkle /services/dermal-filler 301
+# DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to /services/anti-wrinkle, which itself 301s to /services/dermal-filler. The two hops are collapsed into one.
+/services/botox /services/dermal-filler 301
+# Service retired; already 301 to the home page on the live site.
+/services/massage / 301
+# Service retired; already 301 to the home page on the live site.
+/services/china-travel / 301
+# Service retired; already 301 to the home page on the live site. Webflow also lists this path with a booking query string as a separate rule; matching is on the path, so this one entry covers both.
+/services/covid-19-swabs / 301
+# DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to the zh-locale China Travel service, which is outside phase-1 scope and will not exist. Sent to the home page, the same place the English China Travel service goes.
+/services/zhong-guo-lu-xing-pcr-jian-ce / 301
+# DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to /whooping-cough, which answers 404 on the live site. The only whooping cough content is the article, so it is sent there instead of reproducing a redirect onto a 404.
+/whooping-cough-test /article/whooping-cough 301
+# DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to /services/whooping-cough, which answers 404 on the live site. Sent to the article for the same reason as /whooping-cough-test.
+/services/whooping-cough-test /article/whooping-cough 301

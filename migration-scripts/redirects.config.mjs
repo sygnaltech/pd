@@ -6,12 +6,16 @@
  * Every entry here is a URL that was live and indexed on the Webflow site and
  * is deliberately not being carried across as a page of its own.
  *
- * UNUSUALLY FOR THIS LIST, NONE OF THESE ARE OUR DECISION. All eleven already
- * answer 301 on the live Webflow site. They are reproduced here so the
- * behaviour survives the cut-over: drop them and eleven URLs that work today
- * start answering 404 on the day the domain moves.
+ * UNUSUALLY FOR THIS LIST, ALMOST NONE OF THESE ARE OUR DECISION. Every source
+ * already answers 301 on the live Webflow site. They are reproduced here so the
+ * behaviour survives the cut-over: drop them and URLs that work today start
+ * answering 404 on the day the domain moves. The four whose TARGET differs from
+ * Webflow's say so in their `why`.
  *
- * THEY WERE FOUND TWO DIFFERENT WAYS, AND NEITHER WAY FINDS THE OTHER'S:
+ * A THIRD GROUP, added later, is linked from nowhere at all and came from
+ * Webflow's own redirect table — see the last section of the array.
+ *
+ * THE FIRST ELEVEN WERE FOUND TWO DIFFERENT WAYS, AND NEITHER FINDS THE OTHER'S:
  *
  *   9  are listed in Webflow's own sitemap.xml — Webflow publishes redirect
  *      SOURCES as though they were pages, which is why the §1 arithmetic has
@@ -131,6 +135,115 @@ export const REDIRECTS = [
       'missed it. It is linked from CMS rich text (the Travel Vaccination service), ' +
       'which Webflow rewrites to /contact at render time and the CMS API does not. ' +
       'Found by `npm run links`; already a 301 on the live site.',
+  },
+
+  // ── Webflow redirect rules that nothing links to (18) ────────────────────
+  // In neither the sitemap nor any ported markup, so no crawl could find them.
+  // Taken from the site's own Webflow redirect table, and each source confirmed
+  // as a live 301 by reading its `Location:` header.
+  {
+    from: '/review',
+    to: '/reviews',
+    why: 'Webflow redirect rule; already 301 on the live site.',
+  },
+  {
+    from: '/login',
+    to: '/365',
+    why: 'Webflow redirect rule; already 301 on the live site.',
+  },
+  {
+    from: '/casual.',
+    to: '/casual',
+    why: 'Webflow redirect rule catching a trailing-dot mistyping; already 301 on the live site.',
+  },
+  {
+    from: '/contact/thank-you',
+    to: '/contact/success',
+    why: 'Webflow redirect rule; already 301 on the live site.',
+  },
+  {
+    from: '/doctor/dr-foo',
+    to: '/doctor/dr-jamie-foo',
+    why: 'Doctor slug renamed; already 301 on the live site.',
+  },
+  {
+    from: '/doctor/dr-lee',
+    to: '/doctor/dr-rachel-lee',
+    why: 'Doctor slug renamed; already 301 on the live site.',
+  },
+  {
+    from: '/doctor/dr-hussin',
+    to: '/doctor/dr-shafiq-hussin',
+    why: 'Doctor slug renamed; already 301 on the live site.',
+  },
+  {
+    from: '/services/laser-treatment-for-toenail-fungus',
+    to: '/services/laser-nail-restoration',
+    why: 'Service slug renamed; already 301 on the live site.',
+  },
+  {
+    from: '/services/vaginal-rejuvination',
+    to: '/services/vaginal-rejuvenation',
+    why: 'Service slug spelling corrected; already 301 on the live site.',
+  },
+  {
+    from: '/services/repeat-scripts',
+    to: '/enrol',
+    why: 'Service retired onto the enrol page; already 301 on the live site.',
+  },
+  {
+    from: '/services/anti-wrinkle',
+    to: '/services/dermal-filler',
+    why: 'Service merged into Dermal Filler; already 301 on the live site.',
+  },
+  {
+    from: '/services/botox',
+    to: '/services/dermal-filler',
+    why:
+      'DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to /services/anti-wrinkle, ' +
+      'which itself 301s to /services/dermal-filler. The two hops are collapsed into one.',
+  },
+  {
+    from: '/services/massage',
+    to: '/',
+    why: 'Service retired; already 301 to the home page on the live site.',
+  },
+  {
+    from: '/services/china-travel',
+    to: '/',
+    why: 'Service retired; already 301 to the home page on the live site.',
+  },
+  {
+    from: '/services/covid-19-swabs',
+    to: '/',
+    why:
+      'Service retired; already 301 to the home page on the live site. Webflow also ' +
+      'lists this path with a booking query string as a separate rule; matching is ' +
+      'on the path, so this one entry covers both.',
+  },
+  {
+    from: '/services/zhong-guo-lu-xing-pcr-jian-ce',
+    to: '/',
+    why:
+      'DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to the zh-locale China ' +
+      'Travel service, which is outside phase-1 scope and will not exist. Sent to ' +
+      'the home page, the same place the English China Travel service goes.',
+  },
+  {
+    from: '/whooping-cough-test',
+    to: '/article/whooping-cough',
+    why:
+      'DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to /whooping-cough, which ' +
+      'answers 404 on the live site. The only whooping cough content is the article, ' +
+      'so it is sent there instead of reproducing a redirect onto a 404.',
+  },
+  {
+    from: '/services/whooping-cough-test',
+    to: '/article/whooping-cough',
+    why:
+      'DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to /services/whooping-cough, ' +
+      'which answers 404 on the live site. Sent to the article for the same reason ' +
+      'as /whooping-cough-test.',
   },
 ];
 
