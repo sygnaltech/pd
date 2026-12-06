@@ -54,7 +54,7 @@
 		"enabled": true
 	},
 	// Review on the *.workers.dev URL first.
-	"workers_dev": true,
+	"workers_dev": false,
 	"routes": [
 		// STAGING, on Sygnal's own zone.
 		//
@@ -67,15 +67,17 @@
 		{
 			"pattern": "pd.sygnal.cloud/*",
 			"zone_name": "sygnal.cloud"
-		}
+		}, 
 
 		// PRODUCTION — commented out on purpose. Uncommenting it IS THE CUT-OVER
 		// from Webflow: a custom domain takes the hostname the moment the deploy
 		// succeeds and replaces the DNS record that serves it today. Add a comma
 		// after the staging entry above, and set `workers_dev` to false.
-		//
-		// { "pattern": "www.ponsonbydoctors.co.nz", "custom_domain": true }
-		//
+		{
+			"pattern": "www.ponsonbydoctors.co.nz/*",
+			"zone_name": "ponsonbydoctors.co.nz"
+		}
+
 		// This is the only valid production hostname (PM, 2026-12-06). The apex and
 		// the two `.nz` hostnames the Webflow site also answered on are not
 		// attached here; whether they redirect to it is configured outside this
