@@ -1,0 +1,174 @@
+---
+id: 1pWz8j0GGCOLAqJC5sG3I0
+title: "Webflow to Sanity migration"
+format-version: 2
+date: 2026-11-17
+---
+
+# Webflow to Sanity migration
+
+Progress against the nine steps of the `webflow-sanity:migration` skill.
+Scope: **EN only**, GROQ-backed search, gated/draft pages dropped.
+
+**Target:** 49 static pages + 126 CMS detail pages = 175 routes.
+**Acceptance number:** 501 sitemap entries → 172 EN → the 175 above.
+
+## 1. Reconnaissance
+
+- [x] URL inventory pulled and reconciled to a stated number
+- [x] Authoritative page list taken from the Webflow API, not the sitemap
+- [x] All 16 CMS collections found and sized (310 items)
+- [x] Shell identified — `header.section_header` + `div.footer`, both top-level
+- [x] Forms checked — post to `usebasin.com`, survive cut-over
+- [x] Password-protected pages found — 11, all gated internal tooling
+- [x] Non-Webflow hosting noted — site JS on Netlify, fonts on Google
+- [x] Asset dependency sized — 196 distinct, 63% in a foreign bucket
+- [x] Scope decisions taken and recorded in code
+
+## 2. Scaffold
+
+- [x] Engine copied to `migration-scripts/`
+- [x] `project.jsonc` filled in and loading
+- [x] `pages.config.mjs` authored — the inventory in code
+- [x] `redirects.config.mjs` authored — 11 redirects
+- [x] Root + `web/` + `studio/` layout created, all 23 files present
+- [x] Astro 7.4.12 + adapter 14.4.8 + Sanity 6.23.0 installed
+- [x] npm 11 install scripts approved in both packages
+- [x] `.env.example` + `studio/.env.example` written
+- [x] `.gitignore` updated
+- [x] Studio builds; `tsc --noEmit` clean
+- [x] `project.jsonc` verified reaching the Studio bundle
+- [x] Production guard blocks in both modes, shell + env file
+- [x] `studio:deploy --dry-run` green, `pd.sanity.studio` free
+- [ ] **You:** `npm run dev` serves HTTP *(I must not start dev servers)*
+- [ ] **You:** `npm run studio:dev` serves HTTP
+- [ ] Copy `.env.example` → `.env` and add the two tokens
+- [ ] `wrangler.jsonc` + `wrangler.prod.jsonc` — deferred to step 8 by design
+
+## 3. Port the static pages — DONE
+
+- [x] `npm run extract` — 49 pages + 6 templates → `src/html/` + `pages.json`
+- [x] `npm run fetch:assets` — 9 CSS/JS bundles
+- [x] Nav + footer punched out to one shared shell, byte-identical
+- [x] Locale-switcher hrefs markered *(they differ per page — see below)*
+- [x] Cloudflare email obfuscation undone *(re-keyed every response)*
+- [x] Webflow analytics beacon dropped *(same-origin, would 404 forever)*
+- [x] `BaseLayout.astro` + routes + `404.astro` + redirect middleware
+- [x] `npm run build` — 49 pages
+- [x] **`npm run verify` — 49/49 structurally identical to live**
+
+## 4. The CMS — DONE (2026-12-06)
+
+All 16 collections are in the `production` dataset: **282 documents, 272
+images**, verified field by field against the raw dump.
+
+- [x] Collection ids + field schemas read *(through the Webflow MCP)*
+- [x] **Collections read field by field** — 310 items, 282 live
+- [x] What is NOT carried, with reasons, in `collections.mjs` — 28 archived or
+      draft items, 11 empty or retired fields
+- [x] Sanity schema — `schema/model.mjs` is the one field list; the Studio
+      schema, the converter and the verifier are all generated from it
+- [x] Converter fixtures — 19, cut from the raw dump by `npm run fixtures`
+- [x] Raw dump → `migration/raw/` *(`npm run wf:from-dump`; `wf:pull` works too
+      now the token is in `.env`)*
+- [x] `npm run sanity:convert` → NDJSON, offline
+- [x] Converter loses no visible character — 299 rich-text fields, 0 diverge
+- [x] `npm run sanity:import`
+- [x] **`npm run sanity:verify` — every check green**
+- [x] Studio builds against the schema; `tsc --noEmit` clean
+- [ ] `npm test` runs the converter half only — the serializer half needs
+      `web/src/lib/portable.ts`, which is §6 work
+- [ ] **You:** `rich-pl` and `harmonyca` carry `[CONFIRM …]` drafting notes in
+      their published copy. Carried verbatim; they are live on Webflow today.
+
+## 5. Localise the assets — DONE
+
+- [x] Engine bugs found and fixed *(see Fixed along the way)*
+- [x] Pre-flighted every URL: 275/275 fetch 200, 0 truncated
+- [x] `npm run localise:assets` — 276 assets local, 65 files rewritten
+- [x] `npm run assets:check` — **all three gates green**
+- [x] `npm run verify` still 49/49 after localisation
+- [ ] **You:** delete 79 stale files (4.0 MB) from the first bad pass —
+      list in `migration/stale-assets.txt`. `rm` with flags needs your hand.
+
+## 6. CMS routes
+
+- [x] Template samples picked by counting lists, not judgement
+- [x] Seams inventoried — 116 list regions across 50 pages, 6 nested
+- [ ] Extract the 6 collection templates at their `.w-dyn-list` seams
+- [ ] Seam helpers that **throw** on a missing handle
+- [ ] Bind the **images** per item, then diff one image per page
+- [ ] Serialize Portable Text into `.w-richtext`
+- [ ] Replace `/search` with a GROQ query *(the one on-demand route)*
+
+## 7. Sitemap, robots, redirects
+
+- [ ] Generate the sitemap from the route sources
+- [ ] Exclude `/404` explicitly — it answers **200** on Webflow
+- [ ] `npm run redirects` → `_redirects` + middleware
+- [ ] `npm run sitemap` — matches live, every entry built
+
+## 8. Cut over
+
+- [ ] Build, then **read** what the adapter emitted
+- [ ] Write both wrangler configs from that build
+- [ ] Omit `not_found_handling` — `/search` renders on demand
+- [ ] `npm run preflight`
+- [ ] Check DNS with `nslookup -type=NS`
+- [ ] **You:** deploy to `workers.dev` and review
+- [ ] **You:** attach the route — this is the cut-over
+- [ ] **You:** point all four domains (`.co.nz` and `.nz`, ±www)
+- [ ] **You:** deploy the Studio and click through the desk by hand
+
+## Open workstreams — not part of the port
+
+- [ ] **`/staff` is an application, not a page.** Needs reverse-engineering and
+      a hosting decision. Auth posts to an **n8n webhook** on an Elestio VM;
+      logic is loaded from a **CodePen pen**; IP-gated via `api.ipify.org`.
+      Recorded as `STAFF_APP` in `pages.config.mjs`.
+- [ ] **Capture the CodePen script into source control.** It is in no repo and
+      no backup — the single point of unrecoverable loss in the project.
+- [ ] **Phase 2: zh + ko locales.** 329 live, indexed URLs dropped at cut-over
+      under the current scope.
+- [ ] **Repoint the 12 footer links to `/easy-claim`**, which only works via a
+      301. Preserved for now so the port stays verbatim.
+- [ ] **Decide whether `engine/` folds into the Astro build** or stays on
+      Netlify.
+- [ ] Delete the skill backups once happy: `migration-scripts/*.bak-pre-cssfix`
+      under the skill directory.
+
+## Fixed along the way
+
+- [x] **Localiser could not read minified CSS.** The skill assumed Webflow
+      quotes every `url()`; its minifier strips them, and with no whitespace in
+      minified CSS the pattern ran away — 19 multi-kilobyte blobs where there
+      were 30 URLs. Replaced with a `url()` token parser honouring CSS escapes.
+      All 27 URLs now fetch 200.
+- [x] **`d3e54v103j8qbb.cloudfront.net` missing from two host lists.** Webflow's
+      mirror serves images, not just jQuery. Absent from the localiser *and*
+      `check-assets.mjs` — the same blind spot twice, so the gate would have
+      passed a site still served by Webflow. Silent failure.
+- [x] **Comma-joined URL lists.** Webflow's background-video element puts both
+      transcodes in one attribute (`…mp4,…webm`); the scanner swallowed the
+      separator and both URLs, giving one impossible URL and a 403.
+- [x] **Double-encoded filenames.** Some names arrive as `%2520`. One decode
+      pass leaves a literal `%20` in the filename, so reference and file matched
+      byte for byte while a *browser* decoded the reference to a space and
+      404'd — including the logo in the shared nav, so on every page. Names are
+      now decoded until stable and made URL-safe.
+- [x] **Percent-encoded path separators.** Webflow's code-components host emits
+      `…%2Fmodule%2Fwf-manifest.json`; decoding reintroduced the slashes and the
+      download died with `ENOENT`, blocking the whole step on one asset.
+- [x] **Cloudflare email obfuscation.** Re-keyed every response, so the shared
+      footer differed on every page. Had to be undone rather than ported — the
+      obfuscated form is inert without Cloudflare's own decoder. Normalised on
+      *both* sides of the verifier, or it fails all 49 pages correctly-but-
+      uselessly.
+- [x] All six fixes applied to the skill itself, so the next migration inherits
+      them. Backups: `migration-scripts/*.bak-pre-*` under the skill directory.
+
+> [!NOTE]
+> Nothing is committed. `project.jsonc` and `.gitignore` are modified; the rest
+> is new and untracked. `migration/raw/`, `migration/sanity/` and
+> `migration/fixtures/` hold the client's CMS content and are committed on
+> purpose, per `.gitignore`.

@@ -1,0 +1,73 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "62e4b97e5d5e1d7f8cbfe48e",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-17T00:27:24.479Z",
+      "lastUpdated": "2024-10-17T00:27:02.876Z",
+      "createdOn": "2022-07-30T04:54:22.819Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "text": "<p id=\"\">1/<strong id=\"\">582 Karangahape Road<br>Grey Lynn<br>Auckland 1010</strong></p><p id=\"\"><strong id=\"\">09 280 2923 ph<br></strong></p><p id=\"\"><a id=\"\" href=\"mailto:info@ponsonbydoctors.co.nz?subject=Website%20enquiry\">info@ponsonbydoctors.co.nz</a></p>",
+        "parking": "<p id=\"\">We have parking available at the <strong id=\"\">Wilson Carpark</strong> on <strong id=\"\">536 Karangahape Rd</strong>.</p><figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-floatright\" style=\"max-width:40%\" data-rt-type=\"image\" data-rt-align=\"floatright\" data-rt-max-width=\"40%\"><div id=\"\"><img id=\"\" alt=\"\" src=\"https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62e4bf7a6e26a30441f5a8f8_62e39cd7372f076b275aa439_wilson%2520car%2520park%2520(Medium).jpeg\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><ul id=\"\"><li id=\"\">The car park entrance is via Gundry St.</li><li id=\"\">Turn right as you enter the car park</li><li id=\"\">We have 8 Carpark bays marked \"Ponsonby Doctors &amp; Lux Radiology\" along the mural wall.</li></ul><p id=\"\">You may park in here for the duration of your appointment. Kindly vacate the park at the conclusion of your appointment to allow other patients to access these.</p><blockquote>These parking bays are complimentary for your use for the duration of your appointment. Do note that any significant overstays before or beyond the appointment time may result in ticketing by Wilson Carpark agents. If our Wilson Carpark bays are full, please call reception for alternative parking.\"</blockquote><p id=\"\"><strong id=\"\">To get to the clinic:</strong></p><p id=\"\">From the Wilson car park, cross Gundry St and walk down the pedestrian footpath along K road until you reach the <a href=\"https://www.ponsonbydoctors.co.nz/\" target=\"_blank\">Ponsonby Doctors</a> clinic ( look out for the bright LED screen ). We are located within this clinic.</p><p id=\"\">There are currently construction works going on in the building next to us so please keep to the designated footpath.</p>",
+        "google-map-url-part": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12769.132364943462!2d174.74425322374265!3d-36.85964218941807!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x7505855157bb6796!2sPonsonby%20Doctors!5e0!3m2!1sen!2snz!4v1660600600494!5m2!1sen!2snz",
+        "important-message-red": null,
+        "seq": 2,
+        "phone": "(09) 280 2923",
+        "email": "info@ponsonbydoctors.co.nz",
+        "address": "582 Karangahape Road",
+        "city-zip": "Auckland 1011",
+        "hours": "Mon - Fri / 9a - 5p\nSat - Sun / 9a - 12p",
+        "parking-map": {
+          "fileId": "62e58b67069cdf49d8800ce5",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62e58b67069cdf49d8800ce5_map-parking-k-road.png",
+          "alt": null
+        },
+        "photos": [
+          {
+            "fileId": "62e58b67069cdf49d8800ce5",
+            "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62e58b67069cdf49d8800ce5_map-parking-k-road.png",
+            "alt": null
+          },
+          {
+            "fileId": "62e58d91f5e173371bd50af0",
+            "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62e58d91f5e173371bd50af0_wilson%20car%20park%20(Medium).JPG",
+            "alt": null
+          }
+        ],
+        "featured": true,
+        "name": "Ponsonby Doctors",
+        "slug": "ponsonby"
+      }
+    },
+    {
+      "id": "62e4b968dd3aac2f3d0c542e",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-03-29T03:24:12.025Z",
+      "lastUpdated": "2023-03-29T03:22:49.907Z",
+      "createdOn": "2022-07-30T04:54:00.269Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "text": "<p id=\"\">Important! We've closed our Viaduct branch and merged it into our main Ponsonby branch to centralize our team and resources.</p><p id=\"\">All services are now available at our new location, and you'll love our new facility!</p>",
+        "parking": "<p id=\"\">Street parking available in front of our building and throughout the Viaduct area.</p>",
+        "google-map-url-part": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1596.4727224664573!2d174.7591787759885!3d-36.843782594960274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d0d4765f02cb0dd%3A0xca50628b09aa263!2sViaduct%20Doctors!5e0!3m2!1sen!2snz!4v1660600730706!5m2!1sen!2snz",
+        "important-message-red": "<p id=\"\">Important! We've closed our Viaduct branch and merged it into our main Ponsonby branch to centralize our team and resources.</p><p id=\"\">All services are now available at our new location, and you'll love our new facility!</p>",
+        "seq": 1,
+        "phone": "(09) 280 2923",
+        "email": "info@viaductdoctors.co.nz",
+        "address": "125 Customs Street West",
+        "city-zip": "Auckland 1010",
+        "hours": "Mon - Fri / 9a - 5p\nSat - Sun / 9a - 12p",
+        "parking-map": null,
+        "photos": null,
+        "featured": false,
+        "name": "Viaduct Doctors",
+        "slug": "viaduct"
+      }
+    }
+  ]
+}

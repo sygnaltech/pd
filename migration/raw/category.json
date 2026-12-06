@@ -1,0 +1,494 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "6ad6afdd8aad2249fc55af8f",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-10-20T00:38:54.229Z",
+      "lastUpdated": "2026-10-20T00:37:43.503Z",
+      "createdOn": "2026-10-20T00:03:41.163Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "66d7fceac2ccd66e46e9a3f8",
+        "short-name": "Injectables",
+        "hero": null,
+        "icon": {
+          "fileId": "6ad6b7cb5dad66504365be8f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6ad6b7cb5dad66504365be8f_6703451ba7ad6b4120afed09_lips%25201.svg",
+          "alt": null
+        },
+        "brief": "Anti-wrinkle treatments, dermal fillers, biostimulators and other injectable treatments.",
+        "info": null,
+        "seq": 60,
+        "services": null,
+        "svg-icon": null,
+        "name": "Injectables",
+        "slug": "injectables"
+      }
+    },
+    {
+      "id": "6ad6afdd8aad2249fc55af8d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-10-20T00:38:54.229Z",
+      "lastUpdated": "2026-10-20T00:37:43.509Z",
+      "createdOn": "2026-10-20T00:03:40.983Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "66d7fceac2ccd66e46e9a3f8",
+        "short-name": "Sculpting",
+        "hero": null,
+        "icon": {
+          "fileId": "6ad6b7cb5dad66504365be8f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6ad6b7cb5dad66504365be8f_6703451ba7ad6b4120afed09_lips%25201.svg",
+          "alt": null
+        },
+        "brief": "Non-surgical contouring and tightening treatments for the face and body.",
+        "info": null,
+        "seq": 50,
+        "services": null,
+        "svg-icon": null,
+        "name": "Sculpting",
+        "slug": "sculpting"
+      }
+    },
+    {
+      "id": "6ad6afdd8aad2249fc55af8b",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-10-20T00:38:54.229Z",
+      "lastUpdated": "2026-10-20T00:37:43.521Z",
+      "createdOn": "2026-10-20T00:03:40.537Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "66d7fceac2ccd66e46e9a3f8",
+        "short-name": "Lifting",
+        "hero": null,
+        "icon": {
+          "fileId": "6ad6b7cb5dad66504365be8f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6ad6b7cb5dad66504365be8f_6703451ba7ad6b4120afed09_lips%25201.svg",
+          "alt": null
+        },
+        "brief": "Non-surgical treatments to lift and firm the face and body.",
+        "info": null,
+        "seq": 40,
+        "services": null,
+        "svg-icon": null,
+        "name": "Lifting",
+        "slug": "lifting"
+      }
+    },
+    {
+      "id": "6ad6afdd8aad2249fc55af89",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-10-20T00:38:54.229Z",
+      "lastUpdated": "2026-10-20T00:37:43.520Z",
+      "createdOn": "2026-10-20T00:03:40.246Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "66d7fceac2ccd66e46e9a3f8",
+        "short-name": "Laser",
+        "hero": null,
+        "icon": {
+          "fileId": "6ad6b7cb5dad66504365be8f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6ad6b7cb5dad66504365be8f_6703451ba7ad6b4120afed09_lips%25201.svg",
+          "alt": null
+        },
+        "brief": "Laser and light-based treatments for skin resurfacing, pigment and vascular concerns.",
+        "info": null,
+        "seq": 30,
+        "services": null,
+        "svg-icon": null,
+        "name": "Laser",
+        "slug": "laser"
+      }
+    },
+    {
+      "id": "6ad6afdd8aad2249fc55af87",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-10-20T00:38:54.229Z",
+      "lastUpdated": "2026-10-20T00:37:43.506Z",
+      "createdOn": "2026-10-20T00:03:40.141Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "66d7fceac2ccd66e46e9a3f8",
+        "short-name": "Microneedling",
+        "hero": null,
+        "icon": {
+          "fileId": "6ad6b7cb5dad66504365be8f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6ad6b7cb5dad66504365be8f_6703451ba7ad6b4120afed09_lips%25201.svg",
+          "alt": null
+        },
+        "brief": "Collagen induction treatments using fine needles, with or without radiofrequency.",
+        "info": null,
+        "seq": 20,
+        "services": null,
+        "svg-icon": null,
+        "name": "Microneedling",
+        "slug": "microneedling"
+      }
+    },
+    {
+      "id": "6ad6afdd8aad2249fc55af85",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-10-20T00:38:54.229Z",
+      "lastUpdated": "2026-10-20T00:37:43.505Z",
+      "createdOn": "2026-10-20T00:03:39.742Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "66d7fceac2ccd66e46e9a3f8",
+        "short-name": "Medical Peels",
+        "hero": null,
+        "icon": {
+          "fileId": "6ad6b7cb5dad66504365be8f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6ad6b7cb5dad66504365be8f_6703451ba7ad6b4120afed09_lips%25201.svg",
+          "alt": null
+        },
+        "brief": "Chemical peel treatments to resurface and refresh the skin.",
+        "info": null,
+        "seq": 10,
+        "services": null,
+        "svg-icon": null,
+        "name": "Medical Peels",
+        "slug": "medical-peels"
+      }
+    },
+    {
+      "id": "65873b71c30356105e231054",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.643Z",
+      "lastUpdated": "2026-06-07T01:58:44.643Z",
+      "createdOn": "2023-12-23T19:56:33.206Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865cb4dd39833f905ff5a9",
+        "short-name": "Birth Control",
+        "hero": null,
+        "icon": {
+          "fileId": "65873f5d8251c71bb615911c",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/65873f5d8251c71bb615911c_heart3.svg",
+          "alt": null
+        },
+        "brief": null,
+        "info": null,
+        "seq": null,
+        "services": null,
+        "svg-icon": null,
+        "name": "Birth Control",
+        "slug": "birth-control"
+      }
+    },
+    {
+      "id": "65869e5e7efa8f55630b31cf",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.798Z",
+      "lastUpdated": "2026-06-07T01:58:44.798Z",
+      "createdOn": "2023-12-23T08:46:22.612Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865cb4dd39833f905ff5a9",
+        "short-name": "Sexual Health",
+        "hero": null,
+        "icon": {
+          "fileId": "65874a5900b6fda9e57fc1d4",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65874a5900b6fda9e57fc1d4_gender1.svg",
+          "alt": null
+        },
+        "brief": null,
+        "info": null,
+        "seq": null,
+        "services": null,
+        "svg-icon": null,
+        "name": "Sexual Health",
+        "slug": "sexual-health"
+      }
+    },
+    {
+      "id": "6493addeae9f756cf4cfe5ac",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.792Z",
+      "lastUpdated": "2026-06-07T01:58:44.792Z",
+      "createdOn": "2023-06-22T02:11:42.504Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865cc11744e63eb4dfa85f",
+        "short-name": "Wellness Services",
+        "hero": null,
+        "icon": {
+          "fileId": "622e2b1a1af3d4e2fffe61d9",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/622e2b1a1af3d4e2fffe61d9_doctor.svg",
+          "alt": null
+        },
+        "brief": "Keep your health at its best with our well-person checks for men & women.",
+        "info": "<p id=\"\">Keep your health at its best with our well-person checks for men &amp; women.</p><p id=\"\">‍</p><p id=\"\">‍</p>",
+        "seq": 100,
+        "services": null,
+        "svg-icon": null,
+        "name": "Wellness Services",
+        "slug": "wellness"
+      }
+    },
+    {
+      "id": "63a9393860216a57fd9c3cbe",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.790Z",
+      "lastUpdated": "2026-06-07T01:58:44.790Z",
+      "createdOn": "2022-12-26T06:03:36.648Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865d2c4e6d96032686752a",
+        "short-name": "Ultrasound Guided Injections",
+        "hero": null,
+        "icon": {
+          "fileId": "63aab369dd127947e9c80bea",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/63aab369dd127947e9c80bea_white%20injection.svg",
+          "alt": null
+        },
+        "brief": "Ultrasound Guided Injections",
+        "info": "<h1 id=\"\">Ultrasound Guided Injections</h1><p>‍</p>",
+        "seq": 10,
+        "services": null,
+        "svg-icon": null,
+        "name": "Ultrasound Guided Injections",
+        "slug": "ultrasound-guided-injections"
+      }
+    },
+    {
+      "id": "637bfde4160fdd4336670759",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.649Z",
+      "lastUpdated": "2026-06-07T01:58:44.649Z",
+      "createdOn": "2022-11-21T22:38:28.708Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865cc11744e63eb4dfa85f",
+        "short-name": "Psychological Counseling",
+        "hero": null,
+        "icon": {
+          "fileId": "637c002ffaeaa7eb7db1077d",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/637c002ffaeaa7eb7db1077d_psych.svg",
+          "alt": null
+        },
+        "brief": "Psychological Counseling",
+        "info": "<p id=\"\">Psychological Counseling</p><p>‍</p>",
+        "seq": 40,
+        "services": null,
+        "svg-icon": null,
+        "name": "Psychological Counseling",
+        "slug": "psychology"
+      }
+    },
+    {
+      "id": "6279ccded1194f5e2dfe453d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.795Z",
+      "lastUpdated": "2026-06-07T01:58:44.795Z",
+      "createdOn": "2022-05-10T02:24:30.663Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865caae22b9fb1ee8bc46e",
+        "short-name": "Skin & Cosmetic",
+        "hero": {
+          "fileId": "622e31780b7ecbf2c9e486e5",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/622e31780b7ecbf2c9e486e5_sti%20lesly-juarez-1AhGNGKuhR0-unsplash%20(Medium).jpg",
+          "alt": null
+        },
+        "icon": {
+          "fileId": "6703451ba7ad6b4120afed09",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6703451ba7ad6b4120afed09_lips%201.svg",
+          "alt": null
+        },
+        "brief": "Mole checks, minor skin surgery, and cosmetic services including anti-wrinkle treatments.",
+        "info": "<h1 id=\"\">Skin &amp; Cosmetic Services</h1><p id=\"\">We are a small, friendly clinic situated in the viaduct that offers high quality, personalised medical, accident and emergency services on a ‘walk-in’ basis.</p><p id=\"\">Our skin specialist Dr. Lee is an expert in cosmetic services as well, including anti-wrinkle treatments.</p><p id=\"\">‍</p><p id=\"\">‍</p>",
+        "seq": 25,
+        "services": null,
+        "svg-icon": null,
+        "name": "Skin & Cosmetic Services",
+        "slug": "skin"
+      }
+    },
+    {
+      "id": "622e2b1f1af3d4e054fe61de",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.653Z",
+      "lastUpdated": "2026-06-07T01:58:44.653Z",
+      "createdOn": "2022-03-13T17:34:23.742Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865cc11744e63eb4dfa85f",
+        "short-name": "Well-Person Checks",
+        "hero": null,
+        "icon": {
+          "fileId": "622e2b1a1af3d4e2fffe61d9",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/622e2b1a1af3d4e2fffe61d9_doctor.svg",
+          "alt": null
+        },
+        "brief": "Keep your health at its best with our well-person checks for men & women.",
+        "info": null,
+        "seq": 30,
+        "services": [],
+        "svg-icon": null,
+        "name": "Well-Person Checks",
+        "slug": "well-person"
+      }
+    },
+    {
+      "id": "62296a1920ec669a07420a13",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.742Z",
+      "lastUpdated": "2026-06-07T01:58:44.742Z",
+      "createdOn": "2022-02-19T19:28:36.752Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865c9cf416b9312970aede",
+        "short-name": "A&E",
+        "hero": {
+          "fileId": "62296a1920ec668a96420a30",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec668a96420a30_61ee01252bb050b9f1c36402_bermix-studio-m0hz75hjXEo-unsplash%2520(Medium).jpeg",
+          "alt": null
+        },
+        "icon": {
+          "fileId": "62296a1920ec6628a3420a3f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec6628a3420a3f_2%20ambulance%20(1).svg",
+          "alt": null
+        },
+        "brief": "We deal with minor accidents and urgent medical care. Walk-ins and same-day appointments available.",
+        "info": "<p>We are a small, friendly clinic situated in the heart of Ponsonby that offers high quality, personalised medical, accident and emergency services on a ‘walk-in’ basis.<strong><br></strong></p><blockquote><strong>We aim to provide a 360 wrap-around service, ranging from emergency care to general health checks.</strong></blockquote><p>We are a small, friendly clinic situated in the heart of Ponsonby that offers high quality, personalised medical, accident and emergency services on a ‘walk-in’ basis.<strong><br></strong></p><h2><em>No appointments necessary - just walk in!</em><strong><em><br></em></strong></h2><p>If you prefer to have certainty about time of visit, we offer an user-friendly appointment system - simply click the BOOK NOW button at the top of every page on our website.<strong>‍</strong></p><p><strong>Our hours of operation are above, at the top of every page.<br></strong></p><p>We've established a later closing time to make it easier for Ponsonby residents who work the typical 8-5pm workday schedule. In Ponsonby most GP services are no longer available after 5pm, so our team has committed to providing after-hours care for our local population.<strong><br></strong></p><p><strong>We aim to provide a 360 wrap-around service, ranging from emergency care to general health checks.</strong></p><p>‍</p>",
+        "seq": 10,
+        "services": [],
+        "svg-icon": null,
+        "name": "Accident & Urgent Care",
+        "slug": "urgent"
+      }
+    },
+    {
+      "id": "62296a1920ec66844e420a21",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.786Z",
+      "lastUpdated": "2026-06-07T01:58:44.786Z",
+      "createdOn": "2022-02-19T19:28:32.885Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": null,
+        "short-name": "More",
+        "hero": null,
+        "icon": {
+          "fileId": "62296a1920ec6661e9420a40",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec6661e9420a40_2%20heart.svg",
+          "alt": null
+        },
+        "brief": "We offer a variety of other services including driver's license certification, iron infusion, and minor skin surgery.",
+        "info": "",
+        "seq": 50,
+        "services": [],
+        "svg-icon": null,
+        "name": "More",
+        "slug": "more"
+      }
+    },
+    {
+      "id": "62296a1920ec662283420a0a",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.738Z",
+      "lastUpdated": "2026-06-07T01:58:44.738Z",
+      "createdOn": "2022-02-19T19:28:30.808Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865d2c4e6d96032686752a",
+        "short-name": "General Medical",
+        "hero": {
+          "fileId": "62296a1920ec669bde420a2f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec669bde420a2f_61ee01252bb05088c1c363e8_cdc-TDoPeUSOD1c-unsplash%2520(Medium).jpeg",
+          "alt": null
+        },
+        "icon": {
+          "fileId": "62296a1920ec661bef420a41",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec661bef420a41_2%20stethoscope%20(1).svg",
+          "alt": null
+        },
+        "brief": "Check out our full range of medical care services, including wellness checks, sexual health & maternity care.",
+        "info": "<p>We are a small, friendly clinic situated in the heart of Ponsonby that offers high quality, personalised medical services on an appointment or ‘walk-in’ basis.<strong><br></strong></p><blockquote><strong>We aim to provide a 360 wrap-around service, ranging from general health checks to specialist health needs.<br></strong></blockquote><h2><em>No appointments necessary - just walk in!</em><strong><em><br></em></strong></h2><p>If you prefer to have certainty about time of visit, we offer an user-friendly appointment system - simply click the BOOK NOW button at the top of every page on our website.<strong>‍</strong></p><p><strong>Our hours of operation are above, at the top of every page.<br></strong></p><p>We've established a later closing time to make it easier for Ponsonby residents who work the typical 8-5pm workday schedule. In Ponsonby most GP services are no longer available after 5pm, so our team has committed to providing after-hours care for our local population.<strong><br></strong></p><p><strong>We aim to provide a 360 wrap-around service, for all your health needs.</strong></p><p>‍</p>",
+        "seq": 1,
+        "services": [],
+        "svg-icon": null,
+        "name": "General Medical Care",
+        "slug": "medical"
+      }
+    },
+    {
+      "id": "62296a1920ec6649894209f7",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.714Z",
+      "lastUpdated": "2026-06-07T01:58:44.714Z",
+      "createdOn": "2022-02-19T19:28:29.921Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865d2c4e6d96032686752a",
+        "short-name": "Imaging",
+        "hero": {
+          "fileId": "62296a1920ec66055e420a2e",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec66055e420a2e_620af09b606b6f79d6db5208_national-cancer-institute-XrLSV-CKmuQ-unsplash%2520(Medium).jpeg",
+          "alt": null
+        },
+        "icon": {
+          "fileId": "62296a1920ec660052420a42",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec660052420a42_2%20rotate.svg",
+          "alt": null
+        },
+        "brief": "We have partnered with a local Imaging Service provider to expediate your Imaging referrals.",
+        "info": "<p>Ponsonby Doctors provides on-site imaging services through our partner <a href=\"https://luxradiology.co.nz\" target=\"_blank\">Lux Radiology</a>.</p><p>‍</p>",
+        "seq": 100,
+        "services": [],
+        "svg-icon": null,
+        "name": "Imaging Services",
+        "slug": "imaging"
+      }
+    },
+    {
+      "id": "62296a1920ec66958d4209e4",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:58:44.721Z",
+      "lastUpdated": "2026-06-07T01:58:44.721Z",
+      "createdOn": "2022-02-19T19:28:28.240Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic": "65865d2c4e6d96032686752a",
+        "short-name": "COVID-19 Swabs",
+        "hero": {
+          "fileId": "62296a1920ec664a86420a2d",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec664a86420a2d_61ee01252bb0506981c363e6_WhatsApp%2520Image%25202020-09-03%2520at%252007.20.23.jpeg",
+          "alt": null
+        },
+        "icon": {
+          "fileId": "62296a1920ec660d61420a3e",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec660d61420a3e_2%20virus.svg",
+          "alt": null
+        },
+        "brief": "We offer PCR swabs & Rapid Antigen Tests (RATs) for symptomatic patients AND international travel certification.",
+        "info": "",
+        "seq": 20,
+        "services": [],
+        "svg-icon": null,
+        "name": "COVID-19 Testing",
+        "slug": "covid"
+      }
+    }
+  ]
+}

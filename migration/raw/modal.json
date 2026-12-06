@@ -1,0 +1,338 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "67d33f6d9302e1c8baf7f148",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-11-20T21:04:35.473Z",
+      "lastUpdated": "2026-11-06T07:05:37.626Z",
+      "createdOn": "2025-03-13T20:26:21.083Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": true,
+        "show-from-date": "2026-11-06T00:00:00.000Z",
+        "show-to-date": "2026-11-08T05:00:00.000Z",
+        "image": {
+          "fileId": "66ab223ea77e1c7a14bf7d78",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66ab223ea77e1c7a14bf7d78_james-garman--wIkbV226lw-unsplash.jpg",
+          "alt": null
+        },
+        "content": "<h1>We're Closed Saturday &amp; Sunday!</h1><p><strong>Our clinic is closed on Sat Nov 7th &amp; Sun Nov 8th. </strong></p><p>We are open Monday, and there are available appointments through the week. Please book your appointment online via our website.</p><p><em>Thank you!</em></p>",
+        "button": "Book an Appointment Now",
+        "button-1-service": null,
+        "link": "/services",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Closed Sunday",
+        "slug": "closed-weekend"
+      }
+    },
+    {
+      "id": "679a9d2a5d3567807c331fc6",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-04-01T07:17:45.496Z",
+      "lastUpdated": "2026-04-01T02:47:07.877Z",
+      "createdOn": "2025-01-29T21:27:06.003Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2026-03-26T21:00:00.000Z",
+        "show-to-date": "2026-03-29T05:30:00.000Z",
+        "image": {
+          "fileId": "697bdaa3fa1009012b83d7a2",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/697bdaa3fa1009012b83d7a2_beach.jpg",
+          "alt": null
+        },
+        "content": "<h1>We're Closed Sunday!</h1><p>Ponsonby Doctors is closed on <strong>Sun Mar 29th</strong>.</p><p>We re-open Monday. </p><p><em>Thank you for your understanding!</em></p>",
+        "button": "Book an Appointment Today",
+        "button-1-service": null,
+        "link": "/services",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Closed this weekend ",
+        "slug": "closed-this-weekend"
+      }
+    },
+    {
+      "id": "673e64171701e74fbb46ae9d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-11-27T05:00:27.735Z",
+      "lastUpdated": "2024-11-27T04:06:59.265Z",
+      "createdOn": "2024-11-20T22:35:03.624Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2024-11-23T11:00:00.000Z",
+        "show-to-date": "2024-11-30T11:00:00.000Z",
+        "image": {
+          "fileId": "66ab3514ecc8c1ee61270898",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66ab3514ecc8c1ee61270898_RAC-46.webp",
+          "alt": null
+        },
+        "content": "<h1 id=\"\">Fees Update</h1><h2 id=\"\">1st Dec 2024</h2><p id=\"\">Due to rising costs, Ponsonby Doctors will be increasing our fees for all bookings made on or after <strong id=\"\">Sun Dec 1st 2024</strong>. </p><h2 id=\"\">Enrol with us!</h2><p id=\"\"><strong id=\"\">For the lowest fees, enrol with us.</strong></p><p id=\"\">Enroling with Ponsonby Doctors as your GP ensures that government funding is available for applicable services. <br></p>",
+        "button": "Enrol Online Today.",
+        "button-1-service": null,
+        "link": "/enrol",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Fees Update",
+        "slug": "fees-update"
+      }
+    },
+    {
+      "id": "670dc79cf41528e524997296",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-03-10T19:07:45.434Z",
+      "lastUpdated": "2026-02-27T01:49:09.045Z",
+      "createdOn": "2024-10-15T01:38:36.791Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2026-02-05T05:00:00.000Z",
+        "show-to-date": "2026-02-06T00:00:00.000Z",
+        "image": {
+          "fileId": "670dcc11c5395e9db28a0a3c",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/670dcc11c5395e9db28a0a3c_2024-10-15%201600x1068%20cdc-uN8TV9Pw2ik-unsplash.avif",
+          "alt": null
+        },
+        "content": "<h1 id=\"\">Open Waitangi Day!</h1><p id=\"\">We are open on Waitangi Day<strong id=\"\">, </strong>Friday Feb 6th, from <strong id=\"\">9 am - 1 pm</strong>. </p><p id=\"\"><em id=\"\">Public holiday rates apply.</em></p>",
+        "button": "Book an Appointment Today.",
+        "button-1-service": null,
+        "link": "/services",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Labour Day",
+        "slug": "labour-day"
+      }
+    },
+    {
+      "id": "66c6998a388be8756fe5108e",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-11-29T04:06:29.869Z",
+      "lastUpdated": "2024-11-29T04:06:21.972Z",
+      "createdOn": "2024-08-22T01:51:06.641Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2024-08-22T01:51:00.000Z",
+        "show-to-date": "2024-09-15T11:00:00.000Z",
+        "image": {
+          "fileId": "66c69473198ef285781662b6",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66c69473198ef285781662b6_memetican_high_resolution_photo_quality_depth_of_field_variant_b57f90a5-84a3-47c3-afe5-726e4acc.webp",
+          "alt": null
+        },
+        "content": "<h2 id=\"\"><strong id=\"\">Elevate Your Look with Profhilo® Structura!</strong></h2><p id=\"\">Ponsonby Doctors Skin Clinic now offers a revolutionary new skin treatment from Italy known as Profhilo® Structura.</p><p id=\"\"><em id=\"\">Learn more or book a treatment below.</em></p><blockquote id=\"\"><strong id=\"\">SPECIAL<br>One-Off Introductory Offer:</strong> <br>Prepay and book in for 2 treatments by 15th Sep for just $1500 (normally $1800). Start your skin transformation today!<br></blockquote>",
+        "button": "Book a Treatment Now.",
+        "button-1-service": "66c6584c219bc4bc5c089fc4",
+        "link": "/services/profhilo-structura",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Profhilo Structura",
+        "slug": "profhilo-structura"
+      }
+    },
+    {
+      "id": "66ab49c66fedbc3db74bd68c",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-08-01T08:41:58.589Z",
+      "lastUpdated": "2024-08-01T08:39:34.470Z",
+      "createdOn": "2024-08-01T08:39:34.470Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2024-08-01T00:00:00.000Z",
+        "show-to-date": "2030-08-01T00:00:00.000Z",
+        "image": {
+          "fileId": "66ab3514ecc8c1ee61270898",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/66ab3514ecc8c1ee61270898_RAC-46.webp",
+          "alt": null
+        },
+        "content": "<h1 id=\"\">Enrol with us!</h1><h2 id=\"\">Now opening Sundays</h2><p id=\"\"><strong id=\"\">Looking for a General Practitioner (GP) in Ponsonby?</strong></p><p id=\"\">Look no further! Our boutique practice is now accepting new patients.</p><p id=\"\">We offer a range of services including primary health care, as well as accident and urgent medical care on both an appointment and walk-in basis.<br></p><p id=\"\">We have also begun opening regular Sundays 0900-1400hrs from start of April 2024. Please book an appointment in advanced to not miss out!</p>",
+        "button": "Enrol with Us Today.",
+        "button-1-service": null,
+        "link": "/enrol",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Enrol + Sundays",
+        "slug": "enrol-sundays"
+      }
+    },
+    {
+      "id": "66ab245793340e7b1279de19",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-01-29T23:01:44.857Z",
+      "lastUpdated": "2026-01-25T10:32:29.239Z",
+      "createdOn": "2024-08-01T05:59:51.695Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2025-12-10T00:00:00.000Z",
+        "show-to-date": "2026-01-05T04:00:00.000Z",
+        "image": {
+          "fileId": "674001606e5c25cf020e9be4",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/674001606e5c25cf020e9be4_memetican_A_medium_wide_shot_of_a_stunning_white_Christmas.avif",
+          "alt": null
+        },
+        "content": "<h1 id=\"\">Holiday Operating Hours</h1><p id=\"\">This holiday season, Ponsonby Doctors will be open during these hours; <br></p><ul id=\"\"><li id=\"\"><strong id=\"\">25th Dec</strong> - CLOSED<br></li><li id=\"\"><strong id=\"\">26th - 28th Dec</strong> - 9am to 1pm</li><li id=\"\"><strong id=\"\">29th - 31st Dec</strong> - 8am to 5pm</li><li id=\"\">‍<strong id=\"\">1st - 4th Jan </strong>- 9am to 1pm</li></ul><p id=\"\"><em id=\"\">We're open during our normal hours throughout the rest of the holiday season.</em></p><p id=\"\"><strong id=\"\">Please note that on public on holidays there is a 15% surcharge. </strong></p><h2 id=\"\"><strong id=\"\">Immigration Medicals</strong></h2><p id=\"\">Our Immigration Medical services will <em id=\"\">not be available</em> from <strong id=\"\">24st Dec</strong> until <strong id=\"\">5th Jan</strong>, due to reduced holiday staffing. </p><p id=\"\"><em id=\"\">Thank you, and enjoy the holidays! </em></p><p id=\"\"><a id=\"\" href=\"mailto:info@ponsonbydoctors.co.nz\">Send us an email</a> if you need to clarify anything.</p>",
+        "button": "Click for our Website",
+        "button-1-service": null,
+        "link": "/services",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Holidays",
+        "slug": "holidays"
+      }
+    },
+    {
+      "id": "66ab241cc5a04c6a7e663eb7",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:52:46.331Z",
+      "lastUpdated": "2026-06-06T22:26:28.808Z",
+      "createdOn": "2024-08-01T05:58:52.225Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2024-08-01T00:00:00.000Z",
+        "show-to-date": "2030-08-01T00:00:00.000Z",
+        "image": {
+          "fileId": "66ab3514ecc8c1ee61270898",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66ab3514ecc8c1ee61270898_RAC-46.webp",
+          "alt": null
+        },
+        "content": "<h1>Enrol with us!</h1><h2>Try our online enrolment </h2><p><strong>Looking for a General Practitioner (GP) in Ponsonby?</strong></p><p>Look no further! Our boutique practice is now accepting new patients.</p><p>We offer a range of services including primary health care, as well as accident and urgent medical care on both an appointment and walk-in basis.<br></p><p><em>We are also open Sundays from 9am - 2pm. Please book an appointment in advance to not miss out!</em></p>",
+        "button": "Enrol Online Today.",
+        "button-1-service": null,
+        "link": "/enrol",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Enrol",
+        "slug": "enrol"
+      }
+    },
+    {
+      "id": "66ab23bdf46f653d7d36da77",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-05-08T04:49:08.773Z",
+      "lastUpdated": "2026-04-25T09:35:38.699Z",
+      "createdOn": "2024-08-01T05:57:17.306Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2026-04-01T00:00:00.000Z",
+        "show-to-date": "2026-04-06T06:00:00.000Z",
+        "image": {
+          "fileId": "66ab23aa9700fc1cf91c91af",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66ab23aa9700fc1cf91c91af_2bf409ee0c1f2f368b49715fb9384ddbfe6ade12.png",
+          "alt": null
+        },
+        "content": "<h1>We are Closed for Easter Weekend</h1><p>Ponsonby Doctors is closed over the Easter Weekend from <strong>Friday Apr 3rd</strong> through <strong>Monday Apr 6th</strong>.</p><p>Normal hours will resume on <strong>Tues Apr 7th</strong>. </p><p>For urgent needs please call healthline for 24/7 free health advice at <strong>0800 611 116</strong> or visit Ascot White Cross Accident &amp; Medical Clinic at 90 Greenlane Road, East Remuera.</p><p>For <em>emergencies </em>please go to Auckland City Hospital emergency department.</p><p>Thank you! </p>",
+        "button": "Book an Appointment Today.",
+        "button-1-service": null,
+        "link": "/services",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Easter",
+        "slug": "easter"
+      }
+    },
+    {
+      "id": "66ab23323c571c2cc999bd5d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-08-22T02:09:29.360Z",
+      "lastUpdated": "2024-08-22T02:08:07.455Z",
+      "createdOn": "2024-08-01T05:54:58.267Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2024-05-01T00:00:00.000Z",
+        "show-to-date": "2024-10-01T00:00:00.000Z",
+        "image": {
+          "fileId": "66ab232e1d8e981579507357",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/66ab232e1d8e981579507357_540c0f0af38d880da7ebc8d7a25b84abfb893182%5B1%5D.jpeg",
+          "alt": null
+        },
+        "content": "<h1 id=\"\">Protect Yourself with a Flu Vaccination</h1><p id=\"\"><strong id=\"\">Protect yourself and your loved ones from the flu by getting a flu vaccination. </strong><br></p><p id=\"\">The flu can have serious consequences, especially for those who are older, have certain medical conditions, or who have a compromised immune system.</p><p id=\"\">Getting vaccinated also helps protect the broader community by reducing the spread of the virus. </p><p id=\"\">It's quick, easy, and convenient - schedule your flu vaccination today.</p>",
+        "button": "Book a Flu Vaccination Now.",
+        "button-1-service": "6434a3408805d3e4767a67e1",
+        "link": "/services/flu-vaccination",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Flu Vaccination",
+        "slug": "flu-vaccination"
+      }
+    },
+    {
+      "id": "66ab22c8b9f0230e18bd9164",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-08-01T07:41:17.962Z",
+      "lastUpdated": "2024-08-01T07:07:29.492Z",
+      "createdOn": "2024-08-01T05:53:12.959Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2024-08-01T00:00:00.000Z",
+        "show-to-date": "2024-08-08T00:00:00.000Z",
+        "image": null,
+        "content": "<h1 id=\"\">We're closed for ANZAC day!</h1><p id=\"\">Ponsonby Doctors will be closed for ANZAC day, and will reopen with normal hours on Friday morning.</p><p id=\"\"><em id=\"\">Have a wonderful holiday break!</em></p>",
+        "button": "Book an Appointment Today",
+        "button-1-service": null,
+        "link": "/services",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Closed ANZAC",
+        "slug": "closed-anzac"
+      }
+    },
+    {
+      "id": "66ab225cb07f3d47bb6bc540",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-07T01:52:46.331Z",
+      "lastUpdated": "2026-06-07T00:13:19.070Z",
+      "createdOn": "2024-08-01T05:51:24.089Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "enabled": false,
+        "show-from-date": "2024-11-28T19:00:00.000Z",
+        "show-to-date": "2024-12-01T05:00:00.000Z",
+        "image": {
+          "fileId": "66ab223ea77e1c7a14bf7d78",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66ab223ea77e1c7a14bf7d78_james-garman--wIkbV226lw-unsplash.jpg",
+          "alt": null
+        },
+        "content": "<h1 id=\"\">We're Closed this Sunday</h1><p id=\"\">We will be closed on <strong id=\"\">Sunday, Dec 1, 2024</strong>. We will resume our Sunday services next week. </p><p id=\"\">There are available appointments on Monday and through the week. Please book your appointment online via our website.</p><p id=\"\"><em id=\"\">Thank you!</em></p>",
+        "button": "Book an Appointment Now",
+        "button-1-service": null,
+        "link": "/services",
+        "button-2": null,
+        "link-2": null,
+        "artwork": null,
+        "name": "Closed 2-Days",
+        "slug": "closed"
+      }
+    }
+  ]
+}

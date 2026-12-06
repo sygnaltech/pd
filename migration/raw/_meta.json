@@ -1,0 +1,87 @@
+{
+  "siteId": "62296a1920ec667f814208e2",
+  "pulledAt": "2026-12-06T02:31:16.868Z",
+  "source": "mcp-dump",
+  "summary": [
+    {
+      "name": "doctor",
+      "total": 12,
+      "live": 8
+    },
+    {
+      "name": "category",
+      "total": 18,
+      "live": 18
+    },
+    {
+      "name": "article",
+      "total": 12,
+      "live": 12
+    },
+    {
+      "name": "service",
+      "total": 73,
+      "live": 56
+    },
+    {
+      "name": "review",
+      "total": 89,
+      "live": 83
+    },
+    {
+      "name": "location",
+      "total": 2,
+      "live": 2
+    },
+    {
+      "name": "photo",
+      "total": 8,
+      "live": 8
+    },
+    {
+      "name": "alert",
+      "total": 2,
+      "live": 2
+    },
+    {
+      "name": "clinic",
+      "total": 8,
+      "live": 8
+    },
+    {
+      "name": "partner",
+      "total": 4,
+      "live": 4
+    },
+    {
+      "name": "serviceItem",
+      "total": 8,
+      "live": 8
+    },
+    {
+      "name": "eligibility",
+      "total": 10,
+      "live": 10
+    },
+    {
+      "name": "modal",
+      "total": 12,
+      "live": 12
+    },
+    {
+      "name": "concern",
+      "total": 30,
+      "live": 29
+    },
+    {
+      "name": "treatment",
+      "total": 7,
+      "live": 7
+    },
+    {
+      "name": "faq",
+      "total": 15,
+      "live": 15
+    }
+  ]
+}

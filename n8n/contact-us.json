@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "4eb1125f-ad4f-41d7-8946-a16fe276a8be",
+        "options": {}
+      },
+      "id": "b3a71fc2-4ce5-4501-9073-6b65a8104cef",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1.1,
+      "position": [
+        880,
+        464
+      ],
+      "webhookId": "4eb1125f-ad4f-41d7-8946-a16fe276a8be"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "https://docs.google.com/spreadsheets/d/1p4y80EPy610PqSjXsNRTfgb_yK-vKM1u_hNkaHZiwro/edit?gid=908878647#gid=908878647",
+          "mode": "url"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 908878647,
+          "mode": "list",
+          "cachedResultName": "Test",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1p4y80EPy610PqSjXsNRTfgb_yK-vKM1u_hNkaHZiwro/edit#gid=908878647"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "timestamp",
+              "displayName": "timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "timestamp_nzt",
+              "displayName": "timestamp_nzt",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "type",
+              "displayName": "type",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "item",
+              "displayName": "item",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "value",
+              "displayName": "value",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "utm_source",
+              "displayName": "utm_source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "utm_campaign",
+              "displayName": "utm_campaign",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "utm_content",
+              "displayName": "utm_content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "utm_term",
+              "displayName": "utm_term",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "utm_network",
+              "displayName": "utm_network",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "transaction_id",
+              "displayName": "transaction_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "referer",
+              "displayName": "referer",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "test",
+              "displayName": "test",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "ip",
+              "displayName": "ip",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Date",
+              "displayName": "Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "category",
+              "displayName": "category",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "product/service",
+              "displayName": "product/service",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "00fc58ca-94b8-4298-b05c-40e59e5da4f6",
+      "name": "Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.2,
+      "position": [
+        1328,
+        464
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "3",
+          "name": "Google Sheets | Sygnal"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "fields": {
+          "values": [
+            {
+              "name": "timestamp",
+              "stringValue": "={{ $now }}"
+            },
+            {
+              "name": "type",
+              "stringValue": "={{ $json[\"body\"][\"xtr_type\"] }}"
+            },
+            {
+              "name": "city",
+              "stringValue": "={{ $json[\"body\"][\"geocoded_city\"] }}"
+            },
+            {
+              "name": "country",
+              "stringValue": "={{ $json[\"body\"][\"geocoded_country\"] }}"
+            },
+            {
+              "name": "transaction_id",
+              "stringValue": "={{ $json[\"body\"][\"id\"] }}"
+            },
+            {
+              "name": "email",
+              "stringValue": "={{ $json[\"body\"][\"Email\"] }}"
+            },
+            {
+              "name": "utm_source",
+              "stringValue": "={{ $json[\"body\"][\"xtr_utm_source\"] }}"
+            },
+            {
+              "name": "utm_campaign",
+              "stringValue": "={{ $json[\"body\"][\"xtr_utm_campaign\"] }}"
+            },
+            {
+              "name": "utm_content",
+              "stringValue": "={{ $json[\"body\"][\"xtr_utm_content\"] }}"
+            },
+            {
+              "name": "utm_term",
+              "stringValue": "={{ $json[\"body\"][\"xtr_utm_term\"] }}"
+            },
+            {
+              "name": "utm_network",
+              "stringValue": "={{ $json[\"body\"][\"xtr_utm_network\"] }}"
+            },
+            {
+              "name": "referrer",
+              "stringValue": "={{ $json[\"body\"][\"xtr_referrer\"] }}"
+            }
+          ]
+        },
+        "include": "none",
+        "options": {}
+      },
+      "id": "9086ecb6-0bba-41d9-a82e-8b9224f8b818",
+      "name": "Edit Fields",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.2,
+      "position": [
+        1104,
+        464
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "fc5bcf36329a190df4da20d969f2d84aee67092908ee453ae020cb52acdafae6"
+  }
+}

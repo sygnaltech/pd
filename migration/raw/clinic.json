@@ -1,0 +1,314 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "672979c57f6587d3dc401e36",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-08-24T01:07:06.182Z",
+      "lastUpdated": "2026-08-24T01:04:45.418Z",
+      "createdOn": "2024-11-05T01:49:57.301Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic-page-path": "/clinics/corporate-health-clinic",
+        "featured": false,
+        "full-name": "Corporate Health",
+        "icon": {
+          "fileId": "67299aba70f000c584774fe8",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/67299aba70f000c584774fe8_corporate%20-%20white.svg",
+          "alt": null
+        },
+        "seq": null,
+        "image": {
+          "fileId": "6729800179d42fdd90bf7fe9",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6729800179d42fdd90bf7fe9_corporate%20health%20hero.avif",
+          "alt": null
+        },
+        "photos": null,
+        "color": null,
+        "info": null,
+        "credentials": null,
+        "related-clinics": [
+          "65865d2c4e6d96032686752a",
+          "65865cc11744e63eb4dfa85f",
+          "6711aafa611fbcd55c97c9d3"
+        ],
+        "reviews-permitted": false,
+        "name": "Corporate Health Clinic",
+        "slug": "corporate-health-clinic"
+      }
+    },
+    {
+      "id": "6711aafa611fbcd55c97c9d3",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-08-24T01:07:06.182Z",
+      "lastUpdated": "2026-08-24T01:04:53.685Z",
+      "createdOn": "2024-10-18T00:25:30.086Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic-page-path": "/clinics/immigration",
+        "featured": true,
+        "full-name": "Immigration Clinic",
+        "icon": {
+          "fileId": "6711b13e88cf85438ab2e3c5",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6711b13e88cf85438ab2e3c5_airplane%20-%20white.svg",
+          "alt": null
+        },
+        "seq": null,
+        "image": {
+          "fileId": "6711b432fb83cb2978a59e03",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6711b432fb83cb2978a59e03_immigration%20medicals.avif",
+          "alt": null
+        },
+        "photos": null,
+        "color": "#e8a723",
+        "info": "<p id=\"\">#f4c542</p><p>‍</p>",
+        "credentials": null,
+        "related-clinics": [
+          "65865d2c4e6d96032686752a"
+        ],
+        "reviews-permitted": true,
+        "name": "Immigration Clinic",
+        "slug": "immigration"
+      }
+    },
+    {
+      "id": "66d7fceac2ccd66e46e9a3f8",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-08-24T01:07:06.182Z",
+      "lastUpdated": "2026-08-24T01:05:02.974Z",
+      "createdOn": "2024-09-04T06:23:38.770Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic-page-path": "/clinics/cosmetic-clinic",
+        "featured": true,
+        "full-name": "Cosmetic Skin Clinic",
+        "icon": {
+          "fileId": "6703451ba7ad6b4120afed09",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6703451ba7ad6b4120afed09_lips%201.svg",
+          "alt": null
+        },
+        "seq": null,
+        "image": {
+          "fileId": "67197fe8addf539f2c50317f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/67197fe8addf539f2c50317f_woman.webp",
+          "alt": null
+        },
+        "photos": [
+          {
+            "fileId": "65640f56d5e8f3325f9ebc88",
+            "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/65640f56d5e8f3325f9ebc88_trilift-3-elements.webp",
+            "alt": null
+          },
+          {
+            "fileId": "659b6b98abd99e2054f55165",
+            "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/659b6b98abd99e2054f55165_angelica-echeverry-5KY5LP_zc44-unsplash.webp",
+            "alt": null
+          }
+        ],
+        "color": "#9b59b6",
+        "info": null,
+        "credentials": [
+          {
+            "fileId": "66a20564655c20dbd4e634c9",
+            "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66a20564655c20dbd4e634c9_NZSCM%20logo.png",
+            "alt": null
+          }
+        ],
+        "related-clinics": [
+          "65865caae22b9fb1ee8bc46e"
+        ],
+        "reviews-permitted": false,
+        "name": "Cosmetic Skin Clinic",
+        "slug": "cosmetic-clinic"
+      }
+    },
+    {
+      "id": "65865d2c4e6d96032686752a",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-08-24T01:07:06.182Z",
+      "lastUpdated": "2026-08-24T01:05:11.893Z",
+      "createdOn": "2023-12-23T04:08:12.406Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic-page-path": "/clinics/general",
+        "featured": true,
+        "full-name": "General Health",
+        "icon": {
+          "fileId": "622e2b1a1af3d4e2fffe61d9",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/622e2b1a1af3d4e2fffe61d9_doctor.svg",
+          "alt": null
+        },
+        "seq": null,
+        "image": {
+          "fileId": "670dcc11c5395e9db28a0a3c",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/670dcc11c5395e9db28a0a3c_2024-10-15%201600x1068%20cdc-uN8TV9Pw2ik-unsplash.avif",
+          "alt": null
+        },
+        "photos": null,
+        "color": "#3498db",
+        "info": "<p id=\"\">Our skin clinic is fully equipped with specialists who can help you with skin health concerns</p><figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-center\" data-rt-type=\"image\" data-rt-align=\"center\"><div id=\"\"><img id=\"\" alt=\"__wf_reserved_inherit\" src=\"https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66a958b291975bcb6a6357f3_66a20564655c20dbd4e634c9_NZSCM%2520logo.png\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure>",
+        "credentials": null,
+        "related-clinics": [
+          "65865c9cf416b9312970aede",
+          "6711aafa611fbcd55c97c9d3"
+        ],
+        "reviews-permitted": true,
+        "name": "General Health Clinic",
+        "slug": "general"
+      }
+    },
+    {
+      "id": "65865cc11744e63eb4dfa85f",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-08-24T01:07:06.182Z",
+      "lastUpdated": "2026-08-24T01:05:20.095Z",
+      "createdOn": "2023-12-23T04:06:25.391Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic-page-path": "/clinics/wellness",
+        "featured": true,
+        "full-name": "Wellness & Mental Health",
+        "icon": {
+          "fileId": "637c002ffaeaa7eb7db1077d",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/637c002ffaeaa7eb7db1077d_psych.svg",
+          "alt": null
+        },
+        "seq": null,
+        "image": {
+          "fileId": "659b7068a0ec2e337dedef5e",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/659b7068a0ec2e337dedef5e_anxiety.webp",
+          "alt": null
+        },
+        "photos": null,
+        "color": "#4caf50",
+        "info": null,
+        "credentials": null,
+        "related-clinics": null,
+        "reviews-permitted": true,
+        "name": "Wellness & Mental Health Clinic",
+        "slug": "wellness"
+      }
+    },
+    {
+      "id": "65865cb4dd39833f905ff5a9",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-08-24T01:07:06.182Z",
+      "lastUpdated": "2026-08-24T01:05:29.173Z",
+      "createdOn": "2023-12-23T04:06:12.648Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic-page-path": "/clinics/sexual-health",
+        "featured": true,
+        "full-name": "Sexual Health",
+        "icon": {
+          "fileId": "65874a5900b6fda9e57fc1d4",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/65874a5900b6fda9e57fc1d4_gender1.svg",
+          "alt": null
+        },
+        "seq": null,
+        "image": {
+          "fileId": "67185fca3c93b9db9ef5ae34",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/67185fca3c93b9db9ef5ae34_2024-10-23%201536x768%20memetican_professional_photo_of_happy_couple_--arc6_2.avif",
+          "alt": null
+        },
+        "photos": null,
+        "color": "#ff66b2",
+        "info": null,
+        "credentials": null,
+        "related-clinics": null,
+        "reviews-permitted": true,
+        "name": "Sexual Health Clinic",
+        "slug": "sexual-health"
+      }
+    },
+    {
+      "id": "65865caae22b9fb1ee8bc46e",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-08-24T01:07:06.182Z",
+      "lastUpdated": "2026-08-24T01:05:37.707Z",
+      "createdOn": "2023-12-23T04:06:02.782Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic-page-path": "/clinics/skin",
+        "featured": true,
+        "full-name": "Skin Health Clinic",
+        "icon": {
+          "fileId": "6711b14d661d02328e556fae",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6711b14d661d02328e556fae_beauty-face%20-%20white.svg",
+          "alt": null
+        },
+        "seq": null,
+        "image": {
+          "fileId": "6719e922535a1ade96582168",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6719e922535a1ade96582168_memetican_shoulder_with_a_black_molewerf.avif",
+          "alt": null
+        },
+        "photos": [
+          {
+            "fileId": "659b6b98abd99e2054f55165",
+            "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/659b6b98abd99e2054f55165_angelica-echeverry-5KY5LP_zc44-unsplash.webp",
+            "alt": null
+          }
+        ],
+        "color": "#e0a076",
+        "info": "<p>‍</p><p>‍</p><p id=\"\">ffac43</p><p>‍</p>",
+        "credentials": [
+          {
+            "fileId": "66a20564655c20dbd4e634c9",
+            "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66a20564655c20dbd4e634c9_NZSCM%20logo.png",
+            "alt": null
+          }
+        ],
+        "related-clinics": [
+          "66d7fceac2ccd66e46e9a3f8"
+        ],
+        "reviews-permitted": true,
+        "name": "Skin Health Clinic",
+        "slug": "skin"
+      }
+    },
+    {
+      "id": "65865c9cf416b9312970aede",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-08-24T01:07:06.182Z",
+      "lastUpdated": "2026-08-24T01:05:45.508Z",
+      "createdOn": "2023-12-23T04:05:48.123Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "clinic-page-path": "/clinics/urgent-care",
+        "featured": true,
+        "full-name": "A&E Urgent Care",
+        "icon": {
+          "fileId": "62296a1920ec6628a3420a3f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/62296a1920ec6628a3420a3f_2%20ambulance%20(1).svg",
+          "alt": null
+        },
+        "seq": null,
+        "image": {
+          "fileId": "659b70b0498a8bb97b24a3fc",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/659b70b0498a8bb97b24a3fc_tom-claes-CfdzNybONzc-unsplash.webp",
+          "alt": null
+        },
+        "photos": null,
+        "color": "#d84343",
+        "info": "<p id=\"\">#18c2a3</p><p id=\"\">e53935</p><p id=\"\">#ff7961</p><p id=\"\">‍</p><p id=\"\">ff6b6b</p><p id=\"\">‍</p>",
+        "credentials": null,
+        "related-clinics": [
+          "65865d2c4e6d96032686752a"
+        ],
+        "reviews-permitted": true,
+        "name": "A&E Urgent Care Clinic",
+        "slug": "urgent-care"
+      }
+    }
+  ]
+}

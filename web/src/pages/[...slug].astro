@@ -1,0 +1,46 @@
+---
+/**
+ * Every ported static page except home and /404, generated from the manifest.
+ *
+ * ── WHY ONE DYNAMIC ROUTE AND NOT 48 FILES ────────────────────────────────
+ *
+ * The page surface is already written down once, in
+ * `migration-scripts/pages.config.mjs`, and `pages.json` is its extracted
+ * form. A tree of 48 near-identical `.astro` files would be a second copy of
+ * that list which can drift from the first — and the failure mode is a page
+ * that silently stops being built. Generating from the manifest means the
+ * routes cannot disagree with what was extracted.
+ *
+ * ── WHAT IS DELIBERATELY EXCLUDED ─────────────────────────────────────────
+ *
+ *   home        has its own index.astro (CMS lists + JSON-LD go there)
+ *   404         has its own 404.astro, which must set status 404
+ *   template:*  the six collection TEMPLATES are not pages. They have no route
+ *               of their own; §6 consumes them from the manifest to render
+ *               /services/<slug>, /concern/<slug> and so on. Including them
+ *               here would publish the sample item at the collection's base
+ *               path — e.g. the Immigration Medicals page served at
+ *               /services — which looks like a working page and is wrong.
+ *
+ * `build.format: 'file'` turns `/clinics/skin` into `clinics/skin.html`, which
+ * is what the live site serves and what `npm run verify` looks for. Do not
+ * switch to `'directory'`: it would make every ported URL a redirect to a
+ * trailing slash.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import manifest from '../data/pages.json';
+
+export function getStaticPaths() {
+  return Object.entries(manifest.pages)
+    .filter(([slug, page]) => !page.template && slug !== 'home' && slug !== '404')
+    .map(([slug, page]) => ({
+      // Astro wants the path WITHOUT a leading slash for a rest parameter.
+      params: { slug: page.path.replace(/^\//, '') },
+      props: { slug },
+    }));
+}
+
+const { slug } = Astro.props as { slug: string };
+---
+
+<BaseLayout slug={slug} />

@@ -1,0 +1,48 @@
+{
+	"name": "pd",
+	"private": true,
+	"type": "module",
+	"workspaces": [
+		"studio"
+	],
+	"scripts": {
+		"dev": "npm --prefix web run dev --",
+		"build": "npm --prefix web run build --",
+		"preview": "npm run build && wrangler dev --config wrangler.jsonc",
+		"studio:dev": "npm --workspace studio run dev --",
+		"studio:build": "npm --workspace studio run build --",
+		"studio:deploy": "node migration-scripts/guard-production-deploy.mjs --studio && npm --workspace studio run deploy --",
+		"guard:deploy": "node migration-scripts/guard-production-deploy.mjs",
+		"deploy": "npm run guard:deploy && npm run build && wrangler deploy --config wrangler.prod.jsonc",
+		"check:deploy": "wrangler deploy --dry-run --config wrangler.prod.jsonc",
+		"wf:collections": "node migration-scripts/webflow/list-collections.mjs",
+		"wf:pull": "node migration-scripts/webflow/pull.mjs",
+		"extract": "node migration-scripts/extract-webflow-page.mjs",
+		"fetch:assets": "node migration-scripts/fetch-webflow-assets.mjs",
+		"localise:assets": "node migration-scripts/localise-webflow-assets.mjs",
+		"seams": "node migration-scripts/cms-seams.mjs",
+		"wf:from-dump": "node migration-scripts/webflow/from-mcp-dump.mjs",
+		"fixtures": "node migration-scripts/sanity/make-fixtures.mjs",
+		"sanity:convert":"node migration-scripts/sanity/convert.mjs",
+		"sanity:import": "node migration-scripts/sanity/import.mjs",
+		"sanity:verify": "node migration-scripts/sanity/verify.mjs",
+		"assets:check": "node migration-scripts/check-assets.mjs",
+		"verify": "node migration-scripts/verify-port.mjs",
+		"sitemap": "node migration-scripts/check-sitemap.mjs",
+		"redirects": "node migration-scripts/gen-redirects.mjs",
+		"prebuild": "npm run redirects",
+		"test": "node migration-scripts/sanity/test-converter.mjs && node migration-scripts/sanity/test-portable.mjs",
+		"preflight": "npm run test && npm run build && npm run verify && npm run assets:check && npm run sitemap && npm run sanity:verify"
+	},
+	"dependencies": {
+		"jsdom": "^31.0.1",
+		"jsonc-parser": "^3.3.1"
+	},
+	"devDependencies": {
+		"wrangler": "^4.162.0"
+	},
+	"allowScripts": {
+		"esbuild@0.28.2": true,
+		"workerd@1.20261113.1": true
+	}
+}

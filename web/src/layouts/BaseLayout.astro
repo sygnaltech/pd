@@ -1,0 +1,184 @@
+---
+/**
+ * The ported Webflow page shell.
+ *
+ * Assembles one page from the fragments `npm run extract` wrote:
+ *
+ *   head-custom.html        site-wide head nodes, shared
+ *   head-extra.<slug>.html  head nodes unique to this page
+ *   main.<slug>.html        the whole <body>, with <!--wf:nav--> and
+ *                           <!--wf:footer--> markers where the shell was
+ *   nav.html / footer.html  the shared shell, byte-identical across pages
+ *
+ * ── FRAGMENTS ARE LOADED WITH `import.meta.glob`, NOT `readFile` ───────────
+ *
+ * No filesystem code may enter the bundle. An ESM reader here fails at
+ * prerender with `fileURLToPath` receiving undefined, because `import.meta.url`
+ * is undefined once Astro bundles the module into a hashed prerender chunk —
+ * and the stack frame points into that generated chunk rather than at the
+ * cause. `import.meta.glob` is resolved by Vite at build time, so the HTML
+ * arrives as string literals and the failure is structurally impossible rather
+ * than merely avoided. Same reasoning as src/lib/project.ts.
+ *
+ * ── THE BODY IS NEVER RECONSTRUCTED ───────────────────────────────────────
+ *
+ * `main.<slug>.html` is the verbatim Webflow <body>. We substitute into it; we
+ * do not rebuild it. `set:html` is correct and deliberate here — this is
+ * trusted, build-time, first-party markup, and escaping it would render the
+ * page as source code.
+ */
+import { SITE_ORIGIN } from '../lib/project';
+
+interface Props {
+  /** Manifest key, e.g. `hours` or `clinics__skin`. */
+  slug: string;
+}
+
+const { slug } = Astro.props;
+
+const manifest = (await import('../data/pages.json')).default as {
+  extractedFrom: string;
+  pages: Record<string, PageEntry>;
+};
+
+interface PageEntry {
+  path: string;
+  template: boolean;
+  wfPage?: string;
+  lang: string;
+  title?: string;
+  description?: string;
+  ogTitle?: string;
+  ogDescription?: string;
+  shell?: string;
+  headExtra?: boolean;
+}
+
+const page = manifest.pages[slug];
+if (!page) {
+  throw new Error(
+    `BaseLayout: no manifest entry for "${slug}". ` +
+      `Known slugs: ${Object.keys(manifest.pages).slice(0, 8).join(', ')}…`,
+  );
+}
+
+// Vite resolves these at build time into string literals.
+const fragments = import.meta.glob<string>('../html/*.html', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+});
+
+const frag = (name: string): string | undefined => fragments[`../html/${name}`];
+
+const headCustom = frag('head-custom.html') ?? '';
+const nav = frag('nav.html') ?? '';
+const footer = frag('footer.html') ?? '';
+const headExtra = page.headExtra ? (frag(`head-extra.${slug}.html`) ?? '') : '';
+
+const main = frag(`main.${slug}.html`);
+if (main === undefined) {
+  throw new Error(`BaseLayout: missing fragment main.${slug}.html — re-run npm run extract`);
+}
+
+/**
+ * THE LOCALE SWITCHER'S HREFS ARE PER-PAGE, so the extractor markered them and
+ * this is where they are filled in. See the long note on LOCALE_LINK in
+ * migration-scripts/extract-webflow-page.mjs for why the shared nav cannot
+ * carry them literally.
+ *
+ * > [!IMPORTANT]
+ * > PHASE 1 IS EN-ONLY. The zh and ko targets below are byte-correct against
+ * > the live site but point at pages this build does not produce, so they will
+ * > 404 after cut-over. That is the visible edge of the EN-only scope decision
+ * > and it needs an explicit answer before going live — hide the switcher, or
+ * > point those two at Webflow. Both are a one-line change here, which is the
+ * > whole reason the hrefs were markered rather than baked in.
+ */
+const LOCALE_PREFIX: Record<string, string> = { en: '', zh: '/zh', ko: '/ko' };
+
+const withLocales = (html: string): string =>
+  html.replace(
+    /\{\{wf:locale:([a-z-]+)\}\}/g,
+    (_m, iso: string) => `${LOCALE_PREFIX[iso] ?? ''}${page.path === '/' ? '' : page.path}` || '/',
+  );
+
+/**
+ * Substitute the shell back into the body, in place.
+ *
+ * A page may legitimately have NO shell — on this site /reports/fees and
+ * /reports/services render standalone, and `npm run extract` warns rather than
+ * failing on them. Their fragments simply contain no marker, so these two
+ * replaces are no-ops. That is correct, not a silent failure: the marker is
+ * absent because the live page has no nav, and `npm run verify` compares tag
+ * counts against that same live page.
+ */
+const body = withLocales(
+  main.replace('<!--wf:nav-->', withLocales(nav)).replace('<!--wf:footer-->', footer),
+);
+
+/**
+ * PHASE 1 IS EN-ONLY, SO THE zh AND ko `hreflang` ALTERNATES MUST NOT SHIP.
+ *
+ * Every extracted head carries four alternates — x-default, en, zh, ko —
+ * because the live site has three locales. Shipping the zh and ko ones while
+ * those pages do not exist actively advertises 404s to Google, which treats a
+ * broken alternate as an error and can discount the whole hreflang cluster. So
+ * it is worse than merely useless: it damages the en pages we DID port.
+ *
+ * Filtered here rather than at extraction so `src/html/` stays verbatim and
+ * phase 2 is a one-line revert. `KEEP_HREFLANG` is the whole switch.
+ */
+const KEEP_HREFLANG = new Set(['x-default', 'en']);
+
+const filterAlternates = (html: string): string =>
+  html.replace(
+    /<link\b(?=[^>]*\brel="alternate")[^>]*\bhreflang="([^"]*)"[^>]*>\s*/gi,
+    (m, iso: string) => (KEEP_HREFLANG.has(iso.toLowerCase()) ? m : ''),
+  );
+
+/**
+ * The head fragments already carry the canonical link and the localised
+ * stylesheet — `head-extra.<slug>.html` has `rel="canonical"` on all 55 pages,
+ * and `head-custom.html` has the `/wf/css/…` link. Emitting either again here
+ * produced a duplicate `<link rel="canonical">`, which is an SEO defect that no
+ * check in this repo looks for: `npm run verify` compares the BODY only.
+ *
+ * So the canonical URL is computed for og:url and nothing else.
+ */
+const canonical = new URL(page.path, SITE_ORIGIN).href;
+---
+
+<html lang={page.lang} data-wf-page={page.wfPage}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    {/*
+      TITLES AND DESCRIPTIONS ARE ESCAPED EXACTLY ONCE, HERE.
+      The manifest stores DECODED text — "Wellness & Mental Health Clinic", not
+      "Wellness &amp; Mental Health Clinic" — because the extractor decodes on
+      the way in. Astro escapes these expressions on the way out. Store the
+      escaped form instead and you get a literal "&amp;" in the browser tab,
+      which is what happened on the reference site's first run and what the
+      structural verifier caught.
+    */}
+    <title>{page.title}</title>
+    {page.description && <meta name="description" content={page.description} />}
+
+    {page.ogTitle && <meta property="og:title" content={page.ogTitle} />}
+    {page.ogDescription && <meta property="og:description" content={page.ogDescription} />}
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+
+    {/*
+      The stylesheet and the canonical link come from these fragments, not from
+      this file — head-custom.html carries the localised /wf/css/… link and
+      head-extra carries rel="canonical". See the note above `canonical`.
+    */}
+    <Fragment set:html={headCustom} />
+    <Fragment set:html={filterAlternates(headExtra)} />
+  </head>
+
+  <body set:html={body} />
+</html>

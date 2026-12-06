@@ -1,0 +1,29 @@
+---
+/**
+ * The ported 404 page.
+ *
+ * ── WEBFLOW'S /404 ANSWERS HTTP 200 ───────────────────────────────────────
+ *
+ * So no status check tells you this page exists, that it is the 404 page, or
+ * that it is still there after a change. It is a page like any other as far as
+ * every probe is concerned, which is why it is listed explicitly in
+ * `pages.config.mjs` and excluded explicitly from the sitemap rather than being
+ * detected.
+ *
+ * Here it is served with a real 404, which is correct behaviour and a
+ * deliberate difference from the live site.
+ *
+ * ── THE PRERENDER TRAP ────────────────────────────────────────────────────
+ *
+ * This route prerenders to `dist/client/404.html`. On the reference migration
+ * the middleware's not-found substitution fired DURING that prerender and
+ * overwrote the output with the nine bytes of its own fallback string — so
+ * `404.html` existed, the build passed, and the deployed 404 page was a
+ * fragment of the middleware's source. `src/middleware.ts` guards against that
+ * by only substituting when the response has no HTML body of its own; see the
+ * note there.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout slug="404" />

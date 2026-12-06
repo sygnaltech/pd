@@ -1,0 +1,125 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "674d216765dc4707c64933e5",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-05-14T06:27:37.007Z",
+      "lastUpdated": "2025-04-29T22:10:03.352Z",
+      "createdOn": "2024-12-02T02:54:31.461Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "text": "<p id=\"\"><strong id=\"\">Athlete’s Foot (Tinea Pedis)</strong></p><p id=\"\">Athlete’s foot is a common fungal infection that affects the skin on the feet, particularly between the toes and on the soles. It is caused by dermatophytes — fungi that thrive in warm, moist environments such as locker rooms, showers, and inside shoes.</p><p id=\"\"><strong id=\"\">Symptoms</strong> may include:</p><ul id=\"\"><li>Itching, stinging, or burning between the toes or on the soles</li><li>Red, scaly, or cracked skin</li><li>Blisters or ulcers</li><li>Dryness and peeling that can extend to the sides of the foot</li></ul><p id=\"\">Athlete’s foot is contagious and can spread through direct contact or by touching contaminated surfaces. While it is most common among athletes, anyone can develop it.</p><p id=\"\"><strong id=\"\">Treatment</strong> typically involves antifungal creams, sprays, or powders. Severe or persistent cases may require prescription medications. Keeping feet clean and dry, changing socks regularly, and wearing breathable footwear can help prevent infection and recurrence.</p><p id=\"\">If left untreated, athlete’s foot can spread to other parts of the body or lead to more serious bacterial infections.</p><p>‍</p>",
+        "image": null,
+        "images": null,
+        "services": null,
+        "name": "Athlete's foot",
+        "slug": "athletes-foot"
+      }
+    },
+    {
+      "id": "674d215d69b8aa62b78f5603",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-12-02T03:48:35.259Z",
+      "lastUpdated": "2024-12-02T02:54:21.107Z",
+      "createdOn": "2024-12-02T02:54:21.107Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "text": null,
+        "image": null,
+        "images": null,
+        "services": null,
+        "name": "Eczema",
+        "slug": "eczema"
+      }
+    },
+    {
+      "id": "674d215469b8aa62b78f5028",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-12-02T03:48:35.259Z",
+      "lastUpdated": "2024-12-02T02:54:12.495Z",
+      "createdOn": "2024-12-02T02:54:12.495Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "text": null,
+        "image": null,
+        "images": null,
+        "services": null,
+        "name": "Psoriasis",
+        "slug": "psoriasis"
+      }
+    },
+    {
+      "id": "674d21278cb15ba731abf4b0",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-12-02T03:48:35.259Z",
+      "lastUpdated": "2024-12-02T02:53:27.315Z",
+      "createdOn": "2024-12-02T02:53:27.315Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "text": null,
+        "image": null,
+        "images": null,
+        "services": null,
+        "name": "Acne Scars",
+        "slug": "acne-scars"
+      }
+    },
+    {
+      "id": "674d211dc9c5d5a9cd0d622b",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-12-02T03:48:35.259Z",
+      "lastUpdated": "2024-12-02T02:53:17.136Z",
+      "createdOn": "2024-12-02T02:53:17.136Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "text": null,
+        "image": null,
+        "images": null,
+        "services": null,
+        "name": "Acne",
+        "slug": "acne"
+      }
+    },
+    {
+      "id": "674d2116ccb086b3462f2554",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-12-02T03:48:35.259Z",
+      "lastUpdated": "2024-12-02T02:53:10.123Z",
+      "createdOn": "2024-12-02T02:53:10.123Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "text": null,
+        "image": null,
+        "images": null,
+        "services": null,
+        "name": "Hair Loss",
+        "slug": "hair-loss"
+      }
+    },
+    {
+      "id": "673e7c0b2c3d6fa08e316a2e",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-11-21T01:00:10.052Z",
+      "lastUpdated": "2024-11-21T00:17:15.502Z",
+      "createdOn": "2024-11-21T00:17:15.502Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "text": "<p id=\"\">Acupulse Laser Rejuvenation is a non-surgical, cosmetic skin treatment that utilizes a CO2 (carbon dioxide) laser to resurface and rejuvenate the skin. It’s designed to improve the overall texture and tone of the skin by addressing a variety of skin issues, such as wrinkles, fine lines, scars, uneven pigmentation, and sun damage.</p><p id=\"\">Here are some key features of Acupulse Laser Rejuvenation:</p><ol id=\"\"><li><strong id=\"\">CO2 Laser Technology</strong>: Acupulse uses a fractional CO2 laser, which is a powerful technology known for its ability to penetrate deeply into the skin. It vaporizes the top layer of skin in a highly controlled manner, which promotes the growth of new, healthier skin.</li><li><strong id=\"\">Fractional Approach</strong>: Unlike traditional CO2 lasers, Acupulse employs a fractional method, meaning it treats only a fraction of the skin's surface area at a time, leaving surrounding tissue intact. This approach allows for faster healing while still providing significant results.</li><li><strong id=\"\">Collagen Stimulation</strong>: The laser energy stimulates the production of collagen, a protein that helps maintain the skin’s firmness and elasticity. This leads to a smoother, more youthful appearance as new skin cells and collagen develop over time.</li><li id=\"\"><strong id=\"\">Treatable Conditions</strong>: Acupulse Laser Rejuvenation can treat a wide range of skin issues, including:<ul id=\"\"><li id=\"\"><strong id=\"\">Fine Lines and Wrinkles</strong>: Particularly effective around the eyes, forehead, and mouth.</li><li id=\"\"><strong id=\"\">Acne Scars and Surgical Scars</strong>: It can significantly reduce the visibility of both types of scars.</li><li id=\"\"><strong id=\"\">Sun Damage and Pigmentation</strong>: Helps even out skin tone and reduce sun spots, hyperpigmentation, and other discolorations.</li><li id=\"\"><strong id=\"\">Skin Texture</strong>: Can smooth out rough skin texture and minimize pores.</li></ul></li><li><strong id=\"\">Customizable Treatments</strong>: The Acupulse system allows the treatment to be customized to suit the individual’s needs, such as deeper resurfacing for more advanced aging or lighter treatments for milder issues. This means the depth and intensity of the treatment can be adjusted to address specific skin problems, balancing results with recovery time.</li><li><strong id=\"\">Recovery</strong>: Recovery time can vary depending on the intensity of the treatment. After a session, patients typically experience redness, mild swelling, and a sensation similar to sunburn. The skin will peel and flake as it heals, with full recovery ranging from a few days to two weeks. It’s important to follow post-treatment care instructions to maximize results and minimize risks of side effects like pigmentation changes or infection.</li><li><strong id=\"\">Results</strong>: The effects of Acupulse Laser Rejuvenation can be seen progressively, with full results becoming more apparent over several months as new collagen forms and the skin remodels. The treatment is known for providing long-lasting improvements, although maintenance treatments may be recommended for optimal results.</li></ol><p id=\"\">Acupulse Laser Rejuvenation is an effective choice for individuals looking to reduce signs of aging or other skin imperfections without undergoing surgery. As with any laser treatment, it’s crucial to consult with a qualified medical professional who can evaluate your skin and determine if it is the right option for you, based on your goals and skin type.</p><p>‍</p>",
+        "image": null,
+        "images": null,
+        "services": null,
+        "name": "Acupulse Laser Rejuvenation",
+        "slug": "acupulse-laser-rejuvenation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+	"extends": "astro/tsconfigs/strict",
+	"include": [".astro/types.d.ts", "**/*"],
+	"exclude": ["dist"],
+	"compilerOptions": {
+		// `src/lib/project.ts` declares __PROJECT_CONFIG__ as `declare global
+		// { var … }`. That is required rather than stylistic — see the trap
+		// documented in that file: a local `declare const` is treated as a
+		// type-only binding and esbuild strips it along with the `export
+		// default` that references it, failing with
+		// [MISSING_EXPORT] "default" is not exported by "src/lib/project.ts".
+		"types": ["astro/client"]
+	}
+}

@@ -7,3 +7,44 @@ dist/
 
 # Chrome DevTools MCP browser profile (machine-local)
 .chrome-profile/
+
+# ── Webflow -> Sanity migration ────────────────────────────────────────────
+
+# Astro's generated types and build cache.
+.astro/
+
+# Secrets, in every location an env file can live. `.env` above covers the
+# root only; the deploy guard reads all of these, so all of them are ignored.
+.env.local
+.env.production
+.env.production.local
+**/.env
+**/.env.local
+**/.env.production
+**/.env.production.local
+# ...but the templates are the point of having them, so keep those.
+!.env.example
+!**/.env.example
+
+# Sanity build output. `dist/` above is unanchored and already matches
+# studio/dist and web/dist; named here so it is obvious rather than incidental.
+studio/dist/
+web/dist/
+
+# ── COMMITTED ON PURPOSE — do not add these ───────────────────────────────
+#
+# web/src/html/        the extracted page fragments. These ARE the port: they
+#                      are the verbatim Webflow markup the whole migration is
+#                      built on, they are hand-corrected, and `localise:assets`
+#                      rewrites them IN PLACE. Losing them means re-extracting
+#                      from a Webflow site that may no longer exist.
+# web/src/data/        pages.json, the extraction manifest.
+# web/public/wf/       the localised assets and the ported stylesheet. The
+#                      entire point of §5 is that these no longer live on
+#                      anyone else's CDN; ignoring them would put the site
+#                      right back to depending on Webflow to rebuild.
+# migration/raw/       the verbatim Webflow CMS dump. Re-pulling needs an API
+#                      token and a Webflow account that still has the data.
+# migration/sanity/    the generated NDJSON — cheap to regenerate, but the
+#                      diff against it is how a converter change is reviewed.
+# migration/fixtures/  the converter's test fixtures.

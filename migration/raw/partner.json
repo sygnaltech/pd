@@ -1,0 +1,102 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "67bdb861697cd6760bc56dbe",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-02-25T12:58:52.759Z",
+      "lastUpdated": "2025-02-25T12:55:26.005Z",
+      "createdOn": "2025-02-25T12:32:33.100Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "cta-image": {
+          "fileId": "67bdb8554f33e8d804416fbd",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/67bdb8554f33e8d804416fbd_cornerstone.png",
+          "alt": null
+        },
+        "banner-image": {
+          "fileId": "67bdba1e640879ae86750eef",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/67bdba1e640879ae86750eef_c%20hero.png",
+          "alt": null
+        },
+        "text": "<h4 id=\"\">What is Cornerstone Accreditation?</h4><p id=\"\">Cornerstone Accreditation is a mark of excellence awarded to general practices in New Zealand that meet the highest standards of patient care, safety, and continuous quality improvement. </p><p id=\"\">It is administered by the Royal New Zealand College of General Practitioners (RNZCGP) and signifies a commitment to best practices in healthcare.</p><h4 id=\"\">Our Commitment to Quality Care</h4><p id=\"\">At Ponsonby Doctors, we take pride in achieving Cornerstone Accreditation, demonstrating our dedication to delivering outstanding healthcare services to our patients. This accreditation ensures that our clinic:</p><ul id=\"\"><li>Operates under best practice guidelines for patient care and clinical safety.</li><li>Maintains a well-trained and professional medical team.</li><li>Implements continuous quality improvement strategies to enhance patient experience.</li><li>Fosters a supportive environment for both patients and healthcare professionals.</li></ul><h4 id=\"\">Why Cornerstone Accreditation Matters</h4><p id=\"\">For patients, this accreditation provides confidence that Ponsonby Doctors meets national healthcare standards and is consistently working towards improvement. For our staff, it reinforces our commitment to ongoing education, professional development, and adherence to the highest medical and ethical standards.</p><h4 id=\"\">How We Achieved Cornerstone Accreditation</h4><p id=\"\">To obtain Cornerstone Accreditation, Ponsonby Doctors underwent a rigorous evaluation process, including:</p><ul id=\"\"><li>Compliance with RNZCGP quality standards and protocols.</li><li>Independent assessment of patient care procedures, health records management, and facility safety.</li><li>Demonstrating a culture of continuous learning and professional development.</li><li>Engagement in patient feedback and quality assurance programs.</li></ul><h4 id=\"\">Maintaining Our Accreditation</h4><p id=\"\">Cornerstone Accreditation is not a one-time achievement; it requires continuous adherence to evolving healthcare standards. Ponsonby Doctors remains committed to ongoing reviews, training, and enhancements to our services to uphold this prestigious certification.</p><h4 id=\"\">Trust in Accredited Healthcare</h4><p id=\"\">Choosing an accredited general practice like Ponsonby Doctors means selecting a healthcare provider that is independently verified for excellence. Our patients can be assured they are receiving safe, effective, and patient-centered care at all times.</p><p id=\"\"><em>If you would like to learn more about Cornerstone Accreditation or how it benefits you as a patient, feel free to contact our team at Ponsonby Doctors.</em></p>",
+        "name": "Cornerstone",
+        "slug": "cornerstone"
+      }
+    },
+    {
+      "id": "66a20ad9d1597dff0dddf148",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-04T03:14:19.058Z",
+      "lastUpdated": "2024-10-04T03:14:06.702Z",
+      "createdOn": "2024-07-25T08:20:41.305Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "cta-image": {
+          "fileId": "66a20cdb2c9f0a814b8961a1",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/66a20cdb2c9f0a814b8961a1_nzscm.png",
+          "alt": null
+        },
+        "banner-image": {
+          "fileId": "66a20564655c20dbd4e634c9",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/66a20564655c20dbd4e634c9_NZSCM%20logo.png",
+          "alt": null
+        },
+        "text": "<p id=\"\">The New Zealand Society of Cosmetic Medicine (NZSCM) is a professional organization dedicated to advancing the field of cosmetic medicine in New Zealand. Established to promote high standards of practice, education, and ethical conduct, the society provides a platform for medical practitioners specializing in cosmetic procedures to collaborate, learn, and maintain best practices in their field.</p><p id=\"\">NZSCM plays a crucial role in ensuring that cosmetic medical procedures are performed safely and effectively. Members of the society are medical doctors who have undergone extensive training and certification in cosmetic medicine. This includes proficiency in a range of procedures such as anti-wrinkle injections, dermal fillers, laser treatments, and other non-surgical cosmetic interventions. By adhering to the rigorous standards set by the society, members are committed to providing patients with the highest quality of care.</p><p id=\"\">The society also focuses on continuous education and professional development. It organizes regular conferences, workshops, and seminars where members can stay updated on the latest advancements, techniques, and technologies in cosmetic medicine. These events also provide an opportunity for practitioners to discuss challenges, share experiences, and foster a community of support and excellence.</p><p id=\"\">In addition to its educational and professional development initiatives, NZSCM is dedicated to patient safety and public education. The society offers resources and information to help the public make informed decisions about cosmetic procedures. By promoting awareness about the qualifications and expertise required to perform these procedures, NZSCM aims to protect patients from unqualified practitioners and substandard treatments.</p><p id=\"\">Overall, the New Zealand Society of Cosmetic Medicine is a cornerstone of the cosmetic medical community in New Zealand. It upholds the highest standards of practice, fosters ongoing education and collaboration among practitioners, and is committed to enhancing patient safety and public awareness in the field of cosmetic medicine.</p><p id=\"\">‍</p>",
+        "name": "New Zealand Society of Cosmetic Medicine",
+        "slug": "new-zealand-society-of-cosmetic-medicine"
+      }
+    },
+    {
+      "id": "65b54e8421078c5d274ab261",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-01-28T02:18:09.306Z",
+      "lastUpdated": "2024-01-28T02:16:11.040Z",
+      "createdOn": "2024-01-27T18:42:12.338Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "cta-image": {
+          "fileId": "65b54e81efbe0d22e150a90e",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65b54e81efbe0d22e150a90e_healthnow.png",
+          "alt": null
+        },
+        "banner-image": {
+          "fileId": "65b55d2b83424289c12dd63a",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65b55d2b83424289c12dd63a_vertical.webp",
+          "alt": null
+        },
+        "text": "<p id=\"\"><strong id=\"\">Ponsonby Doctors accepts HealthNow as payment from our clients.</strong></p><p id=\"\">HealthNow is a comprehensive medical payment service designed to simplify the payment process for medical services and enhance the healthcare experience for both patients and medical clinics. </p><ol id=\"\"><li id=\"\"><strong id=\"\">Simplified Payment Process</strong>: Clients of medical clinics benefit from a streamlined payment process, whether they are engaging in telehealth or in-person consultations. This ease of payment can enhance patient satisfaction and reduce administrative burdens on clinic staff.</li><li id=\"\"><strong id=\"\">Financial Planning for Health Expenses</strong>: The Health Wallet feature allows patients to plan and save for their healthcare expenses, reducing the stress of out-of-pocket payments and making it easier to manage health-related finances.</li><li id=\"\"><strong id=\"\">Increased Access to Private Healthcare</strong>: Interest-free payment plans break down the financial barriers to private healthcare, allowing patients to receive the care they need without the stress of immediate, lump-sum payments.</li><li id=\"\"><strong id=\"\">Supportive Employer Contributions</strong>: With HealthNow, employers can directly support their employees' health, leading to improved employee health and well-being, and potentially reducing absenteeism and enhancing productivity at work.</li><li id=\"\"><strong id=\"\">Enhanced Employee Benefits</strong>: By providing funds for health services, HealthNow enhances the employee benefits package, making the clinic's clients (the employers) more attractive to current and prospective employees.</li></ol><p id=\"\">You can also make payment using HealthNow's convenient health wallet. </p>",
+        "name": "HealthNow",
+        "slug": "healthnow"
+      }
+    },
+    {
+      "id": "65b54e6917c3ad76b1ad229f",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-01-28T02:18:09.306Z",
+      "lastUpdated": "2024-01-27T18:56:53.159Z",
+      "createdOn": "2024-01-27T18:41:45.630Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "cta-image": {
+          "fileId": "65b54e63a3a89609072783e3",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65b54e63a3a89609072783e3_Easy-Claim%20Horizontal%20Simplified%20RGB.jpg",
+          "alt": null
+        },
+        "banner-image": {
+          "fileId": "65b551bf7af3a5e1edd4ec61",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65b551bf7af3a5e1edd4ec61_Easy-Claim%20Vertical%20CMYK.webp",
+          "alt": null
+        },
+        "text": "<p id=\"\">Ponsonby Doctors is proud to offer Southern Cross's <a id=\"\" href=\"https://www.southerncross.co.nz/society/for-members/making-a-claim/easy-claim\" target=\"_blank\">Easy-Claim</a> service to our clients.</p><p id=\"\">This is a convenient way for Southern Cross members to claim at our clinic. &nbsp;If you are a Southern Cross member and you have benefits on your policy for our services, then you can take advantage of the Easy-claim arrangement. &nbsp;This means:</p><ul id=\"\"><li id=\"\">There will be no claim forms required to be filled in by you;</li><li id=\"\">There <strong id=\"\">may</strong> be no need to pay the <strong id=\"\">full amount</strong> up front if Southern Cross makes a contribution to the cost</li></ul><blockquote id=\"\">To confirm if your policy covers our services and the amount of contribution made by Southern Cross, you can contact Southern Cross directly on 0800 800 181 ( 8am to 6pm, Monday to Friday ), or email to <a id=\"\" href=\"mailto:info@southerncross.co.nz\">info@southerncross.co.nz</a>.</blockquote><p id=\"\"><strong id=\"\">‍</strong><em id=\"\">We look forward to helping you with your health and medical needs.</em></p><p>‍</p>",
+        "name": "Southern Cross Easy-Claim",
+        "slug": "easy-claim"
+      }
+    }
+  ]
+}

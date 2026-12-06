@@ -1,0 +1,532 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={\n  \"message\": \"{{  $json.Name }} is {{ $('New Status').item.json[\"New Status\"] }}\",\n  \"action\": \"{{ $('New Status').item.json[\"New Status\"] }}\"\n} ",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "d5fcce3c-5567-45c9-adbf-81129eeb7236",
+      "name": "200",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [
+        2384,
+        224
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={\n  \"message\": \"The username or password are not recognized\" \n} ",
+        "options": {
+          "responseCode": 401
+        }
+      },
+      "id": "71f6013f-b467-4a69-bd97-939afe00a4bb",
+      "name": "401",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [
+        1792,
+        544
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "e8c0087f-58fa-48e6-b3b6-a3387efe6ca1",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "d9a6bfed-6f8f-4f01-ba2e-456edffc3ba7",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1.1,
+      "position": [
+        752,
+        464
+      ],
+      "webhookId": "84462edf-f4ec-4304-b3c3-4ac31c8d22b6"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "https://docs.google.com/spreadsheets/d/14IgQAFQXEX8BLcEaEjezVHDj7TpRbj3bqMOc8EBpOhs/edit?gid=0#gid=0",
+          "mode": "url"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1634817030,
+          "mode": "list",
+          "cachedResultName": "Team",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/14IgQAFQXEX8BLcEaEjezVHDj7TpRbj3bqMOc8EBpOhs/edit#gid=1634817030"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "Username",
+              "lookupValue": "={{ $json.body.Username.toLowerCase() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "d187db90-4832-48a6-be8b-5ea90a9ec684",
+      "name": "Find User",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.2,
+      "position": [
+        928,
+        464
+      ],
+      "alwaysOutputData": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "3",
+          "name": "Google Sheets | Sygnal"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "d485b221-9396-4f61-93aa-0e34ad834653",
+              "leftValue": "={{ $('Webhook').item.json.body.Password }}",
+              "rightValue": "={{ $json.Password }}",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "4c3ce262-934e-451d-9812-927cc2502ac5",
+      "name": "Password Matches?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1312,
+        384
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "df4f8bb5-00dd-4f56-9f6d-9f517e4dfcd8",
+              "leftValue": "={{ $json }}",
+              "rightValue": "",
+              "operator": {
+                "type": "object",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "5ff028f7-c2af-4f76-aa8d-38089b55def1",
+      "name": "Username Match Found?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1104,
+        560
+      ]
+    },
+    {
+      "parameters": {
+        "fields": {
+          "values": [
+            {
+              "name": "New Status",
+              "stringValue": "={{ $if($json.Status == 'logged in', 'logged out', 'logged in') }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "f3583af8-c76e-41b2-9960-621f8defbbf9",
+      "name": "New Status",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.2,
+      "position": [
+        1520,
+        224
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "https://docs.google.com/spreadsheets/d/14IgQAFQXEX8BLcEaEjezVHDj7TpRbj3bqMOc8EBpOhs/edit?gid=1634817030#gid=1634817030",
+          "mode": "url"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1634817030,
+          "mode": "list",
+          "cachedResultName": "Team",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/14IgQAFQXEX8BLcEaEjezVHDj7TpRbj3bqMOc8EBpOhs/edit#gid=1634817030"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Status": "={{ $json['New Status'] }}",
+            "Username": "={{ $json.Username.toLowerCase() }}"
+          },
+          "matchingColumns": [
+            "Username"
+          ],
+          "schema": [
+            {
+              "id": "FirstName",
+              "displayName": "FirstName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "LastName",
+              "displayName": "LastName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Username",
+              "displayName": "Username",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Password",
+              "displayName": "Password",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "a38c580d-f180-48f4-8e73-0de7b174e277",
+      "name": "Update User",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.2,
+      "position": [
+        1760,
+        240
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "3",
+          "name": "Google Sheets | Sygnal"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "https://docs.google.com/spreadsheets/d/14IgQAFQXEX8BLcEaEjezVHDj7TpRbj3bqMOc8EBpOhs/edit?gid=0#gid=0",
+          "mode": "url"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/14IgQAFQXEX8BLcEaEjezVHDj7TpRbj3bqMOc8EBpOhs/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Name": "={{ $('Find User').item.json.FirstName }} {{ $('Find User').item.json.LastName }}",
+            "Action": "={{ $('New Status').item.json['New Status'] }}",
+            "Timestamp": "={{ $now }}",
+            "IP": "={{ $('Webhook').item.json.headers['x-real-ip'] }}",
+            "Browser": "={{ $('Webhook').item.json.headers['user-agent'] }}",
+            "Date": "={{ $now.toFormat('yyyy-MM-dd') }}",
+            "Time": "={{ $now.toFormat('HH:mm:ss') }}\n"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Action",
+              "displayName": "Action",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Date",
+              "displayName": "Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Time",
+              "displayName": "Time",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "IP",
+              "displayName": "IP",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Browser",
+              "displayName": "Browser",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "138e2193-8aba-4e66-bfa0-a7386a15c3e2",
+      "name": "Log Login",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.2,
+      "position": [
+        2000,
+        288
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "3",
+          "name": "Google Sheets | Sygnal"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Find User",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Find User": {
+      "main": [
+        [
+          {
+            "node": "Username Match Found?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Password Matches?": {
+      "main": [
+        [
+          {
+            "node": "New Status",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "401",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Username Match Found?": {
+      "main": [
+        [
+          {
+            "node": "Password Matches?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "401",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "New Status": {
+      "main": [
+        [
+          {
+            "node": "Update User",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update User": {
+      "main": [
+        [
+          {
+            "node": "Log Login",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Login": {
+      "main": [
+        [
+          {
+            "node": "200",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {
+    "Webhook": [
+      {
+        "headers": {
+          "host": "sygnal-n8n-u1282.vm.elestio.app",
+          "x-real-ip": "125.236.192.7",
+          "x-forwarded-for": "125.236.192.7",
+          "x-forwarded-proto": "https",
+          "x-forwarded-port": "443",
+          "connection": "close",
+          "content-length": "242",
+          "pragma": "no-cache",
+          "cache-control": "no-cache",
+          "sec-ch-ua-platform": "\"Windows\"",
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "sec-ch-ua": "\"Google Chrome\";v=\"131\", \"Chromium\";v=\"131\", \"Not_A Brand\";v=\"24\"",
+          "content-type": "multipart/form-data; boundary=----WebKitFormBoundaryznAK8StyOMG7FAt1",
+          "sec-ch-ua-mobile": "?0",
+          "accept": "*/*",
+          "origin": "https://ponsonbydoctors.webflow.io",
+          "sec-fetch-site": "cross-site",
+          "sec-fetch-mode": "cors",
+          "sec-fetch-dest": "empty",
+          "referer": "https://ponsonbydoctors.webflow.io/",
+          "accept-encoding": "gzip, deflate, br, zstd",
+          "accept-language": "en-US,en;q=0.9,la;q=0.8,es;q=0.7",
+          "priority": "u=1, i"
+        },
+        "params": {},
+        "query": {},
+        "body": {
+          "Username": "rachel",
+          "Password": "t1"
+        }
+      }
+    ]
+  },
+  "meta": {
+    "instanceId": "fc5bcf36329a190df4da20d969f2d84aee67092908ee453ae020cb52acdafae6"
+  }
+}
+

@@ -1,22 +1,44 @@
+// The one per-site configuration file, read by the migration engine, the
+// Studio and the site. None of these values is a secret: the Sanity project id
+// ships in the Studio bundle and the Cloudflare account id is not a credential.
+// Tokens live in .env, which is gitignored.
+//
+// migration-scripts/lib/project.mjs REFUSES to run while a template
+// placeholder is still in place, so an unfilled field fails by name.
 {
-    "source": "https://www.ponsonbydoctors.co.nz/",
+	"webflow": {
+		// The live Webflow site being ported, canonical form, no trailing slash.
+		// Also the site's own canonical host after cut-over, since the URLs are
+		// byte-identical across the switch.
+		//
+		// NOTE: this site answers on FOUR custom domains in Webflow —
+		// ponsonbydoctors.co.nz and ponsonbydoctors.nz, each with and without
+		// www. The engine derives "internal link" from this value's apex only
+		// (apex + www), so links written against the .nz pair are NOT treated
+		// as internal. See migration-scripts/lib/project.mjs WEBFLOW_DOMAINS.
+		"source": "https://www.ponsonbydoctors.co.nz",
+		"siteId": "62296a1920ec667f814208e2"
+	},
 	"sanity": {
-	  "projectId": "1imswpwr",
-	  "dataset": "production",
-	  "studioHost": "pd"      
-//	  "studioHost": "ponsonbydoctors"
+		"projectId": "1imswpwr",
+		"dataset": "production",
+		"studioHost": "pd",
+		// Sanity versions its API by URL path segment, so this cannot be empty.
+		// "vX" is Sanity's own token for "always the newest API" — no date to
+		// carry forward or keep in step across the scripts, the Studio and the
+		// site's read client.
+		"apiVersion": "vX"
 	},
 	"cloudflare": {
-		"accountId": "9095ee3415dc7ee4e497da2a3c8d1992", // Sygnal 
-		"zone": "sygnal.cloud", 
+		"accountId": "9095ee3415dc7ee4e497da2a3c8d1992", // Sygnal
+		"zone": "sygnal.cloud",
+		// The staging route. The production routes stay COMMENTED OUT in the
+		// wrangler config until cut-over — see the migration skill, §8.
 		"routes": [
 			"pd.sygnal.cloud"
-		], 
+		],
 		"worker": {
 			"name": "site-pd"
 		}
 	}
 }
-
-
-

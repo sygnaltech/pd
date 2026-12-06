@@ -1,0 +1,54 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "65727aab69649e5fc1f768c2",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-12-08T21:26:44.526Z",
+      "lastUpdated": "2023-12-08T02:08:43.927Z",
+      "createdOn": "2023-12-08T02:08:43.927Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "alert-message": "Enrol with us!",
+        "text": "<p>Looking for a General Practitioner (GP) in Ponsonby?</p><p>Look no further! Our boutique practice is now accepting new patients.</p><p>We offer a range of services including primary health care, as well as accident and urgent medical care on both an appointment and walk-in basis.</p>",
+        "button-1-text": "Enrol with Us Today.",
+        "button-1-link": null,
+        "image": {
+          "fileId": "65727a98b0629b88ac638df4",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65727a98b0629b88ac638df4_flue%20vaxx%203-2.webp",
+          "alt": null
+        },
+        "start-date": "2023-12-08T00:00:00.000Z",
+        "end-date": "2024-05-16T00:00:00.000Z",
+        "name": "Enrol with us!",
+        "slug": "enrol-with-us"
+      }
+    },
+    {
+      "id": "64a62ea10b18f841dbb51823",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-07-06T03:08:40.085Z",
+      "lastUpdated": "2023-07-06T03:03:01.936Z",
+      "createdOn": "2023-07-06T03:01:53.253Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "alert-message": "All Season Spa - 30% off for a limited time!",
+        "text": "<p id=\"\"><strong id=\"\">30% off for a limited time!</strong></p><p id=\"\">We've partnered with <strong id=\"\">All Season Spa</strong> to open a professional massage clinic right in Ponsonby Doctors HQ... and you can enjoy our free parking too!<br></p><p id=\"\"><em id=\"\">All our massage therapists have personal styles in Balinese massage an in excess of 10 years of experience.<br></em></p><p id=\"\"><strong id=\"\">For a limited time only</strong>, get 30% off the massage booking of your choice.<br>Enter the offer code at booking.<br></p><p id=\"\">Offer Code: <strong id=\"\">RELAX2023</strong></p>",
+        "button-1-text": "Book a Massage Now",
+        "button-1-link": "https://www.ponsonbydoctors.co.nz/services/massage",
+        "image": {
+          "fileId": "6493bc8dec2dbbfa04d08bb2",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/6493bc8dec2dbbfa04d08bb2_11%20deniz-altindas-t1XLQvDqt_4-unsplash.jpg",
+          "alt": null
+        },
+        "start-date": "2023-07-02T00:00:00.000Z",
+        "end-date": "2023-08-31T00:00:00.000Z",
+        "name": "All Season Spa",
+        "slug": "all-season-spa"
+      }
+    }
+  ]
+}

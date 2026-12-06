@@ -1,0 +1,261 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "6854d515901889817f8a42b8",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-08-26T06:56:24.231Z",
+      "lastUpdated": "2025-08-14T00:56:11.817Z",
+      "createdOn": "2025-06-20T03:27:17.195Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "How can I best care for my skin during recovery from a chemical peel ",
+        "answer": "<p id=\"\">Keep skin moisturized with gentle, fragrance-free products, avoid sun exposure and use broad-spectrum SPF 30+, don't pick at peeling skin, avoid harsh skincare products and exfoliants, and follow your doctor's specific aftercare instructions. </p>",
+        "detailed-answer": null,
+        "name": "How can I best care for my skin during recovery from a chemical peel ",
+        "slug": "best-care-skin-recovery-chemical-peel"
+      }
+    },
+    {
+      "id": "6854d50ee95306253845784e",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-25T00:33:24.334Z",
+      "lastUpdated": "2025-06-20T03:27:10.007Z",
+      "createdOn": "2025-06-20T03:27:10.007Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "Can chemical peels treat deep scars or just surface imperfections",
+        "answer": "<p>Light peels only treat surface imperfections like fine lines and mild discoloration. Medium peels can improve moderate scars and sun damage. Deep peels can address deeper scars and severe skin damage, but multiple treatments may be needed for best results.</p>",
+        "detailed-answer": null,
+        "name": "Can chemical peels treat deep scars or just surface imperfections",
+        "slug": "chemical-peels-treat-deep-scars-surface-imperfections"
+      }
+    },
+    {
+      "id": "6854d507e72ad6da4a809343",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-25T00:33:24.334Z",
+      "lastUpdated": "2025-06-20T03:27:03.840Z",
+      "createdOn": "2025-06-20T03:27:03.840Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "What are the common side effects I should expect from skin peels",
+        "answer": "<p>Common side effects include redness, mild swelling, peeling or flaking skin, temporary darkening or lightening of treated areas, and mild stinging during application. Most side effects resolve within a few days to weeks.</p>",
+        "detailed-answer": null,
+        "name": "What are the common side effects I should expect from skin peels",
+        "slug": "common-side-effects-skin-peels"
+      }
+    },
+    {
+      "id": "6854d5027832a05e64071669",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-25T00:33:24.334Z",
+      "lastUpdated": "2025-06-20T03:26:58.208Z",
+      "createdOn": "2025-06-20T03:26:58.208Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "How long does it take for skin to fully heal after a chemical peel",
+        "answer": "<p>Light peels heal in 3-7 days, medium peels take 1-2 weeks, and deep peels can take several weeks to months for complete healing. Full results are typically visible 2-6 weeks after treatment depending on peel depth.</p>",
+        "detailed-answer": null,
+        "name": "How long does it take for skin to fully heal after a chemical peel",
+        "slug": "how-long-skin-fully-heal-chemical-peel"
+      }
+    },
+    {
+      "id": "6854ccfa730be9e4e528fb4b",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:55:30.828Z",
+      "createdOn": "2025-06-20T02:52:42.803Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "What are the main differences between light, medium, and deep chemical peels",
+        "answer": "<p>Light peels are gentle, require minimal recovery, and are suitable for mild concerns. Medium peels address deeper issues like moderate wrinkles and scars but need more downtime. Deep peels offer the most dramatic results for severe skin damage but come with significant recovery and higher risk, and should only be performed by experienced physicians. The choice depends on your skin type, concerns, and desired results.</p>",
+        "detailed-answer": "<h2 id=\"\">Main Differences Between Light, Medium, and Deep Chemical Peels</h2><div data-rt-embed-type='true'><table>\n  <thead>\n    <tr>\n      <th>Feature</th>\n      <th>Light Peels (Superficial)</th>\n      <th>Medium Peels</th>\n      <th>Deep Peels</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Depth of Action</td>\n      <td>Exfoliates only the outermost skin layer (epidermis)</td>\n      <td>Penetrates the epidermis and upper dermis</td>\n      <td>Reaches the mid to lower dermis</td>\n    </tr>\n    <tr>\n      <td>Common Agents</td>\n      <td>Alpha hydroxy acids (AHAs) like glycolic or lactic acid, beta hydroxy acids (BHAs) like salicylic acid</td>\n      <td>Trichloroacetic acid (TCA), glycolic acid, Jessner’s solution</td>\n      <td>Phenol, high-concentration TCA</td>\n    </tr>\n    <tr>\n      <td>Target Concerns</td>\n      <td>Mild discoloration, uneven tone, rough texture, acne, fine lines</td>\n      <td>Moderate wrinkles, acne scars, sun damage, uneven pigmentation</td>\n      <td>Deep wrinkles, severe sun damage, extensive scarring, precancerous lesions</td>\n    </tr>\n    <tr>\n      <td>Results</td>\n      <td>Subtle improvement, brighter skin, smoother texture</td>\n      <td>Noticeable improvement in texture, tone, and moderate lines</td>\n      <td>Dramatic results for deep wrinkles and scars</td>\n    </tr>\n    <tr>\n      <td>Recovery Time</td>\n      <td>Minimal downtime—mild redness/flaking for a day or two</td>\n      <td>Moderate downtime—redness, swelling, and peeling for about a week</td>\n      <td>Significant downtime—redness, swelling, peeling for several weeks</td>\n    </tr>\n    <tr>\n      <td>Number of Treatments</td>\n      <td>Multiple sessions often needed for best results</td>\n      <td>May require a few sessions for optimal results</td>\n      <td>Usually only one treatment needed</td>\n    </tr>\n    <tr>\n      <td>Performed By</td>\n      <td>Aesthetician or medical professional</td>\n      <td>Medical professional</td>\n      <td>Physician only</td>\n    </tr>\n  </tbody>\n</table></div><h2 id=\"\">Light Chemical Peels</h2><ul id=\"\"><li id=\"\"><strong id=\"\">Mechanism</strong>: Gently exfoliate the outermost skin layer.</li><li id=\"\"><strong id=\"\">Best for</strong>: Mild skin concerns like dullness, light acne, and fine lines.</li><li id=\"\"><strong id=\"\">Downtime</strong>: Little to none; skin may look slightly red or flaky<a id=\"\" href=\"https://www.facesdr.com/what-is-the-difference-between-a-light-medium-and-deep-chemical-peel/\" target=\"_blank\">1</a><a id=\"\" href=\"https://www.wellaser.com/blog/light-medium-or-deep-find-out-which-chemical-peel-is-best-for-you\" target=\"_blank\">2</a><a id=\"\" href=\"https://allureaestheticsllc.com/blog/types-of-chemical-peels/\" target=\"_blank\">3</a><a id=\"\" href=\"https://themedicalskinclinic.com/types-of-chemical-peels-understanding-differences-in-depth-and-ingredients/\" target=\"_blank\">4</a><a id=\"\" href=\"https://www.starkeymedical.com/blog/which-level-of-chemical-peel-do-i-need-light-medium-or-deep\" target=\"_blank\">5</a>.</li></ul><h2 id=\"\">Medium Chemical Peels</h2><ul id=\"\"><li id=\"\"><strong id=\"\">Mechanism</strong>: Penetrate deeper into the skin to address more significant issues.</li><li id=\"\"><strong id=\"\">Best for</strong>: Moderate wrinkles, sun damage, age spots, and acne scars.</li><li id=\"\"><strong id=\"\">Downtime</strong>: 5–7 days of redness, swelling, and peeling<a id=\"\" href=\"https://www.facesdr.com/what-is-the-difference-between-a-light-medium-and-deep-chemical-peel/\" target=\"_blank\">1</a><a id=\"\" href=\"https://www.wellaser.com/blog/light-medium-or-deep-find-out-which-chemical-peel-is-best-for-you\" target=\"_blank\">2</a><a id=\"\" href=\"https://allureaestheticsllc.com/blog/types-of-chemical-peels/\" target=\"_blank\">3</a><a id=\"\" href=\"https://glowspaseattle.com/blog/light-vs-medium-vs-deep-chemical-peels-whats-the-difference/\" target=\"_blank\">6</a><a id=\"\" href=\"https://themedicalskinclinic.com/types-of-chemical-peels-understanding-differences-in-depth-and-ingredients/\" target=\"_blank\">4</a><a id=\"\" href=\"https://www.starkeymedical.com/blog/which-level-of-chemical-peel-do-i-need-light-medium-or-deep\" target=\"_blank\">5</a>.</li></ul><h2 id=\"\">Deep Chemical Peels</h2><ul id=\"\"><li id=\"\"><strong id=\"\">Mechanism</strong>: Reach the lower dermal layers for maximum skin regeneration.</li><li id=\"\"><strong id=\"\">Best for</strong>: Deep wrinkles, severe sun damage, extensive scarring, and precancerous growths.</li><li id=\"\"><strong id=\"\">Downtime</strong>: Several weeks of intense redness, swelling, and peeling; requires careful aftercare and is only performed by a physician<a id=\"\" href=\"https://www.facesdr.com/what-is-the-difference-between-a-light-medium-and-deep-chemical-peel/\" target=\"_blank\">1</a><a id=\"\" href=\"https://www.wellaser.com/blog/light-medium-or-deep-find-out-which-chemical-peel-is-best-for-you\" target=\"_blank\">2</a><a id=\"\" href=\"https://allureaestheticsllc.com/blog/types-of-chemical-peels/\" target=\"_blank\">3</a><a id=\"\" href=\"https://glowspaseattle.com/blog/light-vs-medium-vs-deep-chemical-peels-whats-the-difference/\" target=\"_blank\">6</a><a id=\"\" href=\"https://themedicalskinclinic.com/types-of-chemical-peels-understanding-differences-in-depth-and-ingredients/\" target=\"_blank\">4</a><a id=\"\" href=\"https://www.starkeymedical.com/blog/which-level-of-chemical-peel-do-i-need-light-medium-or-deep\" target=\"_blank\">5</a>.</li></ul><p>‍</p><p id=\"\">‍</p>",
+        "name": "What are the main differences between light, medium, and deep chemical peels",
+        "slug": "what-are-the-main-differences-between-light-medium-and-deep-chemical-peels"
+      }
+    },
+    {
+      "id": "6854cba33b696051b09e582d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:46:59.922Z",
+      "createdOn": "2025-06-20T02:46:59.922Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "Are chemical peels covered by insurance?",
+        "answer": "<p>Chemical peels are considered elective cosmetic procedures and are typically not covered by insurance.</p>",
+        "detailed-answer": null,
+        "name": "Are chemical peels covered by insurance?",
+        "slug": "are-chemical-peels-covered-by-insurance"
+      }
+    },
+    {
+      "id": "6854cb9e3412251d795fced0",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:46:54.336Z",
+      "createdOn": "2025-06-20T02:46:54.336Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "Do chemical peels work for all skin tones?",
+        "answer": "<p>Results can vary by skin tone. People with fair skin and light hair usually see the best results, while those with darker skin may be at higher risk for pigmentation changes.</p>",
+        "detailed-answer": null,
+        "name": "Do chemical peels work for all skin tones?",
+        "slug": "do-chemical-peels-work-all-skin-tones"
+      }
+    },
+    {
+      "id": "6854cb98155ef47a62538ae0",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:46:48.593Z",
+      "createdOn": "2025-06-20T02:46:48.593Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "How often can I get a chemical peel?",
+        "answer": "<p>Peels can be repeated every few months to maintain or improve results, depending on the type and your skin's response.</p>",
+        "detailed-answer": null,
+        "name": "How often can I get a chemical peel?",
+        "slug": "how-often-can-get-chemical-peel"
+      }
+    },
+    {
+      "id": "6854cb9257e739a3241b44bb",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:46:42.193Z",
+      "createdOn": "2025-06-20T02:46:42.193Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "Will people be able to tell if I've had a peel?",
+        "answer": "<p>There may be visible flaking or redness for several days, similar to a sunburn, but most people can resume normal activities with some precautions.</p>",
+        "detailed-answer": null,
+        "name": "Will people be able to tell if I've had a peel?",
+        "slug": "will-people-tell-if-had-peel"
+      }
+    },
+    {
+      "id": "6854cb8b901889817f86ead3",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:46:35.903Z",
+      "createdOn": "2025-06-20T02:46:35.903Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "Who is a good candidate for a chemical peel?",
+        "answer": "<p>Most people seeking smoother, more even-toned skin may benefit. However, those with certain skin types, recent use of specific medications (like Accutane), or active skin infections may not be suitable candidates.</p>",
+        "detailed-answer": null,
+        "name": "Who is a good candidate for a chemical peel?",
+        "slug": "who-is-good-candidate-chemical-peel"
+      }
+    },
+    {
+      "id": "6854cb84e953062538438e96",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:46:28.472Z",
+      "createdOn": "2025-06-20T02:46:28.472Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "How long does it take to recover from a chemical peel?",
+        "answer": "<p>Recovery varies: superficial peels may heal in 3–5 days, while deeper peels can take weeks. Redness and peeling are typical, and sun protection is crucial during healing.</p>",
+        "detailed-answer": null,
+        "name": "How long does it take to recover from a chemical peel?",
+        "slug": "how-long-recover-from-chemical-peel"
+      }
+    },
+    {
+      "id": "6854cb7dfc36e2a2ba69fe06",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:46:21.497Z",
+      "createdOn": "2025-06-20T02:46:21.497Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "Are chemical peels safe? What are the risks or side effects?",
+        "answer": "<p>Most chemical peels are safe when performed by experienced professionals. Common side effects include redness, swelling, irritation, and peeling. Less commonly, peels can cause scarring, infection, or changes in skin color (hyperpigmentation or hypopigmentation), especially in people with darker skin.</p>",
+        "detailed-answer": null,
+        "name": "Are chemical peels safe? What are the risks or side effects?",
+        "slug": "are-chemical-peels-safe-risks-side-effects"
+      }
+    },
+    {
+      "id": "6854cb76a04b0ed26c8560a1",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:46:14.677Z",
+      "createdOn": "2025-06-20T02:46:14.677Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "What should I expect during and after a chemical peel?",
+        "answer": "<p>During the procedure, you may feel a mild stinging or burning sensation. Afterward, the skin will be red, tight, and may peel or flake for several days. Recovery time and aftercare depend on the depth of the peel, but generally include moisturizing, avoiding sun exposure, and letting the skin shed naturally.</p>",
+        "detailed-answer": null,
+        "name": "What should I expect during and after a chemical peel?",
+        "slug": "what-to-expect-during-after-chemical-peel"
+      }
+    },
+    {
+      "id": "6854cb71ce3b58f11f69af57",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:46:09.109Z",
+      "createdOn": "2025-06-20T02:46:09.109Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "What conditions can chemical peels treat?",
+        "answer": "<p>Chemical peels are used for improving fine lines and wrinkles, acne, acne scars, uneven skin coloring (hyperpigmentation), sun damage, melasma, and some precancerous skin growths.</p>",
+        "detailed-answer": null,
+        "name": "What conditions can chemical peels treat?",
+        "slug": "what-conditions-can-chemical-peels-treat"
+      }
+    },
+    {
+      "id": "6854cb5b3412251d795fb46a",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-20T03:00:46.707Z",
+      "lastUpdated": "2025-06-20T02:45:47.620Z",
+      "createdOn": "2025-06-20T02:45:47.620Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "service": "6769feab627e4bb4c87b0cd5",
+        "question": "What is a chemical peel and how does it work?",
+        "answer": "<p>A chemical peel is a procedure where a chemical solution is applied to the skin to remove its outer layers, leading to smoother, rejuvenated skin. It's used to treat wrinkles, acne scars, and uneven skin tone, with different depths of peels (superficial, medium, deep) providing varying results.</p>",
+        "detailed-answer": null,
+        "name": "What is a chemical peel and how does it work?",
+        "slug": "what-is-chemical-peel-how-does-it-work"
+      }
+    }
+  ]
+}

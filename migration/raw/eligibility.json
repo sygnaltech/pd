@@ -1,0 +1,166 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "669dd808fd6d8875cdc4656f",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:33:04.842Z",
+      "lastUpdated": "2024-07-22T04:31:13.348Z",
+      "createdOn": "2024-07-22T03:54:48.146Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p id=\"\">A participant in the Ministry of Education Foreign Language Teaching Assistantship Scheme is eligible for publicly funded health and disability services while participating in this scheme. </p><p id=\"\">Partners and children of foreign language teaching assistants are <strong id=\"\">NOT ELIGIBLE </strong>for publicly funded health services unless they meet one of the other criteria.</p>",
+        "proof": "<ul><li>Passport with a current work visa </li></ul><p id=\"\"><strong id=\"\">AND </strong></p><p id=\"\">‘To whom it may concern’ letter signed by International Languages Aotearoa NZ or Uniservices stating that the person is currently a teacher on this scheme.</p>",
+        "seq": 10,
+        "name": "Foreign Language Teaching Assistantship Scheme ",
+        "slug": "foreign-language-teaching-assistantship-scheme"
+      }
+    },
+    {
+      "id": "669dd7f3d172591e58c479d0",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:06:16.290Z",
+      "lastUpdated": "2024-07-22T04:06:07.949Z",
+      "createdOn": "2024-07-22T03:54:27.896Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p id=\"\">A child under 18 who does not meet one of the above criteria, but whose parent, legal guardian, person applying to be their guardian or adoptive parent is eligible as a:</p><ol id=\"\"><li id=\"\">New Zealand citizen </li><li id=\"\">New Zealand residence class visa holder </li><li id=\"\">an eligible Australian citizen/Australian permanent resident (as above – if staying two years) </li><li id=\"\">an eligible work visa holder</li><li id=\"\">an eligible interim visa holder </li><li id=\"\">a refugee or protected person or victim/suspected victim of people trafficking (as above) </li><li id=\"\">a NZ Aid programme student.</li></ol>",
+        "proof": "<p id=\"\">Evidence that the child is in the care and control of an eligible adult, who is their legal guardian, parent or in the process of adopting the child or becoming their legal guardian. ( Birth certificate, adoption papers, guardianship papers or, for a child being adopted: CYF social worker confirmation or NZ Family Court confirmation ). See relevant section for proof of adult’s eligibility.</p>",
+        "seq": 9,
+        "name": "Children ",
+        "slug": "children"
+      }
+    },
+    {
+      "id": "669dd7dc3e5466be0719e49d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:33:04.842Z",
+      "lastUpdated": "2024-07-22T04:28:13.189Z",
+      "createdOn": "2024-07-22T03:54:03.996Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p id=\"\">A student studying in New Zealand and funded by a New Zealand university under the Commonwealth Scholarship and Fellowship Plan is eligible for publicly funded services. </p><p id=\"\">NB: Children of Commonwealth Scholarship holders under this scheme are NOT ELIGIBLE for publicly funded health services [unless they meet the eligibility criteria in their own right.]</p>",
+        "proof": "<ul><li>Passport with a student visa </li></ul><p id=\"\"><strong id=\"\">AND </strong></p><p id=\"\">Documents that confirm the person is currently studying under the Commonwealth Scholarship and Fellowship Plan.</p>",
+        "seq": 8,
+        "name": "Students - Commonwealth Scholarship Holder",
+        "slug": "students-commonwealth-scholarship"
+      }
+    },
+    {
+      "id": "669dd7b0a10f4908131be811",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:33:04.842Z",
+      "lastUpdated": "2024-07-22T04:27:19.843Z",
+      "createdOn": "2024-07-22T03:53:20.690Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p id=\"\">A NZ Aid Programmestudent, studying in NZ, receiving Official Development Assistance funding <strong id=\"\">AND:</strong></p><ul><li>their partner <strong id=\"\">OR </strong>‍</li><li>their dependant child, aged 17 years or younger.</li></ul>",
+        "proof": "<p id=\"\">Passport &nbsp;with a current NZ student visa </p><p id=\"\"><strong id=\"\">AND </strong></p><ul><li>Documents that indicate the person is a NZ Aid Programme student, or the partner or&nbsp;child of one. </li></ul><p id=\"\">For &nbsp;partners and dependants: </p><ul><li>Evidence of Official Development Assistance funding on the basis of relationship. </li></ul>",
+        "seq": 7,
+        "name": "Students - NZ Aid programme student ",
+        "slug": "students-nz-aid"
+      }
+    },
+    {
+      "id": "669dd7878b4ad6c79f27ed31",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:33:04.842Z",
+      "lastUpdated": "2024-07-22T04:26:35.857Z",
+      "createdOn": "2024-07-22T03:52:39.780Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p id=\"\">A person who: </p><ul><li>has refugee or protected person status in New Zealand, <strong id=\"\">OR </strong>‍</li><li>is in the process of having an application for refugee or protection status determined by Immigration NZ, <strong id=\"\">OR </strong>‍</li><li>is in the process of having an appeal against refusal of refugee or protection status determined by the Immigration and Protection Tribunal <strong id=\"\">OR</strong>‍</li><li>is a victim or suspected victim of a people trafficking offence.</li></ul>",
+        "proof": "<p id=\"\">Refugee travel document issued under the Passport Act 1992 <strong id=\"\">OR </strong>Certificate of Identity ( COI ) </p><p id=\"\"><strong id=\"\">AND </strong></p><p id=\"\">Proof of refugee status/application such as a recent letter from Immigration NZ confirming that the person: </p><ul id=\"\"><li id=\"\">has been recognised as a refugee <strong id=\"\">OR </strong>‍</li><li id=\"\">has a current application for refugee status <strong id=\"\">OR </strong></li></ul><p id=\"\">A recent letter from the Immigration and Protection Tribunal confirming the person is appealing against a refusal of refugee status. </p><p id=\"\">If the CoI states the person has residency status, the INZ letters are not necessary. </p><p id=\"\"><strong id=\"\">OR </strong></p><p id=\"\">A letter from the Police stating the person is a victim or suspected victim of people trafficking.</p>",
+        "seq": 6,
+        "name": "Refugees, protected persons and victims of people trafficking. ",
+        "slug": "refugees"
+      }
+    },
+    {
+      "id": "669dd76ad65a03d4ebcb5d20",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:33:04.842Z",
+      "lastUpdated": "2024-07-22T04:25:58.738Z",
+      "createdOn": "2024-07-22T03:52:10.361Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p id=\"\">An interim visa holder who was eligible immediately before their interim visa started is eligible for publicly funded health and disability services.</p>",
+        "proof": "<p id=\"\">Interim visa letter plus evidence of eligibility before the interim visa ( eg. a letter from Immigration NZ with information on visas held prior to the interim visa, including time spent outside NZ ). </p><p id=\"\">NB: An assessment of former eligibility will need to be made.</p>",
+        "seq": 5,
+        "name": "Interim visa holder",
+        "slug": "interim-visa-holder"
+      }
+    },
+    {
+      "id": "669dd7512ab28e0a25c1fa65",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:06:16.290Z",
+      "lastUpdated": "2024-07-22T04:01:19.879Z",
+      "createdOn": "2024-07-22T03:51:45.724Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p id=\"\">A work visa holder whose visa or visas allow them to stay in New Zealand for at least two consecutive years is eligible for the full range of publicly funded health and disability services.</p>",
+        "proof": "<p id=\"\">A current work visa that allows for a total continuous stay of at least 2 years <strong id=\"\">OR </strong></p><p id=\"\">A current work visa and other visa/permit held immediately prior that allows a consecutive 24 month stay. </p><p id=\"\">NB: if their visa was issued before December 2010, it will be called a work permit.</p>",
+        "seq": 4,
+        "name": "Work visa holders in New Zealand for two years or more ",
+        "slug": "work-visa-holders"
+      }
+    },
+    {
+      "id": "669dd7372510689e0c341389",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:33:04.842Z",
+      "lastUpdated": "2024-07-22T04:25:28.236Z",
+      "createdOn": "2024-07-22T03:51:19.568Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p id=\"\">Citizens of the Commonwealth of Australia and people holding a current permanent residence visa(includes a resident return visa) issued by the Government of Australia are eligible for the full range of publicly funded health and disability services</p><ul><li><strong id=\"\">IF</strong> they are able to demonstrate they have or intend to spend at least two consecutive years in New Zealand. </li></ul>",
+        "proof": "<ul id=\"\"><li id=\"\">Australian passport, OR </li><li id=\"\">other passport with Australian permanent resident/resident return visa </li></ul><p id=\"\">‍<strong id=\"\">AND </strong>Evidence that New Zealand has been/will be their principal place of residence for at least two years ( e.g. employment, house purchase ). </p><p id=\"\">The two years is counted from their arrival date in New Zealand. </p>",
+        "seq": 3,
+        "name": "Australian citizen or permanent resident staying in NZ for two years or more. ",
+        "slug": "aus-citizen"
+      }
+    },
+    {
+      "id": "669dd7152510689e0c34037f",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:06:16.290Z",
+      "lastUpdated": "2024-07-22T03:59:55.461Z",
+      "createdOn": "2024-07-22T03:50:45.652Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p id=\"\">People who hold residence class visas are eligible for the full range of publicly funded health and disability services. </p><blockquote id=\"\">NB: Australian citizens and Australian permanent residents are automatically issued resident visas on arrival in NZ, but their eligibility is dealt with in two sections below ( ie. Full or limited eligibility )</blockquote>",
+        "proof": "<ul><li>Passport with resident visa <strong id=\"\">OR </strong>‍</li><li>Passport with permanent resident visa <strong id=\"\">OR </strong>‍</li><li>Social security benefit papers (except emergency benefit)</li></ul><p><strong id=\"\">AND </strong>two forms of supporting identity information, one with a photo ( unless main proof is passport ). </p><p id=\"\"><em>If they became residents before December 2010, they will hold a residence permit. This is now called a residence class visa.</em></p>",
+        "seq": 2,
+        "name": "New Zealand Residence Class Visa Holders ",
+        "slug": "nz-resident"
+      }
+    },
+    {
+      "id": "669dd6fc4397dc57b8aaca6e",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-22T04:06:16.290Z",
+      "lastUpdated": "2024-07-22T03:58:48.327Z",
+      "createdOn": "2024-07-22T03:50:20.922Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "info": "<p>NZ citizens are eligible for the full range ofpublicly funded health and disability services.</p>",
+        "proof": "<ul><li>NZ passport <strong id=\"\">OR </strong>‍</li><li>NZ certificate of identity <strong id=\"\">OR </strong>‍</li><li>NZ birth certificate <strong id=\"\">OR</strong>‍</li><li>Cook Islands, Niue or Tokelau birth certificate <strong id=\"\">OR</strong>‍</li><li>NZ certificate of citizenship <strong id=\"\">OR </strong>‍</li><li>Certified copy of a descent registration certificate <strong id=\"\">OR </strong>social security benefit papers (except emergency benefit)</li></ul><p><strong id=\"\">AND </strong>two forms of supporting identity information, one with a photo ( unless passport is provided ).</p>",
+        "seq": 1,
+        "name": "New Zealand Citizen ( including people from the Cook Islands, Niue or Tokelau )",
+        "slug": "nz-citizen"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+	"compilerOptions": {
+		"target": "ES2022",
+		"lib": ["ES2022", "DOM", "DOM.Iterable"],
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"jsx": "react-jsx",
+
+		// sanity.cli.ts legitimately uses `require` and `process`: the Sanity
+		// CLI transpiles it to CommonJS and requires its imports, which is why
+		// config/read-project.cjs exists at all. Without "node" here, tsc
+		// reports TS2591 "Cannot find name 'require'" and the obvious-looking
+		// fix — switching to an ESM import — is the exact change that breaks
+		// the Studio with "sanity.cli.ts does not contain a project
+		// identifier".
+		"types": ["node", "vite/client"],
+
+		"strict": true,
+		"noEmit": true,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"resolveJsonModule": true,
+		"isolatedModules": true,
+
+		// project-config.ts imports ../project.jsonc?raw and
+		// ../config/parse-project.mjs, and sanity.config.ts imports
+		// ../schema/index.mjs — all outside studio/. Without this the compiler
+		// refuses to look above rootDir.
+		"allowJs": true,
+		"checkJs": false
+	},
+	"include": [
+		"./**/*.ts",
+		"./**/*.tsx",
+		"../schema/**/*.mjs",
+		"../config/parse-project.mjs"
+	],
+	"exclude": ["node_modules", "dist"]
+}

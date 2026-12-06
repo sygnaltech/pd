@@ -1,0 +1,2613 @@
+{
+  "collection": null,
+  "source": "mcp-dump",
+  "items": [
+    {
+      "id": "6a50a4117c98508b9da21d28",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-07-10T07:49:37.553Z",
+      "lastUpdated": "2026-07-10T07:49:37.553Z",
+      "createdOn": "2026-07-10T07:49:37.553Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "raj gomber",
+        "where": "PD",
+        "date": "2026-07-10T07:47:40.000Z",
+        "rating": 5,
+        "brief": "Friendly, patient and explained everything clearly.",
+        "text": "Friendly, patient and explained everything clearly.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a50a4117c98508b9da21d23",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a50a4117c98508b9da21d23_ACg8ocKEzzk1rI0rWP2kkYEJP0YnUatcMH7LCnIR0T7sPdM00aEuSw%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocKEzzk1rI0rWP2kkYEJP0YnUatcMH7LCnIR0T7sPdM00aEuSw=s120-c-rp-mo-br100",
+        "name": "raj gomber",
+        "slug": "raj-gomber"
+      }
+    },
+    {
+      "id": "6a446e1543d9c5491135abd6",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-07-01T01:32:05.152Z",
+      "lastUpdated": "2026-07-01T01:32:05.152Z",
+      "createdOn": "2026-07-01T01:32:05.152Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Michael Byrne",
+        "where": "PD",
+        "date": "2026-07-01T01:31:08.000Z",
+        "rating": 5,
+        "brief": "Caring and efficient medical practice. Highly recommend the GP service.",
+        "text": "Caring and efficient medical practice. Highly recommend the GP service.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a446e1443d9c5491135ab63",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a446e1443d9c5491135ab63_ACg8ocLsu1tuLQ-gWZ4-fPZEoCw0_JDsozYXJMkxmr47XZtL0L7K8w%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocLsu1tuLQ-gWZ4-fPZEoCw0_JDsozYXJMkxmr47XZtL0L7K8w=s120-c-rp-mo-br100",
+        "name": "Michael Byrne",
+        "slug": "michael-byrne"
+      }
+    },
+    {
+      "id": "6a404f7be60bfde4ff4dce86",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-27T22:32:27.594Z",
+      "lastUpdated": "2026-06-27T22:32:27.594Z",
+      "createdOn": "2026-06-27T22:32:27.594Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Jeanelle Moramoro",
+        "where": "PD",
+        "date": "2026-06-27T22:30:50.000Z",
+        "rating": 5,
+        "brief": "My experience was excellent! Dr Rachel was amazing. Very good service!",
+        "text": "My experience was excellent! Dr Rachel was amazing. Very good service!",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a404f7be60bfde4ff4dce33",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a404f7be60bfde4ff4dce33_ALV-UjUYyNoOMml8m8PDdjCkV1lM6uhkIkJVRekfznDIlzJka1YtZZ4R7w%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjUYyNoOMml8m8PDdjCkV1lM6uhkIkJVRekfznDIlzJka1YtZZ4R7w=s120-c-rp-mo-br100",
+        "name": "Jeanelle Moramoro",
+        "slug": "jeanelle-moramoro"
+      }
+    },
+    {
+      "id": "6a3dbc93caa0ec60cc52a743",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-25T23:41:07.475Z",
+      "lastUpdated": "2026-06-25T23:41:07.475Z",
+      "createdOn": "2026-06-25T23:41:07.475Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Helaha Gulzari",
+        "where": "PD",
+        "date": "2026-06-25T23:38:46.000Z",
+        "rating": 5,
+        "brief": "Absolutely amazing experience, doctors were professional and very welcoming. The front desk people were very friendly and helpful. They also have free parking space that was incredible and helped a lot. Definitely recommend this place it’s amazing.",
+        "text": "Absolutely amazing experience, doctors were professional and very welcoming. The front desk people were very friendly and helpful. They also have free parking space that was incredible and helped a lot. Definitely recommend this place it’s amazing.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a3dbc93caa0ec60cc52a735",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a3dbc93caa0ec60cc52a735_ALV-UjU9KDtWQM7tDQMk3T2QUU523dMgs9B1mZf3cnC73PJmrVse9jU%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjU9KDtWQM7tDQMk3T2QUU523dMgs9B1mZf3cnC73PJmrVse9jU=s120-c-rp-mo-br100",
+        "name": "Helaha Gulzari",
+        "slug": "helaha-gulzari"
+      }
+    },
+    {
+      "id": "6a3899a10664a34f0b7aed7c",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-22T02:10:41.802Z",
+      "lastUpdated": "2026-06-22T02:10:41.802Z",
+      "createdOn": "2026-06-22T02:10:41.802Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Caoimhe Hunt",
+        "where": "PD",
+        "date": "2026-06-22T02:10:11.000Z",
+        "rating": 1,
+        "brief": "I am currently enrolled as a patient at this practice, but following my recent experiences I will be leaving.\n\nThe practice emailed me at 11:20pm with negative medical news, leaving me extremely distressed and unable to sleep. As the practice was closed, I had no opportunity to discuss the information or ask questions until 8:30am the following morning when they reopened.\n\nI have also found Dr Rachel, the Clinical Director, to be unprofessional. She arrived 40 minutes late to my appointment following her lunch break. I had specifically booked and paid for an extended consultation, and despite being assured by reception that I would receive the full 30-minute appointment, I was seen for only 13 minutes.\n\nThis practice does not care about patients or their experience.",
+        "text": "I am currently enrolled as a patient at this practice, but following my recent experiences I will be leaving.\n\nThe practice emailed me at 11:20pm with negative medical news, leaving me extremely distressed and unable to sleep. As the practice was closed, I had no opportunity to discuss the information or ask questions until 8:30am the following morning when they reopened.\n\nI have also found Dr Rachel, the Clinical Director, to be unprofessional. She arrived 40 minutes late to my appointment following her lunch break. I had specifically booked and paid for an extended consultation, and despite being assured by reception that I would receive the full 30-minute appointment, I was seen for only 13 minutes.\n\nThis practice does not care about patients or their experience.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a3899a10664a34f0b7aed50",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a3899a10664a34f0b7aed50_ACg8ocLLs806dA7e8m7n8tMIqlVYsVbC8s5-gFrdQl6IRqMc3uRH4A%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocLLs806dA7e8m7n8tMIqlVYsVbC8s5-gFrdQl6IRqMc3uRH4A=s120-c-rp-mo-br100",
+        "name": "Caoimhe Hunt",
+        "slug": "caoimhe-hunt"
+      }
+    },
+    {
+      "id": "6a34d09964bb1bc69efcdbf0",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-19T05:16:09.358Z",
+      "lastUpdated": "2026-06-19T05:16:09.358Z",
+      "createdOn": "2026-06-19T05:16:09.358Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Jamie Nondes",
+        "where": "PD",
+        "date": "2026-06-19T05:15:16.000Z",
+        "rating": 5,
+        "brief": "The team is outstanding - friendly, professional, and efficient. Whether it’s a quick appointment or something more involved, they always take the time to listen and treat you like a person, not just another patient. The doctors are knowledgeable, compassionate, and excellent at explaining things clearly so you feel empowered in your own health decisions.\n\nI especially love that they offer a true one-stop shop with on-site ultrasound, X-ray, and urgent care services. It makes everything so much easier - no running around Auckland trying to coordinate appointments. The facilities are modern and spotless, and the staff goes above and beyond to make sure you’re comfortable.\n\nI’ve been a patient here for a while now, and they’ve consistently delivered high-quality, personalised care. If you’re in Ponsonby, Grey Lynn, or nearby, do yourself a favour and register with them. You won’t regret it!\n\nHighly recommended ⭐⭐⭐⭐⭐",
+        "text": "The team is outstanding - friendly, professional, and efficient. Whether it’s a quick appointment or something more involved, they always take the time to listen and treat you like a person, not just another patient. The doctors are knowledgeable, compassionate, and excellent at explaining things clearly so you feel empowered in your own health decisions.\n\nI especially love that they offer a true one-stop shop with on-site ultrasound, X-ray, and urgent care services. It makes everything so much easier - no running around Auckland trying to coordinate appointments. The facilities are modern and spotless, and the staff goes above and beyond to make sure you’re comfortable.\n\nI’ve been a patient here for a while now, and they’ve consistently delivered high-quality, personalised care. If you’re in Ponsonby, Grey Lynn, or nearby, do yourself a favour and register with them. You won’t regret it!\n\nHighly recommended ⭐⭐⭐⭐⭐",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a34d09964bb1bc69efcdbe6",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a34d09964bb1bc69efcdbe6_ACg8ocIgNzNjf-VLRy1BEDHRCVANuqKuk2Ireg83VfdSXoL5Q3MdSQ%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocIgNzNjf-VLRy1BEDHRCVANuqKuk2Ireg83VfdSXoL5Q3MdSQ=s120-c-rp-mo-br100",
+        "name": "Jamie Nondes",
+        "slug": "jamie-nondes"
+      }
+    },
+    {
+      "id": "6a335a625e9e72bf960413ae",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-18T02:39:30.868Z",
+      "lastUpdated": "2026-06-18T02:39:30.868Z",
+      "createdOn": "2026-06-18T02:39:30.868Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Ryle Matthew Dela Cruz",
+        "where": "PD",
+        "date": "2026-06-18T02:38:45.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a335a625e9e72bf96041392",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a335a625e9e72bf96041392_ALV-UjUFULqq4mqZv19tAFg0FbNfC-w0XYJWlacgVpoikxYnN9pHnacl%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjUFULqq4mqZv19tAFg0FbNfC-w0XYJWlacgVpoikxYnN9pHnacl=s120-c-rp-mo-br100",
+        "name": "Ryle Matthew Dela Cruz",
+        "slug": "ryle-matthew-dela-cruz"
+      }
+    },
+    {
+      "id": "6a31eb85c70ba8a712407c56",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-17T00:34:13.334Z",
+      "lastUpdated": "2026-06-17T00:34:13.334Z",
+      "createdOn": "2026-06-17T00:34:13.334Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Fernando Mostacero",
+        "where": "PD",
+        "date": "2026-06-17T00:33:42.000Z",
+        "rating": 5,
+        "brief": "I had my first GP appointment in New Zealand, and Dr Rachel Lee made everything easy and professional.",
+        "text": "I had my first GP appointment in New Zealand, and Dr Rachel Lee made everything easy and professional.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a31eb85c70ba8a712407c44",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a31eb85c70ba8a712407c44_ALV-UjXhyl3Yp0GDqeqJGVyX-LZ-HNzxCbQ9MkfXMMFfzTPoke314FwH%3Ds120-c-rp-mo-ba12-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjXhyl3Yp0GDqeqJGVyX-LZ-HNzxCbQ9MkfXMMFfzTPoke314FwH=s120-c-rp-mo-ba12-br100",
+        "name": "Fernando Mostacero",
+        "slug": "fernando-mostacero"
+      }
+    },
+    {
+      "id": "6a2df4cbd7585dc311ea5219",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-14T00:24:43.234Z",
+      "lastUpdated": "2026-06-14T00:24:43.234Z",
+      "createdOn": "2026-06-14T00:24:43.234Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Tanatorn Kaewthep",
+        "where": "PD",
+        "date": "2026-06-14T00:23:02.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a2df4cbd7585dc311ea51f8",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a2df4cbd7585dc311ea51f8_ACg8ocJRQ3e6UyfDFiU-ZFEvcYSATOSpQrDEJsAurP-91_IQ_Uvqkw%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocJRQ3e6UyfDFiU-ZFEvcYSATOSpQrDEJsAurP-91_IQ_Uvqkw=s120-c-rp-mo-br100",
+        "name": "Tanatorn Kaewthep",
+        "slug": "tanatorn-kaewthep"
+      }
+    },
+    {
+      "id": "6a20f0626244e2b9109ad070",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-06-04T03:26:26.605Z",
+      "lastUpdated": "2026-06-04T03:26:26.605Z",
+      "createdOn": "2026-06-04T03:26:26.605Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Jacquelyn Shannon",
+        "where": "PD",
+        "date": "2026-06-04T03:24:35.000Z",
+        "rating": 5,
+        "brief": "Everyone from the receptionist to the doctor and nurses were incredibly warm and friendly. Time was taken to fully understand the issue and answer any questions. I will definitely be enrolling here!",
+        "text": "Everyone from the receptionist to the doctor and nurses were incredibly warm and friendly. Time was taken to fully understand the issue and answer any questions. I will definitely be enrolling here!",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a20f0626244e2b9109ad06b",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a20f0626244e2b9109ad06b_ACg8ocLvOz1CT0PbMPbwjHj12INHByNrEuMnP03lzYI5Gz7jm0HXzg%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocLvOz1CT0PbMPbwjHj12INHByNrEuMnP03lzYI5Gz7jm0HXzg=s120-c-rp-mo-br100",
+        "name": "Jacquelyn Shannon",
+        "slug": "jacquelyn-shannon"
+      }
+    },
+    {
+      "id": "6a1a83b5613d856b18317dc1",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-05-30T06:29:09.479Z",
+      "lastUpdated": "2026-05-30T06:29:09.479Z",
+      "createdOn": "2026-05-30T06:29:09.479Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Bong Prutas",
+        "where": "PD",
+        "date": "2026-05-30T06:27:32.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a1a83b5613d856b18317db4",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a1a83b5613d856b18317db4_ACg8ocImns3hjhTOAeRo647Ql1ToNkfYMkbiAGgvPPe-jJ_02asrFg%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocImns3hjhTOAeRo647Ql1ToNkfYMkbiAGgvPPe-jJ_02asrFg=s120-c-rp-mo-br100",
+        "name": "Bong Prutas",
+        "slug": "bong-prutas"
+      }
+    },
+    {
+      "id": "6a18d5a9b54a2891af3a8e20",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-05-28T23:54:17.494Z",
+      "lastUpdated": "2026-05-28T23:54:17.494Z",
+      "createdOn": "2026-05-28T23:54:17.494Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Philip Ellmers",
+        "where": "PD",
+        "date": "2026-05-28T23:52:26.000Z",
+        "rating": 5,
+        "brief": "Very efficient and professional care from start to finish.",
+        "text": "Very efficient and professional care from start to finish.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a18d5a9b54a2891af3a8e1b",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a18d5a9b54a2891af3a8e1b_ACg8ocKe82FG2eE4LuW5LmUIKkMVtpWL1pRDIUBZ426OxEIi_0zqtA%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocKe82FG2eE4LuW5LmUIKkMVtpWL1pRDIUBZ426OxEIi_0zqtA=s120-c-rp-mo-br100",
+        "name": "Philip Ellmers",
+        "slug": "philip-ellmers"
+      }
+    },
+    {
+      "id": "6a1506fc24566a8950161377",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-05-26T02:35:40.327Z",
+      "lastUpdated": "2026-05-26T02:35:40.327Z",
+      "createdOn": "2026-05-26T02:35:40.327Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Michelle Jonas",
+        "where": "PD",
+        "date": "2026-05-26T02:34:09.000Z",
+        "rating": 5,
+        "brief": "I have been to Dr Rachel for several things now. Super excellent highly recommend. Her services are miles better than many places I have been on Ponsonby at comparable prices.",
+        "text": "I have been to Dr Rachel for several things now. Super excellent highly recommend. Her services are miles better than many places I have been on Ponsonby at comparable prices.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a1506fc24566a895016135b",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a1506fc24566a895016135b_ALV-UjWvp7DV6aQcXP-bOX0oxIW2xGf-TtG9940QVmuWBMw6PFTD_Mv7%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjWvp7DV6aQcXP-bOX0oxIW2xGf-TtG9940QVmuWBMw6PFTD_Mv7=s120-c-rp-mo-ba2-br100",
+        "name": "Michelle Jonas",
+        "slug": "michelle-jonas"
+      }
+    },
+    {
+      "id": "6a0e5e1d9d13aa8ecc504723",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-05-21T01:21:33.343Z",
+      "lastUpdated": "2026-05-21T01:21:33.343Z",
+      "createdOn": "2026-05-21T01:21:33.343Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Rachel Kim",
+        "where": "PD",
+        "date": "2026-05-21T01:19:26.000Z",
+        "rating": 1,
+        "brief": "Incredibly difficult to get test results back. Most drs are part time and only check them when they are working next. Not at all professional, can take a week of phoning to even get anyone to look at your results.",
+        "text": "Incredibly difficult to get test results back. Most drs are part time and only check them when they are working next. Not at all professional, can take a week of phoning to even get anyone to look at your results.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6a0e5e1d9d13aa8ecc50471c",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6a0e5e1d9d13aa8ecc50471c_ALV-UjXMsDrMQ-cqNTE39jW4KYjSDpDZRgOpxCHislJhoiMwRlUThYF-%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjXMsDrMQ-cqNTE39jW4KYjSDpDZRgOpxCHislJhoiMwRlUThYF-=s120-c-rp-mo-br100",
+        "name": "Rachel Kim",
+        "slug": "rachel-kim"
+      }
+    },
+    {
+      "id": "69f9f751df0b25f030ae7d63",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-05-05T13:57:37.549Z",
+      "lastUpdated": "2026-05-05T13:57:37.549Z",
+      "createdOn": "2026-05-05T13:57:37.549Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Dan DeLasOlas",
+        "where": "PD",
+        "date": "2026-05-05T13:55:48.000Z",
+        "rating": 1,
+        "brief": "Admin team was great and very responsive, easy to get an appointment. Doctor terrible tho. Medium English & totally no clue, with a complete different diagnosis to what I told him. (I’ve got a medical background) Next time I’ll stick to ChatGpt, better advice, cheaper and not wasting my time seeking for help.",
+        "text": "Admin team was great and very responsive, easy to get an appointment. Doctor terrible tho. Medium English & totally no clue, with a complete different diagnosis to what I told him. (I’ve got a medical background) Next time I’ll stick to ChatGpt, better advice, cheaper and not wasting my time seeking for help.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69f9f751df0b25f030ae7d16",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69f9f751df0b25f030ae7d16_ACg8ocJwIU3PC3264_DMwpLeoXpo-lrFJKSh67uS0jwI-H2ZhMVB0w%3Ds120-c-rp-mo-ba4-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocJwIU3PC3264_DMwpLeoXpo-lrFJKSh67uS0jwI-H2ZhMVB0w=s120-c-rp-mo-ba4-br100",
+        "name": "Dan DeLasOlas",
+        "slug": "dan-delasolas"
+      }
+    },
+    {
+      "id": "69f1af41844dd332d92dcf99",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-04-29T07:12:01.975Z",
+      "lastUpdated": "2026-04-29T07:12:01.975Z",
+      "createdOn": "2026-04-29T07:12:01.975Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Victoria Thompson",
+        "where": "PD",
+        "date": "2026-04-29T07:10:12.000Z",
+        "rating": 2,
+        "brief": "Doctor Colin was great but there have been several issues with receptionists. Booking in with a different doctor to request, refusing to fill prescriptions without installing the app (until I reminded them of my rights) and most recently refusing me a nurse appointment unless I discussed my issue in depth with a receptionist.",
+        "text": "Doctor Colin was great but there have been several issues with receptionists. Booking in with a different doctor to request, refusing to fill prescriptions without installing the app (until I reminded them of my rights) and most recently refusing me a nurse appointment unless I discussed my issue in depth with a receptionist.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69f1af41844dd332d92dcf84",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69f1af41844dd332d92dcf84_ACg8ocJSCa6R_Dd1bm-XtoqH7Samaibs3mhSBGr5p67voJxiBrg2cV2f%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocJSCa6R_Dd1bm-XtoqH7Samaibs3mhSBGr5p67voJxiBrg2cV2f=s120-c-rp-mo-br100",
+        "name": "Victoria Thompson",
+        "slug": "victoria-thompson"
+      }
+    },
+    {
+      "id": "69ed43519c511dfad236cb04",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-04-25T22:42:25.042Z",
+      "lastUpdated": "2026-04-25T22:42:25.042Z",
+      "createdOn": "2026-04-25T22:42:25.042Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Praneil Chandra",
+        "where": "PD",
+        "date": "2026-04-25T22:40:17.000Z",
+        "rating": 1,
+        "brief": "My friend fell nearby and had a swollen arm. When I spoke to the reception they said \"we dont take walk in patients\". No emotions, no understanding, extremely disappointed.",
+        "text": "My friend fell nearby and had a swollen arm. When I spoke to the reception they said \"we dont take walk in patients\". No emotions, no understanding, extremely disappointed.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69ed43509c511dfad236caf3",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69ed43509c511dfad236caf3_ALV-UjXKdQPn1avyJ0IQQYxcW6yQntOen6f6EVUIJ7tnK7PUsLFKMCFD3w%3Ds120-c-rp-mo-ba3-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjXKdQPn1avyJ0IQQYxcW6yQntOen6f6EVUIJ7tnK7PUsLFKMCFD3w=s120-c-rp-mo-ba3-br100",
+        "name": "Praneil Chandra",
+        "slug": "praneil-chandra"
+      }
+    },
+    {
+      "id": "69dd8296bdbb71c5ecb3b25c",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-04-13T23:56:06.537Z",
+      "lastUpdated": "2026-04-13T23:56:06.537Z",
+      "createdOn": "2026-04-13T23:56:06.537Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "susan macaulay",
+        "where": "PD",
+        "date": "2026-04-13T23:54:52.000Z",
+        "rating": 1,
+        "brief": "Despite listing walk-in services, they are only available if there is a free appointment. Save yourself the drive and call to make an appointment or go elsewhere.",
+        "text": "Despite listing walk-in services, they are only available if there is a free appointment. Save yourself the drive and call to make an appointment or go elsewhere.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69dd8296bdbb71c5ecb3b244",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69dd8296bdbb71c5ecb3b244_ALV-UjX_d3XhVta_dzF_JQMyBVCHJW-AXR8Bz224jPMmKT_QISppUhJ_%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjX_d3XhVta_dzF_JQMyBVCHJW-AXR8Bz224jPMmKT_QISppUhJ_=s120-c-rp-mo-br100",
+        "name": "susan macaulay",
+        "slug": "susan-macaulay"
+      }
+    },
+    {
+      "id": "69d984ed0a8ca16a9d357eb6",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-04-10T23:17:01.412Z",
+      "lastUpdated": "2026-04-10T23:17:01.412Z",
+      "createdOn": "2026-04-10T23:17:01.412Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Sah Du Toit",
+        "where": "PD",
+        "date": "2026-04-10T23:16:22.000Z",
+        "rating": 5,
+        "brief": "Excellent medical care. Love that they offer a one stop shop. Everyone here allows me to participate wholly in shared decision making around my care. Incredible resourcefulness and tenacity navigating the system and the medical and reception team always communicate kindly and frankly. It's been a stepping stone transitioning from heavily subsidised university health services and a GP whose known me for 7 years to a new practice but Vicky and Rachel and the reception team have made the process smooth and I've never felt like a burden. Yesterday I had a Telehealth appointment and my own tech glitches meant the call wasn't coming through. Reception were so lovely and apologetic and a doctor at the practice made time to call me so I got my healthcare needs met. They're always so upfront about costs and considering the work the do beyond the appointment to advocate for patients by seeking specialist advice and approval and trying to optimise outcomes based on specialist selection I really feel like I'm getting a great deal.\nAs a hospital doctor, I have no reservations recommending this clinic to my patients on discharge who need a local GP. Particularly helpful is that the practice have Chinese doctors so the cultural and language barriers that can create barriers to timely escalation of health concerns for immigrants is completely removed.\nThanks so much for your your amazing care and service Ponsonby Doctors.",
+        "text": "Excellent medical care. Love that they offer a one stop shop. Everyone here allows me to participate wholly in shared decision making around my care. Incredible resourcefulness and tenacity navigating the system and the medical and reception team always communicate kindly and frankly. It's been a stepping stone transitioning from heavily subsidised university health services and a GP whose known me for 7 years to a new practice but Vicky and Rachel and the reception team have made the process smooth and I've never felt like a burden. Yesterday I had a Telehealth appointment and my own tech glitches meant the call wasn't coming through. Reception were so lovely and apologetic and a doctor at the practice made time to call me so I got my healthcare needs met. They're always so upfront about costs and considering the work the do beyond the appointment to advocate for patients by seeking specialist advice and approval and trying to optimise outcomes based on specialist selection I really feel like I'm getting a great deal.\nAs a hospital doctor, I have no reservations recommending this clinic to my patients on discharge who need a local GP. Particularly helpful is that the practice have Chinese doctors so the cultural and language barriers that can create barriers to timely escalation of health concerns for immigrants is completely removed.\nThanks so much for your your amazing care and service Ponsonby Doctors.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69d984ed0a8ca16a9d357eaa",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69d984ed0a8ca16a9d357eaa_ACg8ocJpxVzmD6oCEKMrJp9KQwpzr21KMLeW3uL0o2S_COHU79kXzA%3Ds120-c-rp-mo-ba4-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocJpxVzmD6oCEKMrJp9KQwpzr21KMLeW3uL0o2S_COHU79kXzA=s120-c-rp-mo-ba4-br100",
+        "name": "Sah Du Toit",
+        "slug": "sah-du-toit"
+      }
+    },
+    {
+      "id": "69d775be0fef7a5acd891ca2",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-04-09T09:47:42.810Z",
+      "lastUpdated": "2026-04-09T09:47:42.810Z",
+      "createdOn": "2026-04-09T09:47:42.810Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Crystal M",
+        "where": "PD",
+        "date": "2026-04-09T08:45:49.000Z",
+        "rating": 5,
+        "brief": "Got my large keloid on my ear surgically removed. The surgery went very smooth, used local anesthesia to numb the ear. The staff were friendly and very professional. Dr Rachel was super professional and performed the surgery very well. My ear is now normal after many years of having the large keloid.\n\nThey also offered finance plans which really helped me being able to afford this surgery that I’ve put off for years. My Confidence is back and I feel great. Thanks to the team at Ponsonby Doctors :)",
+        "text": "Got my large keloid on my ear surgically removed. The surgery went very smooth, used local anesthesia to numb the ear. The staff were friendly and very professional. Dr Rachel was super professional and performed the surgery very well. My ear is now normal after many years of having the large keloid.\n\nThey also offered finance plans which really helped me being able to afford this surgery that I’ve put off for years. My Confidence is back and I feel great. Thanks to the team at Ponsonby Doctors :)",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69d775be0fef7a5acd891c9b",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69d775be0fef7a5acd891c9b_ALV-UjW1n3AKjUEwd_q5Z0eE4xC6xmKj78CMMgRc6pUhgcq8hc4zwzOy%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjW1n3AKjUEwd_q5Z0eE4xC6xmKj78CMMgRc6pUhgcq8hc4zwzOy=s120-c-rp-mo-br100",
+        "name": "Crystal M",
+        "slug": "crystal-m"
+      }
+    },
+    {
+      "id": "69cbb7b9504e43f6295d3710",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-03-31T12:02:01.920Z",
+      "lastUpdated": "2026-03-31T12:02:01.920Z",
+      "createdOn": "2026-03-31T12:02:01.920Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Trevor Smith",
+        "where": "PD",
+        "date": "2026-03-31T12:01:20.000Z",
+        "rating": 1,
+        "brief": "I’ve seen one of the Chinese practitioners. He had a hard time to talk in English, he was literally asking me questions he found on the internet and didn’t rule out any other possible causes and just assumed that what I told him what I think it is, is true. Result - ,,just take the cream you already take from the chemist”.",
+        "text": "I’ve seen one of the Chinese practitioners. He had a hard time to talk in English, he was literally asking me questions he found on the internet and didn’t rule out any other possible causes and just assumed that what I told him what I think it is, is true. Result - ,,just take the cream you already take from the chemist”.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69cbb7b9504e43f6295d3709",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69cbb7b9504e43f6295d3709_ACg8ocKjFZ09SRAEdP54DjLbG_JcooNFr0HngU4MPe-a6xwQmlXKhg%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocKjFZ09SRAEdP54DjLbG_JcooNFr0HngU4MPe-a6xwQmlXKhg=s120-c-rp-mo-ba2-br100",
+        "name": "Trevor Smith",
+        "slug": "trevor-smith"
+      }
+    },
+    {
+      "id": "698aedef114fcfc83803dc5f",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-02-10T08:35:59.619Z",
+      "lastUpdated": "2026-02-10T08:35:59.619Z",
+      "createdOn": "2026-02-10T08:35:59.619Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Aine Todd",
+        "where": "PD",
+        "date": "2026-02-10T08:34:24.000Z",
+        "rating": 1,
+        "brief": "I booked a consultation at Ponsonby Doctors online one to two weeks in advance, specifically because I was looking into Ultraformer treatment. About an hour before my appointment, I received a call asking what the appointment was for, which was confusing given the booking had already been made.\n\nWhen I arrived, I was surprised to learn the consultation fee was $150, which wasn’t clear at the time of booking. I was also told that the doctor who specialises in this treatment was overseas, so I met with a colleague instead. Despite this, the full consultation fee was charged.\n\nUnfortunately, the consultation itself felt very general. There was no clear assessment of my skin, no personalised treatment recommendation, and no discussion of likely costs. I left feeling unsure and not confident about proceeding.\n\nI followed up by email asking for clarification, recommendations, and pricing before deciding whether to proceed or request a refund, but I didn’t receive a response. The overall experience felt disappointing and not particularly worthwhile.",
+        "text": "I booked a consultation at Ponsonby Doctors online one to two weeks in advance, specifically because I was looking into Ultraformer treatment. About an hour before my appointment, I received a call asking what the appointment was for, which was confusing given the booking had already been made.\n\nWhen I arrived, I was surprised to learn the consultation fee was $150, which wasn’t clear at the time of booking. I was also told that the doctor who specialises in this treatment was overseas, so I met with a colleague instead. Despite this, the full consultation fee was charged.\n\nUnfortunately, the consultation itself felt very general. There was no clear assessment of my skin, no personalised treatment recommendation, and no discussion of likely costs. I left feeling unsure and not confident about proceeding.\n\nI followed up by email asking for clarification, recommendations, and pricing before deciding whether to proceed or request a refund, but I didn’t receive a response. The overall experience felt disappointing and not particularly worthwhile.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "698aedef114fcfc83803dc4e",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/698aedef114fcfc83803dc4e_ACg8ocK36SgD9otE_eMKn80OwDp0bQwjldCTt1MojQEDkkQRctFMuQ%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocK36SgD9otE_eMKn80OwDp0bQwjldCTt1MojQEDkkQRctFMuQ=s120-c-rp-mo-br100",
+        "name": "Aine Todd",
+        "slug": "aine-todd"
+      }
+    },
+    {
+      "id": "697fe8e907dec159d09eaa5d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-02-01T23:59:37.029Z",
+      "lastUpdated": "2026-02-01T23:59:37.029Z",
+      "createdOn": "2026-02-01T23:59:37.029Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Leilani Buwawa",
+        "where": "PD",
+        "date": "2026-02-01T23:59:23.000Z",
+        "rating": 1,
+        "brief": "The receptionist staff were unprofessional, both in their conduct and attire, which did not reflect the standards of the medical practice they represent. Considering the significant amount we are paying for a medical check-up, it was concerning that personal information was called out loudly across the room, making it audible to others. This compromised privacy and did not meet the level of professionalism expected in a healthcare setting.",
+        "text": "The receptionist staff were unprofessional, both in their conduct and attire, which did not reflect the standards of the medical practice they represent. Considering the significant amount we are paying for a medical check-up, it was concerning that personal information was called out loudly across the room, making it audible to others. This compromised privacy and did not meet the level of professionalism expected in a healthcare setting.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "697fe8e807dec159d09eaa59",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/697fe8e807dec159d09eaa59_ALV-UjVS0lf_lNpmqknnFOphCQ8L0F-Lu9rm9B512VoMqevIWc6oHMuM%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjVS0lf_lNpmqknnFOphCQ8L0F-Lu9rm9B512VoMqevIWc6oHMuM=s120-c-rp-mo-br100",
+        "name": "Leilani Buwawa",
+        "slug": "leilani-buwawa"
+      }
+    },
+    {
+      "id": "697d483dd1b6d7e7f693cb82",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-01-31T00:09:33.279Z",
+      "lastUpdated": "2026-01-31T00:09:33.279Z",
+      "createdOn": "2026-01-31T00:09:33.279Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Ant L",
+        "where": "PD",
+        "date": "2026-01-31T00:07:59.000Z",
+        "rating": 1,
+        "brief": "It’s important that a business keeps the hours that they advertised. Turned up at 1 pm on Saturday and they were closed.",
+        "text": "It’s important that a business keeps the hours that they advertised. Turned up at 1 pm on Saturday and they were closed.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "697d483dd1b6d7e7f693cb7d",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/697d483dd1b6d7e7f693cb7d_ALV-UjWbyDNSfwjB3DXwBAMfGkkLSPaQHOvaJzyuKKaHwr-J67qLjLFGNA%3Ds120-c-rp-mo-ba3-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjWbyDNSfwjB3DXwBAMfGkkLSPaQHOvaJzyuKKaHwr-J67qLjLFGNA=s120-c-rp-mo-ba3-br100",
+        "name": "Ant L",
+        "slug": "ant-l"
+      }
+    },
+    {
+      "id": "696589c994fbc5fb63ccbd5b",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-01-12T23:54:49.803Z",
+      "lastUpdated": "2026-01-12T23:54:49.803Z",
+      "createdOn": "2026-01-12T23:54:49.803Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Netty Richards",
+        "where": "PD",
+        "date": "2026-01-12T23:07:13.000Z",
+        "rating": 1,
+        "brief": "I recently returned to Auckland after living overseas and joined Ponsonby Doctors. Unfortunately, my experience has been extremely disappointing. Booking appointments is difficult, medication renewals are unnecessarily complicated, and the overall approach feels impersonal and rigid.\n\nThe final straw was driving from Titirangi to Ponsonby for an appointment about my HRT journey. On the way, there was an accident, and I ended up 10 minutes late. I called immediately to let them know. They could have easily reshuffled patients to accommodate me, but they refused. That lack of flexibility and humanity was unacceptable.\n\nI left because I deserve a GP who listens, understands women’s mid-life health, and treats patients with respect. Ponsonby Doctors, sadly, does not meet that standard.",
+        "text": "I recently returned to Auckland after living overseas and joined Ponsonby Doctors. Unfortunately, my experience has been extremely disappointing. Booking appointments is difficult, medication renewals are unnecessarily complicated, and the overall approach feels impersonal and rigid.\n\nThe final straw was driving from Titirangi to Ponsonby for an appointment about my HRT journey. On the way, there was an accident, and I ended up 10 minutes late. I called immediately to let them know. They could have easily reshuffled patients to accommodate me, but they refused. That lack of flexibility and humanity was unacceptable.\n\nI left because I deserve a GP who listens, understands women’s mid-life health, and treats patients with respect. Ponsonby Doctors, sadly, does not meet that standard.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "696589c994fbc5fb63ccbd4b",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/696589c994fbc5fb63ccbd4b_ACg8ocK86hweeGIC0aFsBwjrr2GAClQpK8M9C9hghqhhUANPEpcH5w%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocK86hweeGIC0aFsBwjrr2GAClQpK8M9C9hghqhhUANPEpcH5w=s120-c-rp-mo-br100",
+        "name": "Netty Richards",
+        "slug": "netty-richards"
+      }
+    },
+    {
+      "id": "69656d7ef656364f2dbc63b7",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2026-01-12T21:54:06.202Z",
+      "lastUpdated": "2026-01-12T21:54:06.202Z",
+      "createdOn": "2026-01-12T21:54:06.202Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Glenna Villoria",
+        "where": "PD",
+        "date": "2026-01-12T21:52:18.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69656d7df656364f2dbc63b3",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69656d7df656364f2dbc63b3_ALV-UjX-t2elAYz1Go0X8zCJ9fg5Y_GkDPL74pbSFVvIi1nmelEP_c8%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjX-t2elAYz1Go0X8zCJ9fg5Y_GkDPL74pbSFVvIi1nmelEP_c8=s120-c-rp-mo-br100",
+        "name": "Glenna Villoria",
+        "slug": "glenna-villoria"
+      }
+    },
+    {
+      "id": "69521a084ac705a09e993c38",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-12-29T06:04:56.710Z",
+      "lastUpdated": "2025-12-29T06:04:56.710Z",
+      "createdOn": "2025-12-29T06:04:56.710Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Sarah Thomas-Wynne",
+        "where": "PD",
+        "date": "2025-12-29T06:02:39.000Z",
+        "rating": 5,
+        "brief": "A big thank you to Dr Rachel and the receptionists at Ponsonby Doctors! I was struggling to get help and they provided the care I needed with grace and professionalism. I am so grateful to this team, and will be returning as I appreciate the high standards I experienced here.",
+        "text": "A big thank you to Dr Rachel and the receptionists at Ponsonby Doctors! I was struggling to get help and they provided the care I needed with grace and professionalism. I am so grateful to this team, and will be returning as I appreciate the high standards I experienced here.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69521a084ac705a09e993bfb",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69521a084ac705a09e993bfb_ALV-UjUUZL1A6f2QhYf-ODEOmiCKEuGZunfzh8gNoPN-qEYcBvLV7UU%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjUUZL1A6f2QhYf-ODEOmiCKEuGZunfzh8gNoPN-qEYcBvLV7UU=s120-c-rp-mo-br100",
+        "name": "Sarah Thomas-Wynne",
+        "slug": "sarah-thomas-wynne"
+      }
+    },
+    {
+      "id": "6951d9f1331871198704ad25",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-12-29T01:31:29.066Z",
+      "lastUpdated": "2025-12-29T01:31:29.066Z",
+      "createdOn": "2025-12-29T01:31:29.066Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Jane Smith",
+        "where": "PD",
+        "date": "2025-12-29T01:30:32.000Z",
+        "rating": 2,
+        "brief": "There’s no information on your website about consultation fees. When I called to book a chemical peel, I was told the consultation alone is $200. That’s something that should be clearly stated upfront so people don’t waste their time. I’m more than happy to pay for effective treatments, but I’m not willing to pay $200 just to find out whether I even want to proceed—especially for what sounds like a very brief consultation.",
+        "text": "There’s no information on your website about consultation fees. When I called to book a chemical peel, I was told the consultation alone is $200. That’s something that should be clearly stated upfront so people don’t waste their time. I’m more than happy to pay for effective treatments, but I’m not willing to pay $200 just to find out whether I even want to proceed—especially for what sounds like a very brief consultation.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6951d9f0331871198704ad21",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6951d9f0331871198704ad21_ACg8ocLiZ1Y4dFEpNYdF8HO33QIwRPtY-NpDX0MyFB_78sqvrljFwfs%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocLiZ1Y4dFEpNYdF8HO33QIwRPtY-NpDX0MyFB_78sqvrljFwfs=s120-c-rp-mo-ba2-br100",
+        "name": "Jane Smith",
+        "slug": "jane-smith"
+      }
+    },
+    {
+      "id": "69459d109fc6260126b0150e",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-12-19T18:44:32.741Z",
+      "lastUpdated": "2025-12-19T18:44:32.741Z",
+      "createdOn": "2025-12-19T18:44:32.741Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Rachel Kirkham",
+        "where": "PD",
+        "date": "2025-12-19T08:39:44.000Z",
+        "rating": 5,
+        "brief": "I had an amazing experience at ponsonby Doctors today. In such a busy time, it was amazing to be seen as a person not as a number. The team went above and beyond and I left feeling very impressed, I was professionally treated by an awesome team and fantastic doctor. Thank you.",
+        "text": "I had an amazing experience at ponsonby Doctors today. In such a busy time, it was amazing to be seen as a person not as a number. The team went above and beyond and I left feeling very impressed, I was professionally treated by an awesome team and fantastic doctor. Thank you.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "69459d109fc6260126b0150a",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/69459d109fc6260126b0150a_ALV-UjWctk-UWXrbEI98O9z9Fnv3QxyVU7gTi1ccJ85wWsubwJDvNvSE%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjWctk-UWXrbEI98O9z9Fnv3QxyVU7gTi1ccJ85wWsubwJDvNvSE=s120-c-rp-mo-ba2-br100",
+        "name": "Rachel Kirkham",
+        "slug": "rachel-kirkham"
+      }
+    },
+    {
+      "id": "693e11613a5f1ba2d30c6755",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-12-14T01:22:41.483Z",
+      "lastUpdated": "2025-12-14T01:22:41.483Z",
+      "createdOn": "2025-12-14T01:22:41.483Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Penny Rodway",
+        "where": "PD",
+        "date": "2025-12-14T01:20:41.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "693e11613a5f1ba2d30c6739",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/693e11613a5f1ba2d30c6739_ACg8ocIDttotbT2paPC4j_nEa6zJE5MCHY5_frNHg4oSlsu9vSL9%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocIDttotbT2paPC4j_nEa6zJE5MCHY5_frNHg4oSlsu9vSL9=s120-c-rp-mo-br100",
+        "name": "Penny Rodway",
+        "slug": "penny-rodway"
+      }
+    },
+    {
+      "id": "6923ce7f9fbea4a4a39e8597",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-11-24T03:18:23.035Z",
+      "lastUpdated": "2025-11-24T03:18:23.035Z",
+      "createdOn": "2025-11-24T03:18:23.035Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Geoff Ioane",
+        "where": "PD",
+        "date": "2025-11-24T03:16:51.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6923ce7e9fbea4a4a39e858e",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6923ce7e9fbea4a4a39e858e_ACg8ocLTweBW1O79R51Qc3mDT6Ua4BQnPwCBbFz_JYcN8I5vXn7Z3w%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocLTweBW1O79R51Qc3mDT6Ua4BQnPwCBbFz_JYcN8I5vXn7Z3w=s120-c-rp-mo-br100",
+        "name": "Geoff Ioane",
+        "slug": "geoff-ioane"
+      }
+    },
+    {
+      "id": "690c4c7ae49093bb99982419",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-11-06T07:21:30.702Z",
+      "lastUpdated": "2025-11-06T07:21:30.702Z",
+      "createdOn": "2025-11-06T07:21:30.702Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Patrick Senior",
+        "where": "PD",
+        "date": "2025-11-06T07:20:57.000Z",
+        "rating": 5,
+        "brief": "Good availability of appointments including on the weekend. Easy to book online.",
+        "text": "Good availability of appointments including on the weekend. Easy to book online.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "690c4c7ae49093bb999823f7",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/690c4c7ae49093bb999823f7_ACg8ocLlYkiHYhRRCsR_VF36Bg5kPD43hUsAKDNdfuhlzbdbRmKIkA%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocLlYkiHYhRRCsR_VF36Bg5kPD43hUsAKDNdfuhlzbdbRmKIkA=s120-c-rp-mo-br100",
+        "name": "Patrick Senior",
+        "slug": "patrick-senior"
+      }
+    },
+    {
+      "id": "68d25b56693dcc96e211e2b5",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-09-23T08:33:26.286Z",
+      "lastUpdated": "2025-09-23T08:33:26.286Z",
+      "createdOn": "2025-09-23T08:33:26.286Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "D. C.",
+        "where": "PD",
+        "date": "2025-09-23T08:31:37.000Z",
+        "rating": 5,
+        "brief": "(Translated by Google) During my vacation in Ponsonby, I needed medical attention due to health issues – fortunately, I ended up with Dr. Vicky and Dr. Shafiq.\nAs soon as I entered the practice, I was given an incredibly friendly welcome by the entire team. The staff were very helpful, professional, and made me feel like I was in good hands – that's especially valuable abroad.\nThe two doctors, Dr. Vicky and Dr. Shafiq, were also extremely friendly, empathetic, and competent. They took the time to fully understand my symptoms and prescribed me a targeted treatment, which fortunately worked very well. Thanks to their help, I was able to continue my trip.\nA huge compliment to the entire team for their warmth and professional care! I can wholeheartedly recommend the practice – even as a tourist, you feel like you're in good hands there.\n\n(Original)\nWährend meines Urlaubs in Ponsonby musste ich aufgrund gesundheitlicher Beschwerden ärztliche Hilfe in Anspruch nehmen – zum Glück bin ich bei Dr. Vicky und Dr. Shafiq gelandet.\nSchon beim Betreten der Praxis wurde ich vom gesamten Team unglaublich freundlich empfangen. Die Mitarbeiter waren sehr hilfsbereit, professionell und haben mir das Gefühl gegeben, in guten Händen zu sein – gerade im Ausland ist das besonders viel wert.\nAuch die beiden Ärzte, Dr. Vicky und Dr. Shafiq, waren äußerst freundlich, einfühlsam und kompetent. Sie haben sich Zeit genommen, um meine Beschwerden genau zu verstehen, und mir eine gezielte Behandlung verordnet, die zum Glück sehr gut angeschlagen hat. Dank ihrer Hilfe konnte ich meine Reise fortsetzen.\nEin großes Lob an das gesamte Team für die Herzlichkeit und die professionelle Betreuung! Ich kann die Praxis uneingeschränkt weiterempfehlen – selbst als Tourist fühlt man sich dort bestens aufgehoben.",
+        "text": "(Translated by Google) During my vacation in Ponsonby, I needed medical attention due to health issues – fortunately, I ended up with Dr. Vicky and Dr. Shafiq.\nAs soon as I entered the practice, I was given an incredibly friendly welcome by the entire team. The staff were very helpful, professional, and made me feel like I was in good hands – that's especially valuable abroad.\nThe two doctors, Dr. Vicky and Dr. Shafiq, were also extremely friendly, empathetic, and competent. They took the time to fully understand my symptoms and prescribed me a targeted treatment, which fortunately worked very well. Thanks to their help, I was able to continue my trip.\nA huge compliment to the entire team for their warmth and professional care! I can wholeheartedly recommend the practice – even as a tourist, you feel like you're in good hands there.\n\n(Original)\nWährend meines Urlaubs in Ponsonby musste ich aufgrund gesundheitlicher Beschwerden ärztliche Hilfe in Anspruch nehmen – zum Glück bin ich bei Dr. Vicky und Dr. Shafiq gelandet.\nSchon beim Betreten der Praxis wurde ich vom gesamten Team unglaublich freundlich empfangen. Die Mitarbeiter waren sehr hilfsbereit, professionell und haben mir das Gefühl gegeben, in guten Händen zu sein – gerade im Ausland ist das besonders viel wert.\nAuch die beiden Ärzte, Dr. Vicky und Dr. Shafiq, waren äußerst freundlich, einfühlsam und kompetent. Sie haben sich Zeit genommen, um meine Beschwerden genau zu verstehen, und mir eine gezielte Behandlung verordnet, die zum Glück sehr gut angeschlagen hat. Dank ihrer Hilfe konnte ich meine Reise fortsetzen.\nEin großes Lob an das gesamte Team für die Herzlichkeit und die professionelle Betreuung! Ich kann die Praxis uneingeschränkt weiterempfehlen – selbst als Tourist fühlt man sich dort bestens aufgehoben.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "68d25b56693dcc96e211e288",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/68d25b56693dcc96e211e288_ACg8ocIVntme_UQ6TVvH7Gc7PGkjkdOPUPAHK2i1ab_rsCEpLViVSQ%3Ds120-c-rp-mo-ba3-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocIVntme_UQ6TVvH7Gc7PGkjkdOPUPAHK2i1ab_rsCEpLViVSQ=s120-c-rp-mo-ba3-br100",
+        "name": "D. C.",
+        "slug": "d-c"
+      }
+    },
+    {
+      "id": "686de11bcb960ba3a95a7988",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-07-09T03:25:15.298Z",
+      "lastUpdated": "2025-07-09T03:25:15.298Z",
+      "createdOn": "2025-07-09T03:25:15.298Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Jane O'Connell",
+        "where": "PD",
+        "date": "2025-07-09T03:23:11.000Z",
+        "rating": 5,
+        "brief": "Thank you Ponsonby Doctars - very professional kind caring service",
+        "text": "Thank you Ponsonby Doctars - very professional kind caring service",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "686de11bcb960ba3a95a797c",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/686de11bcb960ba3a95a797c_ACg8ocIPZYOMgJSXJJ8tH1cr_TBLG5XykBRgiMY6LnIxk82fMO5lXQ%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocIPZYOMgJSXJJ8tH1cr_TBLG5XykBRgiMY6LnIxk82fMO5lXQ=s120-c-rp-mo-br100",
+        "name": "Jane O'Connell",
+        "slug": "jane-o-connell"
+      }
+    },
+    {
+      "id": "686db88c122aeb357e3dacce",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-07-09T00:32:12.580Z",
+      "lastUpdated": "2025-07-09T00:32:12.580Z",
+      "createdOn": "2025-07-09T00:32:12.580Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Charlotte",
+        "where": "PD",
+        "date": "2025-07-09T00:30:21.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "686db88c122aeb357e3dacbe",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/686db88c122aeb357e3dacbe_ACg8ocKcpy5HP5T4XGKB84xqvofk55IEkrvKPv3CvYCSj4z6F6NeBw%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocKcpy5HP5T4XGKB84xqvofk55IEkrvKPv3CvYCSj4z6F6NeBw=s120-c-rp-mo-ba2-br100",
+        "name": "Charlotte",
+        "slug": "charlotte"
+      }
+    },
+    {
+      "id": "6860aaf59c93c1a9f5c00d35",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-29T02:54:45.426Z",
+      "lastUpdated": "2025-06-29T02:54:45.426Z",
+      "createdOn": "2025-06-29T02:54:45.426Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Niv Bee",
+        "where": "PD",
+        "date": "2025-06-29T02:54:04.000Z",
+        "rating": 5,
+        "brief": "Flew in from Ozzy and had to see a dr urgently for our 10 month old baby. Made an appointment online and was seen straight away upon arrival. Thanks to receptionist Abby and Dr Vicky Sun for looking after us today. I love how quick and efficient they were and everything is done online which makes it even quicker for us. Highly recommend",
+        "text": "Flew in from Ozzy and had to see a dr urgently for our 10 month old baby. Made an appointment online and was seen straight away upon arrival. Thanks to receptionist Abby and Dr Vicky Sun for looking after us today. I love how quick and efficient they were and everything is done online which makes it even quicker for us. Highly recommend",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6860aaf59c93c1a9f5c00d1d",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6860aaf59c93c1a9f5c00d1d_ALV-UjWrwqh4czUvJjdGZG93u3hl05hrmIEGS0rrtx4hRil-8ImYE_M%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjWrwqh4czUvJjdGZG93u3hl05hrmIEGS0rrtx4hRil-8ImYE_M=s120-c-rp-mo-ba2-br100",
+        "name": "Niv Bee",
+        "slug": "niv-bee"
+      }
+    },
+    {
+      "id": "6842ad89ac593364779b3c7d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-06T08:57:45.226Z",
+      "lastUpdated": "2025-06-06T08:57:45.226Z",
+      "createdOn": "2025-06-06T08:57:45.226Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "B V H",
+        "where": "PD",
+        "date": "2025-06-06T08:55:53.000Z",
+        "rating": 1,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6842ad89ac593364779b3c79",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6842ad89ac593364779b3c79_ACg8ocIF_KB3Kw2ANn6Y4_llGENAp2t8shp0IxO8otb0YB79Waafqw%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocIF_KB3Kw2ANn6Y4_llGENAp2t8shp0IxO8otb0YB79Waafqw=s120-c-rp-mo-br100",
+        "name": "B V H",
+        "slug": "b-v-h"
+      }
+    },
+    {
+      "id": "6842a02b15eed8bd95731ca0",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-06T08:00:43.871Z",
+      "lastUpdated": "2025-06-06T08:00:43.871Z",
+      "createdOn": "2025-06-06T08:00:43.871Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Ben f",
+        "where": "PD",
+        "date": "2025-06-06T07:59:53.000Z",
+        "rating": 1,
+        "brief": "Incompetent staffs",
+        "text": "Incompetent staffs",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6842a02b15eed8bd95731c79",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6842a02b15eed8bd95731c79_ACg8ocIqTEbqbLVoDxYxPrn_YVCV4I0m6UVYTzT7cHdJXCK9nKCSKQ%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocIqTEbqbLVoDxYxPrn_YVCV4I0m6UVYTzT7cHdJXCK9nKCSKQ=s120-c-rp-mo-br100",
+        "name": "Ben f",
+        "slug": "ben-f"
+      }
+    },
+    {
+      "id": "683cfd02761b8ba466f948a7",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-06-02T01:23:14.655Z",
+      "lastUpdated": "2025-06-02T01:23:14.655Z",
+      "createdOn": "2025-06-02T01:23:14.655Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Russell Hoban",
+        "where": "PD",
+        "date": "2025-06-02T01:22:13.000Z",
+        "rating": 1,
+        "brief": "For the start, I’ve lived here for 40 years and 582 karangahape Road is not ponsonby.  I checked with the postal code and it is  Grey Lynn 1010. We had a terrible experience on King’s birthday weekend 2025, a public holiday.  The ambulance service recommended this clinic and gave us a voucher, the website was extremely confusing as to whether it was open or not. There was no answer phone expressing hours or whether it was open on a public holiday. Even Chat GPT said it would be open from 9 am to 1 pm. The voucher we had, we could only use at this clinic valid for four hours. The parking is extremely difficult there is no signage where to park. It was closed in the end and caused us some distress and waste of time. Not good enough. Be clear - are you open or not on a public holiday, your website should be clear about this with the hours. You need an answer phone that has a recorded message on hours and public holidays. It’s just basic business and courtesy and professionalism. I told the ambulance people, do not recommend this clinic in future.  Even they were confused and we had to cancel the voucher and it wasted ambulance and health staff time unnecessarily.",
+        "text": "For the start, I’ve lived here for 40 years and 582 karangahape Road is not ponsonby.  I checked with the postal code and it is  Grey Lynn 1010. We had a terrible experience on King’s birthday weekend 2025, a public holiday.  The ambulance service recommended this clinic and gave us a voucher, the website was extremely confusing as to whether it was open or not. There was no answer phone expressing hours or whether it was open on a public holiday. Even Chat GPT said it would be open from 9 am to 1 pm. The voucher we had, we could only use at this clinic valid for four hours. The parking is extremely difficult there is no signage where to park. It was closed in the end and caused us some distress and waste of time. Not good enough. Be clear - are you open or not on a public holiday, your website should be clear about this with the hours. You need an answer phone that has a recorded message on hours and public holidays. It’s just basic business and courtesy and professionalism. I told the ambulance people, do not recommend this clinic in future.  Even they were confused and we had to cancel the voucher and it wasted ambulance and health staff time unnecessarily.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "683cfd02761b8ba466f948a3",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/683cfd02761b8ba466f948a3_ALV-UjXB3xNWk3OWVkRRZ0GyX0zrz7tT8gA38vtAcGjbWZm594ZOlXB-Gw%3Ds120-c-rp-mo-ba3-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjXB3xNWk3OWVkRRZ0GyX0zrz7tT8gA38vtAcGjbWZm594ZOlXB-Gw=s120-c-rp-mo-ba3-br100",
+        "name": "Russell Hoban",
+        "slug": "russell-hoban"
+      }
+    },
+    {
+      "id": "6726c2dc576ada5eff316918",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-11-03T00:25:00.435Z",
+      "lastUpdated": "2024-11-03T00:25:00.435Z",
+      "createdOn": "2024-11-03T00:25:00.435Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Damien Texier",
+        "where": "PD",
+        "date": "2024-11-03T00:23:40.000Z",
+        "rating": 1,
+        "brief": "The opening times indicated are incorrect. It says open until 2pm on Sundays, but it was already closed at 1pm when I went there and nobody picked the phone earlier. Not reliable.",
+        "text": "The opening times indicated are incorrect. It says open until 2pm on Sundays, but it was already closed at 1pm when I went there and nobody picked the phone earlier. Not reliable.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6726c2dc576ada5eff316903",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6726c2dc576ada5eff316903_ACg8ocJd4i7PeEN5v-GlKn_aHopcpjWAEaWdGwfrOlgKTLJem58C6w%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocJd4i7PeEN5v-GlKn_aHopcpjWAEaWdGwfrOlgKTLJem58C6w=s120-c-rp-mo-br100",
+        "name": "Damien Texier",
+        "slug": "damien-texier"
+      }
+    },
+    {
+      "id": "66ca8c9a49b7f0cce8ae35de",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-08-25T01:44:58.237Z",
+      "lastUpdated": "2024-08-25T01:44:58.237Z",
+      "createdOn": "2024-08-25T01:44:58.237Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Lucy",
+        "where": "PD",
+        "date": "2024-08-25T01:44:41.000Z",
+        "rating": 5,
+        "brief": "Kind doctor, no waiting, easy to book. Would recommend.",
+        "text": "Kind doctor, no waiting, easy to book. Would recommend.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "66ca8c9a49b7f0cce8ae35da",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/66ca8c9a49b7f0cce8ae35da_ACg8ocJOWHY0RovMWGInur0CPaoITrZC_96FQbDIhz2d_kCXcdNa4g%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocJOWHY0RovMWGInur0CPaoITrZC_96FQbDIhz2d_kCXcdNa4g=s120-c-rp-mo-br100",
+        "name": "Lucy",
+        "slug": "lucy"
+      }
+    },
+    {
+      "id": "66bec60b4163d022b2d0be45",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-08-16T03:22:51.380Z",
+      "lastUpdated": "2024-08-16T03:22:51.380Z",
+      "createdOn": "2024-08-16T03:22:51.380Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Annette Mary Moody",
+        "where": "PD",
+        "date": "2024-08-16T03:21:45.000Z",
+        "rating": 5,
+        "brief": "Very relaxed atmosphere. Kind considerate and of course knowledgeable. Highly recommend.",
+        "text": "Very relaxed atmosphere. Kind considerate and of course knowledgeable. Highly recommend.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "66bec60b4163d022b2d0be41",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/66bec60b4163d022b2d0be41_ALV-UjU40nYUBjv-4631GNEOde6iDVB5Fk8-UvRT9unQC9PMRKOoQGLiNA%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjU40nYUBjv-4631GNEOde6iDVB5Fk8-UvRT9unQC9PMRKOoQGLiNA=s120-c-rp-mo-br100",
+        "name": "Annette Mary Moody",
+        "slug": "annette-mary-moody"
+      }
+    },
+    {
+      "id": "66bc1300da9756f6a49b3eef",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-23T23:27:10.694Z",
+      "createdOn": "2024-08-14T02:14:24.618Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "66fc6e0fad4a604648234f50"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Sarah Krysia Nielsen",
+        "where": "PD",
+        "date": "2024-08-14T02:12:14.000Z",
+        "rating": 5,
+        "brief": "Dr. Vicky Yin showed true empathy and understanding, I have stage four endometriosis and she was so kind a receptive to what I was going through.",
+        "text": "Dr. Vicky Yin showed true empathy and understanding, I have stage four endometriosis and she was so kind a receptive to what I was going through.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "66bc1300da9756f6a49b3eeb",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/66bc1300da9756f6a49b3eeb_ALV-UjXCFc5UgqYL9-OELzkw3xsJiM0-DGJH_UgouzIrgzljqlEz1fPq%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjXCFc5UgqYL9-OELzkw3xsJiM0-DGJH_UgouzIrgzljqlEz1fPq=s120-c-rp-mo-ba2-br100",
+        "name": "Sarah Krysia Nielsen",
+        "slug": "sarah-krysia-nielsen"
+      }
+    },
+    {
+      "id": "669342093853fb01bafd99ef",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-14T03:12:09.239Z",
+      "lastUpdated": "2024-07-14T03:12:09.239Z",
+      "createdOn": "2024-07-14T03:12:09.239Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "TREVOR SHOEBRIDGE",
+        "where": "PD",
+        "date": "2024-07-14T03:08:47.000Z",
+        "rating": 5,
+        "brief": "Fantastic care from a very good Doctor .",
+        "text": "Fantastic care from a very good Doctor .",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "669342093853fb01bafd99eb",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/669342093853fb01bafd99eb_ACg8ocLBDMtrjES47VZa3EaSBic_ROmc0FrbY_3N0bHViwwCO3dtkA%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocLBDMtrjES47VZa3EaSBic_ROmc0FrbY_3N0bHViwwCO3dtkA=s120-c-rp-mo-br100",
+        "name": "TREVOR SHOEBRIDGE",
+        "slug": "trevor-shoebridge"
+      }
+    },
+    {
+      "id": "668f5e5b73964e6746936bfc",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-11T04:23:55.908Z",
+      "lastUpdated": "2024-07-11T04:23:55.908Z",
+      "createdOn": "2024-07-11T04:23:55.908Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Jamie and Tida",
+        "where": "PD",
+        "date": "2024-07-11T04:22:30.000Z",
+        "rating": 5,
+        "brief": "Absolutely amazing service, friendly and welcoming reception and very kind doctor.",
+        "text": "Absolutely amazing service, friendly and welcoming reception and very kind doctor.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "668f5e5b73964e6746936bf8",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/668f5e5b73964e6746936bf8_ALV-UjVqSiLX4i35uU7c4JaxUSJGCuNYgpOIyaUSytDMEGQV548qsJ8%3Ds120-c-rp-mo-ba4-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjVqSiLX4i35uU7c4JaxUSJGCuNYgpOIyaUSytDMEGQV548qsJ8=s120-c-rp-mo-ba4-br100",
+        "name": "Jamie and Tida",
+        "slug": "jamie-and-tida"
+      }
+    },
+    {
+      "id": "668e02f1b9f9e6e37a270bed",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-07-10T03:41:37.610Z",
+      "lastUpdated": "2024-07-10T03:41:37.610Z",
+      "createdOn": "2024-07-10T03:41:37.610Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Stian Kosonen",
+        "where": "PD",
+        "date": "2024-07-10T03:40:13.000Z",
+        "rating": 1,
+        "brief": "Went there to enrol for a GP. Filled a form and got told I was gonna be emailed back.. it's been several months and still nothing. If the enrolment service is like that the diagnoses probably are just 1 paracetamol and go home 🤣",
+        "text": "Went there to enrol for a GP. Filled a form and got told I was gonna be emailed back.. it's been several months and still nothing. If the enrolment service is like that the diagnoses probably are just 1 paracetamol and go home 🤣",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "668e02f0b9f9e6e37a270963",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/668e02f0b9f9e6e37a270963_ALV-UjVmn3HA1R6EM6QR7j1nanQ8z6M5233ELNja9O8DXKdJ8bfB-vwx%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjVmn3HA1R6EM6QR7j1nanQ8z6M5233ELNja9O8DXKdJ8bfB-vwx=s120-c-rp-mo-ba2-br100",
+        "name": "Stian Kosonen",
+        "slug": "stian-kosonen"
+      }
+    },
+    {
+      "id": "66714389024a644ff029fbb7",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-06-18T08:21:29.552Z",
+      "lastUpdated": "2024-06-18T08:21:29.552Z",
+      "createdOn": "2024-06-18T08:21:29.552Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Lauren Mccready",
+        "where": "PD",
+        "date": "2024-06-18T08:20:34.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "66714389024a644ff029fbb3",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/66714389024a644ff029fbb3_ACg8ocJKyQprH7t_eZ8TRYLSx8pwJLxMpzqLkCFU25FPKEO_O-kQFA%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocJKyQprH7t_eZ8TRYLSx8pwJLxMpzqLkCFU25FPKEO_O-kQFA=s120-c-rp-mo-br100",
+        "name": "Lauren Mccready",
+        "slug": "lauren-mccready"
+      }
+    },
+    {
+      "id": "666b751b608a637b04bd817f",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-06-13T22:39:23.845Z",
+      "lastUpdated": "2024-06-13T22:39:23.845Z",
+      "createdOn": "2024-06-13T22:39:23.845Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Auckland Central Pharmacy",
+        "where": "PD",
+        "date": "2024-06-13T22:38:12.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "666b751b608a637b04bd815a",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/666b751b608a637b04bd815a_ALV-UjVqpahmYIrqo6nV3jmqVg0y0RToQlGaDKhJks-zXWZY3uePL40%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjVqpahmYIrqo6nV3jmqVg0y0RToQlGaDKhJks-zXWZY3uePL40=s120-c-rp-mo-br100",
+        "name": "Auckland Central Pharmacy",
+        "slug": "auckland-central-pharmacy"
+      }
+    },
+    {
+      "id": "65fa37f224578cdaa5a9bf40",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-03-20T01:12:18.691Z",
+      "lastUpdated": "2024-03-20T01:12:18.691Z",
+      "createdOn": "2024-03-20T01:12:18.691Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Sam Jensen",
+        "where": "PD",
+        "date": "2024-03-20T01:11:26.000Z",
+        "rating": 5,
+        "brief": "Doctors are really helpful.",
+        "text": "Doctors are really helpful.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "65fa37f224578cdaa5a9bf2d",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65fa37f224578cdaa5a9bf2d_ALV-UjVWorJ5YBLDyzzgLUZGYjnf8SecLXWeVgEZS3zc-J3rEwk%3Ds120-c-rp-mo-ba4-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjVWorJ5YBLDyzzgLUZGYjnf8SecLXWeVgEZS3zc-J3rEwk=s120-c-rp-mo-ba4-br100",
+        "name": "Sam Jensen",
+        "slug": "sam-jensen"
+      }
+    },
+    {
+      "id": "65ee3791f798b24593b53bfe",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-03-10T22:43:29.983Z",
+      "lastUpdated": "2024-03-10T22:43:29.983Z",
+      "createdOn": "2024-03-10T22:43:29.983Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Teal Missen",
+        "where": "PD",
+        "date": "2024-03-10T22:40:27.000Z",
+        "rating": 1,
+        "brief": "The male receptionist here is exceptionally rude and unprofessional. Last time I came in I filled in what I was told at the time was an enrolment form as I wanted to enroll in the practice. When I subsequently called to make an appointment the male receptionist was rude and told me I had never done this and didn't offer any assistance as to how this could be fixed. He then asked if I needed to make an appointment, I advised I couldn't afford the appointment if I wasn't enrolled. 5 mins later I get an email to say an appointment has been made for me for that afternoon, I called him back to ask why he'd done this and he kept repeating \"I know nothing about this\", an extremely frustrating experience all round.\nThe one time I did manage to see a Dr she was lovely and efficient though the fee was very high, especially for a student.",
+        "text": "The male receptionist here is exceptionally rude and unprofessional. Last time I came in I filled in what I was told at the time was an enrolment form as I wanted to enroll in the practice. When I subsequently called to make an appointment the male receptionist was rude and told me I had never done this and didn't offer any assistance as to how this could be fixed. He then asked if I needed to make an appointment, I advised I couldn't afford the appointment if I wasn't enrolled. 5 mins later I get an email to say an appointment has been made for me for that afternoon, I called him back to ask why he'd done this and he kept repeating \"I know nothing about this\", an extremely frustrating experience all round.\nThe one time I did manage to see a Dr she was lovely and efficient though the fee was very high, especially for a student.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "65ee3791f798b24593b53bfa",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65ee3791f798b24593b53bfa_ACg8ocKxtTiZ1yXg4gZycrtbKRDkRmnVhYTOp4AoLEvfMzWt%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocKxtTiZ1yXg4gZycrtbKRDkRmnVhYTOp4AoLEvfMzWt=s120-c-rp-mo-br100",
+        "name": "Teal Missen",
+        "slug": "teal-missen"
+      }
+    },
+    {
+      "id": "65e63a9e0b0fac95e7d2e278",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-03-04T21:18:22.332Z",
+      "lastUpdated": "2024-03-04T21:18:22.332Z",
+      "createdOn": "2024-03-04T21:18:22.332Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Valeria Carbonaro",
+        "where": "PD",
+        "date": "2024-03-04T21:17:02.000Z",
+        "rating": 5,
+        "brief": "It is was my third time in this clinic and I have to say how easy and professional they all are. Everything happens quickly and I always feel very looked after.",
+        "text": "It is was my third time in this clinic and I have to say how easy and professional they all are. Everything happens quickly and I always feel very looked after.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "65e63a9e0b0fac95e7d2e274",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65e63a9e0b0fac95e7d2e274_ACg8ocIIctxoanN0ozpIPs5Wcy9d39QJuhL7NU6Fe_sXcbeY%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocIIctxoanN0ozpIPs5Wcy9d39QJuhL7NU6Fe_sXcbeY=s120-c-rp-mo-br100",
+        "name": "Valeria Carbonaro",
+        "slug": "valeria-carbonaro"
+      }
+    },
+    {
+      "id": "65d7f6bf1a12278b8f862041",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-02-23T01:37:03.903Z",
+      "lastUpdated": "2024-02-23T01:37:03.903Z",
+      "createdOn": "2024-02-23T01:37:03.903Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Leafine Cronin",
+        "where": "PD",
+        "date": "2024-02-23T01:34:58.000Z",
+        "rating": 5,
+        "brief": "I made a mistake of booking acc instead of general consultation. The doctor was super lovely and the response to my last review was very helpful and cleared it up. Thank you ponsonby doctors. I’m very satisfied",
+        "text": "I made a mistake of booking acc instead of general consultation. The doctor was super lovely and the response to my last review was very helpful and cleared it up. Thank you ponsonby doctors. I’m very satisfied",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "65d785a23449d4fc076f0f42",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65d785a23449d4fc076f0f42_ACg8ocKCunSOkNM7qf8f3K4SfBmZe4vzWjiFQuVXDT2YLEIm%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocKCunSOkNM7qf8f3K4SfBmZe4vzWjiFQuVXDT2YLEIm=s120-c-rp-mo-br100",
+        "name": "Leafine Cronin",
+        "slug": "leafine-cronin-e22ca"
+      }
+    },
+    {
+      "id": "65d785a33449d4fc076f0f8b",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-02-22T17:34:27.093Z",
+      "lastUpdated": "2024-02-22T17:34:27.093Z",
+      "createdOn": "2024-02-22T17:34:27.093Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Leafine Cronin",
+        "where": "PD",
+        "date": "2024-02-22T17:31:45.000Z",
+        "rating": 3,
+        "brief": "Reception was nice in the beginning, we had taken the money needed for a consultation $60 and arrived a couple minutes late and we apologised in advance that was our mistake. I arrived feeling very sick and the doctor was lovely very happy and welcoming. Coming out to reception to find out it had doubled and it came up to $120 still not sure why and tried telling her multiple times we didn’t have enough only a couple minutes after we could sort that we would pay the rest via debit which was great but online I had booked for it, it was $60 consultation. But glad we tried it out. Thank you ponsonby doctors",
+        "text": "Reception was nice in the beginning, we had taken the money needed for a consultation $60 and arrived a couple minutes late and we apologised in advance that was our mistake. I arrived feeling very sick and the doctor was lovely very happy and welcoming. Coming out to reception to find out it had doubled and it came up to $120 still not sure why and tried telling her multiple times we didn’t have enough only a couple minutes after we could sort that we would pay the rest via debit which was great but online I had booked for it, it was $60 consultation. But glad we tried it out. Thank you ponsonby doctors",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "65d785a23449d4fc076f0f42",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/65d785a23449d4fc076f0f42_ACg8ocKCunSOkNM7qf8f3K4SfBmZe4vzWjiFQuVXDT2YLEIm%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocKCunSOkNM7qf8f3K4SfBmZe4vzWjiFQuVXDT2YLEIm=s120-c-rp-mo-br100",
+        "name": "Leafine Cronin",
+        "slug": "leafine-cronin"
+      }
+    },
+    {
+      "id": "65cdb9d338bb67e48b4a0065",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-23T23:28:17.908Z",
+      "createdOn": "2024-02-15T07:14:27.682Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "62296a1920ec6678f8420a14"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Paul E",
+        "where": "PD",
+        "date": "2024-02-15T07:13:31.000Z",
+        "rating": 5,
+        "brief": "Rachel is amazing!",
+        "text": "Rachel is amazing!",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "65cdb9d338bb67e48b4a0053",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/65cdb9d338bb67e48b4a0053_ACg8ocKJfgmuN8p4ms4AYiCTjsBhn9v5ME404LRsrKdMImEI%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocKJfgmuN8p4ms4AYiCTjsBhn9v5ME404LRsrKdMImEI=s120-c-rp-mo-br100",
+        "name": "Paul E",
+        "slug": "paul-e"
+      }
+    },
+    {
+      "id": "65c59481f0d6dfbcab86562d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2025-08-13T07:28:44.955Z",
+      "lastUpdated": "2025-08-13T07:27:50.124Z",
+      "createdOn": "2024-02-09T02:57:05.537Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "62296a1920ec6678f8420a14"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Alan Chen",
+        "where": "PD",
+        "date": "2024-02-09T02:52:32.000Z",
+        "rating": 5,
+        "brief": "I have seen vast improvements in the quality and appearance of my skin and hair while working with both Rachel and Julia over the last 5-6 months undergoing various skin treatments such as exomide.\n\nAs a patient, I felt very well looked after by both Rachel and Julia. Every session was made as comfortable as possible by their professional expertise and friendly personalities. Rachel consistently made an effort to respond to my queries as soon as possible and provided helpful advice that was always backed by research and results.\n\nWhether you are tackling skin issues or looking for a GP, I highly recommend the service at Ponsonby Doctors.",
+        "text": "I have seen vast improvements in the quality and appearance of my skin and hair while working with both Rachel and Julia over the last 5-6 months undergoing various skin treatments such as PRP and exomide.\n\nAs a patient, I felt very well looked after by both Rachel and Julia. Every session was made as comfortable as possible by their professional expertise and friendly personalities. Rachel consistently made an effort to respond to my queries as soon as possible and provided helpful advice that was always backed by research and results.\n\nWhether you are tackling skin issues or looking for a GP, I highly recommend the service at Ponsonby Doctors.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "65c59481f0d6dfbcab865532",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/65c59481f0d6dfbcab865532_ALV-UjXAmW7TqKVh7odTytNNNRrwzMhOcQShukZ4VtEDTNSSRw%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjXAmW7TqKVh7odTytNNNRrwzMhOcQShukZ4VtEDTNSSRw=s120-c-rp-mo-br100",
+        "name": "Alan Chen",
+        "slug": "alan-chen"
+      }
+    },
+    {
+      "id": "659b59d0d1a80cf11ee254b6",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-01-08T02:11:28.570Z",
+      "lastUpdated": "2024-01-08T02:11:28.570Z",
+      "createdOn": "2024-01-08T02:11:28.570Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Samuel Runnacles",
+        "where": "PD",
+        "date": "2024-01-08T02:10:38.000Z",
+        "rating": 5,
+        "brief": "Friendly staff, great service, and easy to work with.",
+        "text": "Friendly staff, great service, and easy to work with.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "659b59d0d1a80cf11ee25315",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/659b59d0d1a80cf11ee25315_ALV-UjUOatw57RhsccfHVXAQaziFjwBiL4abYS6GMpaaCQO8-vU%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjUOatw57RhsccfHVXAQaziFjwBiL4abYS6GMpaaCQO8-vU=s120-c-rp-mo-br100",
+        "name": "Samuel Runnacles",
+        "slug": "samuel-runnacles"
+      }
+    },
+    {
+      "id": "6596117403d89b503101e7ad",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-01-04T02:01:24.560Z",
+      "lastUpdated": "2024-01-04T02:01:24.560Z",
+      "createdOn": "2024-01-04T02:01:24.560Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Tuyet vu thi",
+        "where": "PD",
+        "date": "2024-01-04T01:59:22.000Z",
+        "rating": 1,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6596117403d89b503101e77b",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/6596117403d89b503101e77b_ALV-UjXw5axogSZqaI0wxxJOaw-8UcRDjh3CvCbbnknwTbmbiqA%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjXw5axogSZqaI0wxxJOaw-8UcRDjh3CvCbbnknwTbmbiqA=s120-c-rp-mo-br100",
+        "name": "Tuyet vu thi",
+        "slug": "tuyet-vu-thi"
+      }
+    },
+    {
+      "id": "658ad55fc76b72cf6bf84fc2",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": null,
+      "lastUpdated": "2023-12-29T21:26:46.333Z",
+      "createdOn": "2023-12-26T13:30:07.006Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "nin junkie",
+        "where": "PD",
+        "date": "2023-12-26T13:28:01.000Z",
+        "rating": 2,
+        "brief": "male receptionist not very friendly. didnt feel welcomed as a client. the doctor was nice. but in general, the service was not great. cold. not the best gp experience in auckland considering the high fee.",
+        "text": "male receptionist not very friendly. didnt feel welcomed as a client. the doctor was nice. but in general, the service was not great. cold. not the best gp experience in auckland considering the high fee.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "658ad55ec76b72cf6bf84fb1",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/658ad55ec76b72cf6bf84fb1_ALV-UjVmmXoWSiBXrtCZKriWc4IoUGjI7EJDLd3OP_4gckMYpzo%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjVmmXoWSiBXrtCZKriWc4IoUGjI7EJDLd3OP_4gckMYpzo=s120-c-rp-mo-br100",
+        "name": "nin junkie",
+        "slug": "nin-junkie"
+      }
+    },
+    {
+      "id": "658288ef8b78fd30b645c456",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-12-20T06:25:51.221Z",
+      "lastUpdated": "2023-12-20T06:25:51.221Z",
+      "createdOn": "2023-12-20T06:25:51.221Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Philip",
+        "where": "PD",
+        "date": "2023-12-20T06:19:56.000Z",
+        "rating": 5,
+        "brief": "Excellent professionalism and most congenial. A very good practise. It's great to go there.",
+        "text": "Excellent professionalism and most congenial. A very good practise. It's great to go there.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "658288ef8b78fd30b645c452",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/658288ef8b78fd30b645c452_ALV-UjV137PIsU4QENfaivmtt-0OivIRQt2sYtuqHhlGqYkvVNyk%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjV137PIsU4QENfaivmtt-0OivIRQt2sYtuqHhlGqYkvVNyk=s120-c-rp-mo-br100",
+        "name": "Philip",
+        "slug": "philip"
+      }
+    },
+    {
+      "id": "657a62da622abdee20081fcd",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-12-14T02:05:14.896Z",
+      "lastUpdated": "2023-12-14T02:05:14.896Z",
+      "createdOn": "2023-12-14T02:05:14.896Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "ROSANNA CRISTINA ABADILLA",
+        "where": "PD",
+        "date": "2023-12-14T02:02:26.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "657a62da622abdee20081f4e",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/657a62da622abdee20081f4e_ALV-UjWdM403j6LvJvfPvkhxPRGzQTJHQiMn2TSrQFG9ec7k8FQ%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjWdM403j6LvJvfPvkhxPRGzQTJHQiMn2TSrQFG9ec7k8FQ=s120-c-rp-mo-br100",
+        "name": "ROSANNA CRISTINA ABADILLA",
+        "slug": "rosanna-cristina-abadilla"
+      }
+    },
+    {
+      "id": "6541c91035e7e8cef0ffcac3",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:36:25.499Z",
+      "createdOn": "2023-11-01T03:42:08.119Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "623a6408643c301b334e7b3c"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "N Gamage",
+        "where": "PD",
+        "date": "2023-11-01T03:40:50.000Z",
+        "rating": 5,
+        "brief": "I’ve been looked after by Dr Shaffiq for the past few months. He’s one of the best GPs I’ve had- patient, thorough and kind. Couldn’t ask for a better Doctor.",
+        "text": "I’ve been looked after by Dr Shaffiq for the past few months. He’s one of the best GPs I’ve had- patient, thorough and kind. Couldn’t ask for a better Doctor.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6541c91035e7e8cef0ffcaa9",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6541c91035e7e8cef0ffcaa9_ACg8ocJz72cJO1ISteqeuIZ0qF8AjuXputEhYAn8gr1JBqEc5w%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocJz72cJO1ISteqeuIZ0qF8AjuXputEhYAn8gr1JBqEc5w=s120-c-rp-mo-br100",
+        "name": "N Gamage",
+        "slug": "n-gamage"
+      }
+    },
+    {
+      "id": "653d9c99add0b6f06375e0ce",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": null,
+      "lastUpdated": "2023-12-29T21:26:51.347Z",
+      "createdOn": "2023-10-28T23:43:21.967Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Alex Samuels",
+        "where": "PD",
+        "date": "2023-10-28T23:41:57.000Z",
+        "rating": 1,
+        "brief": "Felt like I was just being filtered in and out. I went in for a few issues, after I talked about the first one I was given my piece of paper and then told goodbye. I tried to say I’d come for other things aswell. Same as before, I mentioned one thing and then was given a piece of paper “goodbye”, by that time it was pretty clear they didn’t really care about my well-being. I’ve now been waiting over a week for results, have called twice about them already and have been told they have the results but the doctor will call me, they said by the latest friday. It’s now Sunday and I haven’t heard anything.",
+        "text": "Felt like I was just being filtered in and out. I went in for a few issues, after I talked about the first one I was given my piece of paper and then told goodbye. I tried to say I’d come for other things aswell. Same as before, I mentioned one thing and then was given a piece of paper “goodbye”, by that time it was pretty clear they didn’t really care about my well-being. I’ve now been waiting over a week for results, have called twice about them already and have been told they have the results but the doctor will call me, they said by the latest friday. It’s now Sunday and I haven’t heard anything.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "653d9c99add0b6f06375e0c9",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/653d9c99add0b6f06375e0c9_ACg8ocLVaWzwlh9RP1n89BUWt8Oa5e6cOS5C4qErOpEmzyKQ%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocLVaWzwlh9RP1n89BUWt8Oa5e6cOS5C4qErOpEmzyKQ=s120-c-rp-mo-br100",
+        "name": "Alex Samuels",
+        "slug": "alex-samuels"
+      }
+    },
+    {
+      "id": "652625dcce605d10274a8eef",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": null,
+      "lastUpdated": "2023-10-12T01:44:43.850Z",
+      "createdOn": "2023-10-11T04:34:36.219Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Joshua Bagnall",
+        "where": "PD",
+        "date": "2023-10-11T04:33:22.000Z",
+        "rating": 1,
+        "brief": "When we went in, the doctor would not listen to us the entire 15 minute consultation, and he was clearly over it the whole time. Beforehand we also heard him and another staff member laughing at the previous woman just after she had walked out",
+        "text": "When we went in, the doctor would not listen to us the entire 15 minute consultation, and he was clearly over it the whole time. Beforehand we also heard him and another staff member laughing at the previous woman just after she had walked out",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "652625dbce605d10274a8d69",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/652625dbce605d10274a8d69_ACg8ocKveKvr5XUWeh0_NIvQ10T1SDSJ8MFZMGn8fHHiHNvQ%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ACg8ocKveKvr5XUWeh0_NIvQ10T1SDSJ8MFZMGn8fHHiHNvQ=s120-c-rp-mo-br100",
+        "name": "Joshua Bagnall",
+        "slug": "joshua-bagnall"
+      }
+    },
+    {
+      "id": "6504e381a87e68603998ecbb",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": null,
+      "lastUpdated": "2023-10-12T01:44:38.754Z",
+      "createdOn": "2023-09-15T23:06:41.887Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Tania Pita",
+        "where": "PD",
+        "date": "2023-09-15T23:05:55.000Z",
+        "rating": 1,
+        "brief": "I sought treatment for a foot injury.\nMy experience with Dr Jamie was terrible\nI described a blow to my ankle/ foot\nHe started his assessment with my knee, and snorted when I said it wasn’t a sprain\nXray from ascot came back with a small ankle fracture\nI asked Dr Jamie via email many times about whether the X-ray covered the foot, no response, and no treatment.\nI booked in with another Dr at the practice, Dr Shafiq. He was great, provided appropriate care (a moon boot), and said to come back for reassessment at the end of the moon boot period.\nReassessment was with Dr Rachel. Again a terrible experience. She trivialised the injury and seemed only interested in justifying Dr Jamie’s behaviour. I pointed to a place still swollen on my foot and said I believed an injury still existed, and I wanted it to be checked. She said no, it is normal. She said I didn’t need physio, and I would’ve been fine without a moon boot.\nWell, two weeks later I suffered a 5mm displaced fracture and a second fracture in the exact place I’d pointed to requesting further investigation. A mighty big coincidence right?!!\nSix months out of my life I won’t get back.\n\nIcing on the cake, today I booked an appointment specifically with Dr Shafiq. One hour round trip only to be told it isn’t his rostered day on.",
+        "text": "I sought treatment for a foot injury.\nMy experience with Dr Jamie was terrible\nI described a blow to my ankle/ foot\nHe started his assessment with my knee, and snorted when I said it wasn’t a sprain\nXray from ascot came back with a small ankle fracture\nI asked Dr Jamie via email many times about whether the X-ray covered the foot, no response, and no treatment.\nI booked in with another Dr at the practice, Dr Shafiq. He was great, provided appropriate care (a moon boot), and said to come back for reassessment at the end of the moon boot period.\nReassessment was with Dr Rachel. Again a terrible experience. She trivialised the injury and seemed only interested in justifying Dr Jamie’s behaviour. I pointed to a place still swollen on my foot and said I believed an injury still existed, and I wanted it to be checked. She said no, it is normal. She said I didn’t need physio, and I would’ve been fine without a moon boot.\nWell, two weeks later I suffered a 5mm displaced fracture and a second fracture in the exact place I’d pointed to requesting further investigation. A mighty big coincidence right?!!\nSix months out of my life I won’t get back.\n\nIcing on the cake, today I booked an appointment specifically with Dr Shafiq. One hour round trip only to be told it isn’t his rostered day on.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6504e381a87e68603998ecb7",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/6504e381a87e68603998ecb7_ALV-UjVGQx7nadbVm1oKLPcK5lwHqwi7UCh4d1dDmnfwYt9ruK_o%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ALV-UjVGQx7nadbVm1oKLPcK5lwHqwi7UCh4d1dDmnfwYt9ruK_o=s120-c-rp-mo-ba2-br100",
+        "name": "Tania Pita",
+        "slug": "tania-pita"
+      }
+    },
+    {
+      "id": "64cda91b388fb87df05d6215",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-08-05T01:42:51.474Z",
+      "lastUpdated": "2023-08-05T01:42:51.474Z",
+      "createdOn": "2023-08-05T01:42:51.474Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Dipta Satwiko",
+        "where": "PD",
+        "date": "2023-08-05T00:10:25.000Z",
+        "rating": 5,
+        "brief": "The receptionist and doctor are very helpful. Most of all, they open on weekends.",
+        "text": "The receptionist and doctor are very helpful. Most of all, they open on weekends.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "64cda91b388fb87df05d6211",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/64cda91b388fb87df05d6211_AD_cMMQvddmsVWx0SxirXyj4d2pcB5ZAjyInLaPnmvW3gmdtPBQl%3Ds120-c-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/AD_cMMQvddmsVWx0SxirXyj4d2pcB5ZAjyInLaPnmvW3gmdtPBQl=s120-c-rp-mo-ba2-br100",
+        "name": "Dipta Satwiko",
+        "slug": "dipta-satwiko"
+      }
+    },
+    {
+      "id": "64b0ca9288e0cbe5664da2a9",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:04:40.422Z",
+      "createdOn": "2023-07-14T04:09:54.005Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "62296a1920ec6678f8420a14"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Esha Lingam",
+        "where": "PD",
+        "date": "2023-07-14T03:23:29.000Z",
+        "rating": 5,
+        "brief": "Went to see a doc as was in a lot of pain. Rachel and team were fantastic and I didn’t have to wait all given it was a public holiday. Rachel was very nice and made me feel comfortable. Great team",
+        "text": "Went to see a doc as was in a lot of pain. Rachel and team were fantastic and I didn’t have to wait all given it was a public holiday. Rachel was very nice and made me feel comfortable. Great team",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "64b0ca9188e0cbe5664da2a5",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/64b0ca9188e0cbe5664da2a5_AAcHTteTw75jc5agVEC4lyKUekxbuc5uf4zvW3_Aa-PwNBQ-%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/AAcHTteTw75jc5agVEC4lyKUekxbuc5uf4zvW3_Aa-PwNBQ-=s120-c-rp-mo-br100",
+        "name": "Esha Lingam",
+        "slug": "esha-lingam"
+      }
+    },
+    {
+      "id": "649f9670c289376cbab83dd8",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-07-01T02:58:56.725Z",
+      "lastUpdated": "2023-07-01T02:58:56.725Z",
+      "createdOn": "2023-07-01T02:58:56.725Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Michael Wells",
+        "where": "PD",
+        "date": "2023-07-01T02:56:56.000Z",
+        "rating": 5,
+        "brief": "PD has always been good to me, and great location. But I stopped in today to try the new massage clinic, and Setia was AMAZING. I had no idea how tight my back and shoulders were but she found every knot. My sore shoulders are 10x happier.",
+        "text": "PD has always been good to me, and great location. But I stopped in today to try the new massage clinic, and Setia was AMAZING. I had no idea how tight my back and shoulders were but she found every knot. My sore shoulders are 10x happier.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "649f9670c289376cbab83dd4",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/649f9670c289376cbab83dd4_AD_cMMQleY1BJ1V0gSIRbXbKQJaeROaFx_PUwg5831No_mi7MQQ%3Ds120-c-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/AD_cMMQleY1BJ1V0gSIRbXbKQJaeROaFx_PUwg5831No_mi7MQQ=s120-c-rp-mo-br100",
+        "name": "Michael Wells",
+        "slug": "michael-wells"
+      }
+    },
+    {
+      "id": "648bacd13be92c6a19f187d8",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": null,
+      "lastUpdated": "2026-06-13T01:11:27.363Z",
+      "createdOn": "2023-06-16T00:29:05.736Z",
+      "isArchived": true,
+      "isDraft": true,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "cynthia althoff",
+        "where": "PD",
+        "date": "2023-06-16T00:28:02.000Z",
+        "rating": 5,
+        "brief": "We will definitely go back as it is great to have a second option when our regular GP is not on . My child liked  the kind and efficient doctor and staff. Easy parking , x-ray on site.",
+        "text": "We will definitely go back as it is great to have a second option when our regular GP is not on . My child liked  the kind and efficient doctor and staff. Easy parking , x-ray on site.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "648bab4d92d5f34261d3458e",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/648bab4d92d5f34261d3458e_AD_cMMRzDjjgvbfqgG0UPJo4iErgr_EgfesWi5lYA9pZXw%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/AD_cMMRzDjjgvbfqgG0UPJo4iErgr_EgfesWi5lYA9pZXw=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "cynthia althoff",
+        "slug": "cynthia-althoff-6"
+      }
+    },
+    {
+      "id": "648bab4d92d5f34261d34592",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": null,
+      "lastUpdated": "2026-06-13T01:11:39.347Z",
+      "createdOn": "2023-06-16T00:22:37.244Z",
+      "isArchived": true,
+      "isDraft": true,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "cynthia althoff",
+        "where": "PD",
+        "date": "2023-06-16T00:20:35.000Z",
+        "rating": 5,
+        "brief": "Went there for the first time as it is very close to us . My child liked the kindness and efficiency of the doctor , x-ray done on site , easy parking and no waiting. Amazing having them as our second option  if can't get into our regular GP.",
+        "text": "Went there for the first time as it is very close to us . My child liked the kindness and efficiency of the doctor , x-ray done on site , easy parking and no waiting. Amazing having them as our second option  if can't get into our regular GP.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "648bab4d92d5f34261d3458e",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/648bab4d92d5f34261d3458e_AD_cMMRzDjjgvbfqgG0UPJo4iErgr_EgfesWi5lYA9pZXw%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/AD_cMMRzDjjgvbfqgG0UPJo4iErgr_EgfesWi5lYA9pZXw=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "cynthia althoff",
+        "slug": "cynthia-althoff"
+      }
+    },
+    {
+      "id": "6473cb942aa9c7d4c813690d",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-05-28T21:45:56.876Z",
+      "lastUpdated": "2023-05-28T21:45:56.876Z",
+      "createdOn": "2023-05-28T21:45:56.876Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Andrea Rocha",
+        "where": "PD",
+        "date": "2023-05-28T21:44:34.000Z",
+        "rating": 5,
+        "brief": "Efficient, convenient, honest, helpful, and knowledgeable! Thanks!",
+        "text": "Efficient, convenient, honest, helpful, and knowledgeable! Thanks!",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6473cb942aa9c7d4c81368f2",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/6473cb942aa9c7d4c81368f2_AAcHTtelpzysYXDQiNpt7Ku3N4iG8XGLCC6cVxABKiDL%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/AAcHTtelpzysYXDQiNpt7Ku3N4iG8XGLCC6cVxABKiDL=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Andrea Rocha",
+        "slug": "andrea-rocha"
+      }
+    },
+    {
+      "id": "647026bea27945f13a285571",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-05-26T03:25:50.441Z",
+      "lastUpdated": "2023-05-26T03:25:50.441Z",
+      "createdOn": "2023-05-26T03:25:50.441Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Aras Ilkmen",
+        "where": "PD",
+        "date": "2023-05-26T03:25:10.000Z",
+        "rating": 5,
+        "brief": "Great experience! Amazing staff. Very professional, helpful and attentive. Recommend to anyone ☺️",
+        "text": "Great experience! Amazing staff. Very professional, helpful and attentive. Recommend to anyone ☺️",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "647026bea27945f13a28556c",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/647026bea27945f13a28556c_AAcHTte1F_pWbOm3ratJ8WayjS9kJJrWu-5rpF9IaAx8%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/AAcHTte1F_pWbOm3ratJ8WayjS9kJJrWu-5rpF9IaAx8=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Aras Ilkmen",
+        "slug": "aras-ilkmen"
+      }
+    },
+    {
+      "id": "6458ebb41fc9185fb7678e14",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:04:19.267Z",
+      "createdOn": "2023-05-08T12:31:48.292Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "62296a1920ec6678f8420a14"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Dharun Arasu",
+        "where": "PD",
+        "date": "2023-05-08T12:31:15.000Z",
+        "rating": 5,
+        "brief": "Had skin consultation with Rachel Lee. The appoinment was on time, no waiting. Accommodated most of the requests. She provided cause and solution for the issue. Done the Cryotherapy without any pain or stinging. Overall a great service.",
+        "text": "Had skin consultation with Rachel Lee. The appoinment was on time, no waiting. Accommodated most of the requests. She provided cause and solution for the issue. Done the Cryotherapy without any pain or stinging. Overall a great service.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6458ebb41fc9188d39678e13",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6458ebb41fc9188d39678e13_ACB-R5RL8yWoQx6if-_tpGQrK2I7d48ZQKMTABgUiQK3CQ%3Ds120-c-c0x00000000-cc-rp-mo-ba3-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ACB-R5RL8yWoQx6if-_tpGQrK2I7d48ZQKMTABgUiQK3CQ=s120-c-c0x00000000-cc-rp-mo-ba3-br100",
+        "name": "Dharun Arasu",
+        "slug": "dharun-arasu"
+      }
+    },
+    {
+      "id": "6445ae8bce0dc4b585454944",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-04-23T22:17:47.811Z",
+      "lastUpdated": "2023-04-23T22:17:47.811Z",
+      "createdOn": "2023-04-23T22:17:47.811Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "m s",
+        "where": "PD",
+        "date": "2023-04-23T22:16:11.000Z",
+        "rating": 5,
+        "brief": "Nice surroundings. Quite posh and professional",
+        "text": "Nice surroundings. Quite posh and professional",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6445ae8bce0dc41628454943",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/6445ae8bce0dc41628454943_AGNmyxYqc7WGJbxiPTl6MjNkFO7J6a34ETQBvxpuMbY%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/AGNmyxYqc7WGJbxiPTl6MjNkFO7J6a34ETQBvxpuMbY=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "m s",
+        "slug": "m-s"
+      }
+    },
+    {
+      "id": "63e991199a4f77666ec4c254",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:36:49.758Z",
+      "createdOn": "2023-02-13T01:23:37.484Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "623a6408643c301b334e7b3c"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Sean Nicholas",
+        "where": "PD",
+        "date": "2023-02-13T01:22:17.000Z",
+        "rating": 5,
+        "brief": "Dr Shafiq is patient, decisive and compassionate. I really appreciate the care I've received here.",
+        "text": "Dr Shafiq is patient, decisive and compassionate. I really appreciate the care I've received here.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "63e991199a4f777e9cc4c21f",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/63e991199a4f777e9cc4c21f_AEdFTp4ng6486kj-5OCWdagVfcu1phLqL4pclI6imidc-A%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/AEdFTp4ng6486kj-5OCWdagVfcu1phLqL4pclI6imidc-A=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Sean Nicholas",
+        "slug": "sean-nicholas"
+      }
+    },
+    {
+      "id": "63bb85ce40dbdb59f987dfda",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:35:28.060Z",
+      "createdOn": "2023-01-09T03:11:10.252Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "62296a1920ec6678f8420a14"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Melissa Stichel",
+        "where": "VD",
+        "date": "2023-01-09T03:10:02.000Z",
+        "rating": 5,
+        "brief": "Services was great and prompt!  Thank you Dr. Lee!",
+        "text": "Services was great and prompt!  Thank you Dr. Lee!",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "63bb85ce40dbdb91f987dfd9",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/63bb85ce40dbdb91f987dfd9_AD5-WClqeimzm_qGjKzoLnj9l7K0TUT7R4z86909yTT1%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/AD5-WClqeimzm_qGjKzoLnj9l7K0TUT7R4z86909yTT1=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Melissa Stichel",
+        "slug": "melissa-stichel"
+      }
+    },
+    {
+      "id": "63b8e3636fa9a2d0e61d9dd5",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-01-07T03:13:39.325Z",
+      "lastUpdated": "2023-01-07T03:13:39.325Z",
+      "createdOn": "2023-01-07T03:13:39.325Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Javiera Acevedo",
+        "where": "PD",
+        "date": "2023-01-07T03:10:55.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "63b8e3636fa9a200f01d9d9a",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/63b8e3636fa9a200f01d9d9a_AEdFTp6g67gORrevDuNohAKO8ZY-4F6lPA0BOSzk4Io%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/AEdFTp6g67gORrevDuNohAKO8ZY-4F6lPA0BOSzk4Io=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Javiera Acevedo",
+        "slug": "javiera-acevedo"
+      }
+    },
+    {
+      "id": "63b8b98957cd651c5e14a099",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-01-07T00:15:05.262Z",
+      "lastUpdated": "2023-01-07T00:15:05.262Z",
+      "createdOn": "2023-01-07T00:15:05.262Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Lisa McKenzie",
+        "where": "PD",
+        "date": "2023-01-07T00:11:21.000Z",
+        "rating": 5,
+        "brief": "Thank you so much for your wonderful care today! I appreciated being seen so quickly, and that you listened so well and really cared. Being able to have and x-ray and ultrasound all onsite, and so promptly, made a big difference.  Definitely recommend!",
+        "text": "Thank you so much for your wonderful care today! I appreciated being seen so quickly, and that you listened so well and really cared. Being able to have and x-ray and ultrasound all onsite, and so promptly, made a big difference.  Definitely recommend!",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "63b8b98957cd6517a714a08b",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/63b8b98957cd6517a714a08b_AEdFTp6hes40gRlTwWsDvD_vGkICbGM_uR69BYNs6H4M%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/AEdFTp6hes40gRlTwWsDvD_vGkICbGM_uR69BYNs6H4M=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Lisa McKenzie",
+        "slug": "lisa-mckenzie"
+      }
+    },
+    {
+      "id": "63b7aa32dfb5e916f6c53d85",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2023-01-06T04:57:22.640Z",
+      "lastUpdated": "2023-01-06T04:57:22.640Z",
+      "createdOn": "2023-01-06T04:57:22.640Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Bethany Turnbull",
+        "where": "PD",
+        "date": "2023-01-06T04:54:00.000Z",
+        "rating": 5,
+        "brief": "Amazing, got a same day appointment in the middle of the New Year break.\nVery friendly staff and great service.",
+        "text": "Amazing, got a same day appointment in the middle of the New Year break.\nVery friendly staff and great service.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "63b7aa32dfb5e923eec53d84",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/63b7aa32dfb5e923eec53d84_AEdFTp6vkvJ5Ihl8MH_6RK9wn8_ehgFEQDVtatMj7P1LZw%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/AEdFTp6vkvJ5Ihl8MH_6RK9wn8_ehgFEQDVtatMj7P1LZw=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Bethany Turnbull",
+        "slug": "bethany-turnbull"
+      }
+    },
+    {
+      "id": "6392655980816c5bfe8d8f29",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2022-12-08T22:29:45.867Z",
+      "lastUpdated": "2022-12-08T22:29:45.867Z",
+      "createdOn": "2022-12-08T22:29:45.867Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "k i",
+        "where": "PD",
+        "date": "2022-12-08T22:28:09.000Z",
+        "rating": 5,
+        "brief": "(Translated by Google) I used it for a PCR test when I returned to Japan. It was clean and friendly. It is smoother if you make a reservation in advance using the form on the website. It's a 15-20 minute walk from the hotel around Myer's park.\n\n(Original)\n帰国時のPCR検査に使いました。清潔で、フレンドリーな対応でした。事前にウェブサイトのフォームで予約するとスムーズです。Myer’s park あたりのホテルから徒歩15-20分です。",
+        "text": "(Translated by Google) I used it for a PCR test when I returned to Japan. It was clean and friendly. It is smoother if you make a reservation in advance using the form on the website. It's a 15-20 minute walk from the hotel around Myer's park.\n\n(Original)\n帰国時のPCR検査に使いました。清潔で、フレンドリーな対応でした。事前にウェブサイトのフォームで予約するとスムーズです。Myer’s park あたりのホテルから徒歩15-20分です。",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6392655980816cf29b8d8f1f",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/6392655980816cf29b8d8f1f_AEdFTp7FFfrHxF6ANkwy6eztwrKgW8D4outV5jEP-sUh%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/AEdFTp7FFfrHxF6ANkwy6eztwrKgW8D4outV5jEP-sUh=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "k i",
+        "slug": "k-i"
+      }
+    },
+    {
+      "id": "638b04c45339053484df0bec",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:36:42.231Z",
+      "createdOn": "2022-12-03T08:11:48.492Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "62296a1920ec6678f8420a14"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Ouiline Art",
+        "where": "PD",
+        "date": "2022-12-03T08:08:37.000Z",
+        "rating": 5,
+        "brief": "Friendly, highly competent and professional staff. I strongly recommend this place. Dr Rachel Lee looked after me and you can tell she really cares - unlike other clinics I went to where you’re in and out and they try to sell you stuff. Also, a little shot to the lovely receptionist at the Ponsonby clinic. Thanks all for the level of respect and dignity you provided me as a patient.",
+        "text": "Friendly, highly competent and professional staff. I strongly recommend this place. Dr Rachel Lee looked after me and you can tell she really cares - unlike other clinics I went to where you’re in and out and they try to sell you stuff. Also, a little shot to the lovely receptionist at the Ponsonby clinic. Thanks all for the level of respect and dignity you provided me as a patient.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "638b04c45339052ebfdf0b70",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/638b04c45339052ebfdf0b70_ALm5wu1bBQj3qQqFzkFQLoOeTli-2h1_URuck5ZzC6op%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ALm5wu1bBQj3qQqFzkFQLoOeTli-2h1_URuck5ZzC6op=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Ouiline Art",
+        "slug": "ouiline-art"
+      }
+    },
+    {
+      "id": "638b04c4cad9e1627f9b84b4",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2022-12-03T08:11:47.995Z",
+      "lastUpdated": "2022-12-03T08:11:47.995Z",
+      "createdOn": "2022-12-03T08:11:47.995Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "A Forex 8",
+        "where": "PD",
+        "date": "2022-12-03T08:10:03.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "638b04c3cad9e10bca9b8460",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/638b04c3cad9e10bca9b8460_ACNPEu9RMl-_eq58a5j236PijqIt0eGRmfFEXaJ0EwfnMQ%3Ds120-c-c0x00000000-cc-rp-mo-ba4-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ACNPEu9RMl-_eq58a5j236PijqIt0eGRmfFEXaJ0EwfnMQ=s120-c-c0x00000000-cc-rp-mo-ba4-br100",
+        "name": "A Forex 8",
+        "slug": "a-forex-8"
+      }
+    },
+    {
+      "id": "6364340d1b324504e865d9e9",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:35:36.999Z",
+      "createdOn": "2022-11-03T21:35:09.898Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "62296a1920ec6678f8420a14"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Mélodie Pellé",
+        "where": "PD",
+        "date": "2022-11-03T21:32:33.000Z",
+        "rating": 5,
+        "brief": "Easy car park, very warm welcoming at the reception. Dr Rachel Lee is very good listener and helpful. I even received an email few days later to make sure I getting better. I Definitely recommend Ponsonby doctors.",
+        "text": "Easy car park, very warm welcoming at the reception. Dr Rachel Lee is very good listener and helpful. I even received an email few days later to make sure I getting better. I Definitely recommend Ponsonby doctors.",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6364340d1b3245c33565d9df",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6364340d1b3245c33565d9df_ALm5wu3BVqx6VRxu0jcIdOCLxLBOYHkHPsqBPnH32Fhl%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ALm5wu3BVqx6VRxu0jcIdOCLxLBOYHkHPsqBPnH32Fhl=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Mélodie Pellé",
+        "slug": "melodie-pelle"
+      }
+    },
+    {
+      "id": "635b4feadee6231a833f0ee1",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2022-10-28T03:43:38.299Z",
+      "lastUpdated": "2022-10-28T03:43:38.299Z",
+      "createdOn": "2022-10-28T03:43:38.299Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Chen C",
+        "where": "PD",
+        "date": "2022-10-28T03:39:24.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "635b4fe9dee623a0963f0e33",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/635b4fe9dee623a0963f0e33_ACNPEu_ma-rCAL6ZnTk0N1aLqpvy1bA41zR_cMg70YdWYw%3Ds120-c-c0x00000000-cc-rp-mo-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ACNPEu_ma-rCAL6ZnTk0N1aLqpvy1bA41zR_cMg70YdWYw=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Chen C",
+        "slug": "chen-c"
+      }
+    },
+    {
+      "id": "6337cc64b8e3c91357c95228",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2022-10-01T05:23:34.546Z",
+      "lastUpdated": "2022-10-01T05:21:39.034Z",
+      "createdOn": "2022-10-01T05:13:08.745Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Y",
+        "where": "VD",
+        "date": "2022-07-01T00:31:49.000Z",
+        "rating": 5,
+        "brief": "(Translated by Google) I used it for the PCR test before returning to Japan. It is an impression that it is conscientious and good.\n\n(Original)\n帰国前のPCR試験のため利用させて頂きました。良心的で良いという感想です。",
+        "text": "(Translated by Google) I used it for the PCR test before returning to Japan. It is an impression that it is conscientious and good.\n\n(Original)\n帰国前のPCR試験のため利用させて頂きました。良心的で良いという感想です。",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6337cc64b8e3c9e5aec95227",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/6337cc64b8e3c9e5aec95227_ACNPEu-h0wz8n69Sq2GEEMDZTdRpt7VvZoq3e6IhrdEtlrQ%3Ds120-c-c0x00000000-cc-rp-mo-ba2-br100.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ACNPEu-h0wz8n69Sq2GEEMDZTdRpt7VvZoq3e6IhrdEtlrQ=s120-c-c0x00000000-cc-rp-mo-ba2-br100",
+        "name": "Y",
+        "slug": "y"
+      }
+    },
+    {
+      "id": "6337c4ac7dd061add7a262ea",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2022-10-01T05:23:34.546Z",
+      "lastUpdated": "2022-10-01T05:19:05.997Z",
+      "createdOn": "2022-10-01T04:40:12.175Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Vienna Sirvid",
+        "where": "PD",
+        "date": "2022-10-01T00:08:05.000Z",
+        "rating": 5,
+        "brief": null,
+        "text": null,
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6337cdc4a918c26a1a1d6020",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/6337cdc4a918c26a1a1d6020_vienna.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ALm5wu1-rEJr98yLfJF3E7K5dRViuN-QURYCZ3baB2rE=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Vienna Sirvid",
+        "slug": "vienna-sirvid-f"
+      }
+    },
+    {
+      "id": "6337bfce816bc911ddc71766",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:34:27.558Z",
+      "createdOn": "2022-10-01T04:19:26.577Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "623a668b72ef837907b03e4a"
+        ],
+        "clinic": null,
+        "category": null,
+        "from": "Gary Lau",
+        "where": "VD",
+        "date": "2022-09-03T05:19:00.000Z",
+        "rating": 5,
+        "brief": "We were in a last minute rush to get a PCR test for traveling overseas. Dr Jamie Foo was so helpful and thoughtful and we finally made it to our flight! Kudo to Dr Foo and highly recommended!",
+        "text": "<p>We were in a last minute rush to get a PCR test for traveling overseas. Dr Jamie Foo was so helpful and thoughtful and we finally made it to our flight! Kudo to Dr Foo and highly recommended!</p>",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6337cdf6ddbb7e5eead8eea0",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6337cdf6ddbb7e5eead8eea0_gary.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ACNPEu-7m5_RrsGVYaRgGV0RbIpb9By3BEQObaBkSMlTIQ=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Gary Lau",
+        "slug": "gary-lau"
+      }
+    },
+    {
+      "id": "6337bfab93cee0221f6a12c0",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:34:57.933Z",
+      "createdOn": "2022-10-01T04:18:51.534Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "623a668b72ef837907b03e4a"
+        ],
+        "clinic": null,
+        "category": "62296a1920ec66958d4209e4",
+        "from": "Jing Yi Liu",
+        "where": "VD",
+        "date": "2022-09-17T05:18:00.000Z",
+        "rating": 5,
+        "brief": "Viaduc Doctors is a very patient focus, providing excellent service from good booking systems to after hours service in weekend, one of the best medical clinic I have ever experienced compare with others including where I came from in Australia.\nSpecial thanks to Doctor Foo for provide covid testing to my wife Wendy, as there is difficulty to booking in weekend in other testing lab.",
+        "text": "<p>Viaduc Doctors is a very patient focus, providing excellent service from good booking systems to after hours service in weekend, one of the best medical clinic I have ever experienced compare with others including where I came from in Australia.Special thanks to Doctor Foo for provide covid testing to my wife Wendy, as there is difficulty to booking in weekend in other testing lab.</p>",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6337ce0ec2d6b03bc685d763",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6337ce0ec2d6b03bc685d763_jing.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ALm5wu0WW8S1OhHkPa-nYTgQzF7Mcwpo3GyRm3XcLsBb=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Jing Yi Liu",
+        "slug": "jing-yi-liu"
+      }
+    },
+    {
+      "id": "62a2c6febc00de03744bc5d0",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2022-10-01T05:23:34.546Z",
+      "lastUpdated": "2022-10-01T05:20:55.407Z",
+      "createdOn": "2022-06-10T04:22:22.858Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": null,
+        "clinic": null,
+        "category": null,
+        "from": "Maddie Grant",
+        "where": "VD",
+        "date": "2022-05-08T04:22:00.000Z",
+        "rating": 5,
+        "brief": "Great clinic, super friendly staff who are very thorough and caring",
+        "text": "<p>Great clinic, super friendly staff who are very thorough and caring</p>",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6337ce321e9aa9ee038d4f68",
+          "url": "https://uploads-ssl.webflow.com/62296a1920ec6618234208fa/6337ce321e9aa9ee038d4f68_maddie.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a-/ACNPEu9rVPiBwu31g318oR6wBiY2eO5kYS0zZVP6cQr52g=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Maddie Grant",
+        "slug": "maddie-grant"
+      }
+    },
+    {
+      "id": "62a2c6dd0cc803eeb5df5687",
+      "cmsLocaleId": "653ad511e882f528b32983a9",
+      "lastPublished": "2024-10-24T01:18:32.331Z",
+      "lastUpdated": "2024-10-24T00:34:41.211Z",
+      "createdOn": "2022-06-10T04:21:49.550Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "doctors": [
+          "62296a1920ec6678f8420a14"
+        ],
+        "clinic": null,
+        "category": "62296a1920ec66958d4209e4",
+        "from": "Grace Lee",
+        "where": "VD",
+        "date": "2022-05-10T04:21:00.000Z",
+        "rating": 5,
+        "brief": "I recently had a supervised travel RAT done with Dr Rachel. The process was so smooth and easy, and everything was completed in under 30 minutes. Dr Rachel was also really accommodating and helpful. I would highly recommend this practice, especially for busy professionals. Thanks again!",
+        "text": "<p>I recently had a supervised travel RAT done with Dr Rachel. The process was so smooth and easy, and everything was completed in under 30 minutes. Dr Rachel was also really accommodating and helpful. I would highly recommend this practice, especially for busy professionals. Thanks again!</p>",
+        "link-2": null,
+        "reviewer-photo": {
+          "fileId": "6337ce567d3b904fd1891136",
+          "url": "https://cdn.prod.website-files.com/62296a1920ec6618234208fa/6337ce567d3b904fd1891136_grace.png",
+          "alt": null
+        },
+        "reviewer-image-url": "https://lh3.googleusercontent.com/a/ALm5wu2yp6XdxBjDXE_2cpu1hM4IS8syvPlglmrzf6qY=s120-c-c0x00000000-cc-rp-mo-br100",
+        "name": "Grace Lee",
+        "slug": "grace-lee"
+      }
+    }
+  ]
+}
