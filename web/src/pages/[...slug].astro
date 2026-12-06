@@ -23,10 +23,12 @@
  *               path — e.g. the Immigration Medicals page served at
  *               /services — which looks like a working page and is wrong.
  *
- * ── THE ONE PLACE A STATIC PAGE IS CHANGED ────────────────────────────────
+ * ── THE TWO PLACES A STATIC PAGE IS CHANGED ───────────────────────────────
  *
  * The /clinics/* pages get their service cards linked. On the live site those
  * cards go nowhere; see src/cms/clinic-cards.ts.
+ *
+ * /staff loses one Designer-only CSS rule; see STAFF_DESIGNER_RULE below.
  *
  * `build.format: 'file'` turns `/clinics/skin` into `clinics/skin.html`, which
  * is what the live site serves and what `npm run verify` looks for. Do not
@@ -52,13 +54,40 @@ export function getStaticPaths() {
 
 const { slug } = Astro.props as { slug: string };
 
-const fragments = import.meta.glob<string>('../html/main.clinics__*.html', {
+const fragments = import.meta.glob<string>('../html/main.{clinics__*,staff}.html', {
   query: '?raw',
   import: 'default',
   eager: true,
 });
 
+/**
+ * ── /staff: ONE CSS RULE THAT MEANS SOMETHING ELSE OFF WEBFLOW ────────────
+ *
+ * The page hides both of its panels (the login form and the "Private Page"
+ * notice) until its own script has looked up the visitor's IP and shown one.
+ * Its embedded stylesheet then un-hides both wherever `<html>` has no
+ * `data-wf-domain` — on Webflow that is the Designer canvas and nothing else.
+ *
+ * BaseLayout does not emit `data-wf-domain`, so on the ported site that rule
+ * matches every visitor: both panels render at once until the IP lookup
+ * returns, and stay that way if it fails. Dropping the rule restores what the
+ * live page does — nothing shown until the lookup answers.
+ *
+ * It throws when the rule is not found, because a re-extract that reworded it
+ * would otherwise bring the double render back with nothing failing.
+ */
+const STAFF_DESIGNER_RULE =
+  /html:not\(\[data-wf-domain\]\)\s*\[wfu-switch-case\]\s*\{[^}]*\}\s*/;
+
 let body: string | undefined;
+if (slug === 'staff') {
+  const main = fragments['../html/main.staff.html'];
+  if (main === undefined) throw new Error('missing fragment main.staff.html');
+  if (!STAFF_DESIGNER_RULE.test(main)) {
+    throw new Error('main.staff.html: the Designer-only [wfu-switch-case] rule was not found');
+  }
+  body = main.replace(STAFF_DESIGNER_RULE, '');
+}
 if (slug.startsWith('clinics__')) {
   const main = fragments[`../html/main.${slug}.html`];
   if (main === undefined) throw new Error(`missing fragment main.${slug}.html`);

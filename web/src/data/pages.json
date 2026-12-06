@@ -629,6 +629,18 @@
       "ogDescription": "Family medicine, women's health, skin health & cosmetic medicine, minor surgery.",
       "shell": "full",
       "headExtra": true
+    },
+    "staff": {
+      "path": "/staff",
+      "template": false,
+      "wfPage": "6790111805c0a47f768fcb20",
+      "lang": "en",
+      "title": "Staff Login",
+      "description": "A full-service GP clinic with on-site ultrasound and x-ray services, serving Auckland central.",
+      "ogTitle": "Staff Login",
+      "ogDescription": "A full-service GP clinic with on-site ultrasound and x-ray services, serving Auckland central.",
+      "shell": "bare",
+      "headExtra": true
     }
   },
   "assets": {

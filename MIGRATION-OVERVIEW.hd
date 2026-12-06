@@ -10,8 +10,9 @@ date: 2026-11-17
 Progress against the nine steps of the `webflow-sanity:migration` skill.
 Scope: **EN only**, GROQ-backed search, gated/draft pages dropped.
 
-**Target:** 49 static pages + 126 CMS detail pages = 175 routes.
-**Acceptance number:** 501 sitemap entries → 172 EN → the 175 above.
+**Target:** 50 static pages + 126 CMS detail pages = 176 routes *(49 and 175
+until `/staff` was added in 0.1.5)*.
+**Acceptance number:** 501 sitemap entries → 172 EN → the 176 above.
 
 ## 1. Reconnaissance
 
@@ -152,12 +153,15 @@ find it.
 
 ## Open workstreams — not part of the port
 
-- [ ] **`/staff` is an application, not a page.** Needs reverse-engineering and
-      a hosting decision. Auth posts to an **n8n webhook** on an Elestio VM;
-      logic is loaded from a **CodePen pen**; IP-gated via `api.ipify.org`.
-      Recorded as `STAFF_APP` in `pages.config.mjs`.
-- [ ] **Capture the CodePen script into source control.** It is in no repo and
-      no backup — the single point of unrecoverable loss in the project.
+- [x] **`/staff` ported in 0.1.5** — the staff clock-in/clock-out page. It was
+      held out of the first cut-over and the site went live without it. The
+      form posts to a **Flowflare** hook, which stays the backend; the page is
+      IP-gated client-side via `api.ipify.org`. Dependencies recorded as
+      `STAFF_APP` in `pages.config.mjs`.
+- [x] ~~Capture the CodePen script~~ — no longer loaded. The page's logic is
+      inline and is now in `web/src/html/main.staff.html`.
+- [ ] **You:** remove the temporary `/staff` → `webflow.io` 302 once 0.1.5 is
+      deployed, then log in once from the clinic network to confirm.
 - [ ] **Phase 2: zh + ko locales.** 329 live, indexed URLs dropped at cut-over
       under the current scope.
 - [ ] **Repoint the 12 footer links to `/easy-claim`**, which only works via a

@@ -33,26 +33,25 @@
  *
  * Then two corrections the sitemap cannot tell you about:
  *
- *   +11  live pages ABSENT from the sitemap. Webflow omits a page marked
+ *   +12  live pages ABSENT from the sitemap. Webflow omits a page marked
  *        "exclude from sitemap", so counting the sitemap alone drops them —
  *        including form success pages that are the live targets of `redirect=`
- *        attributes on the contact and enrolment forms.
+ *        attributes on the contact and enrolment forms, and /staff.
  *    +1  /404
  *   ----
- *    49  static pages in PAGES below (home + 48), and 126 CMS detail pages
- *        generated from the dataset = 175 routes.
+ *    50  static pages in PAGES below (home + 49), and 126 CMS detail pages
+ *        generated from the dataset = 176 routes.
  *
  * Starting from the 172 en sitemap entries: 172 - 9 redirect sources - 126 CMS
- * detail = 37 static, + 11 unlisted + /404 = 49. That is the number PAGES must
+ * detail = 37 static, + 12 unlisted + /404 = 50. That is the number PAGES must
  * hold, and `Object.keys(PAGES).length` is the assertion.
  *
- * A TWELFTH unlisted page, /staff, is excluded on purpose: it is an
- * application rather than a page. See STAFF_APP at the foot of this file.
+ * The twelfth unlisted page, /staff, was left out of the first cut-over and
+ * added in 0.1.5. See STAFF_APP at the foot of this file.
  *
  * Authoritative source: the Webflow API page list (91 pages), not the sitemap.
  * Of those 91: 16 are collection templates (TEMPLATES below / no live route),
- * 13 are drafts, 11 are password-gated, 1 is /401, and 1 is /staff. See
- * DROPPED and STAFF_APP.
+ * 13 are drafts, 11 are password-gated and 1 is /401. See DROPPED.
  *
  * ── SCOPE DECISIONS (PM, 2026-11-16) ───────────────────────────────────────
  *
@@ -157,7 +156,9 @@ export const PAGES = {
   'reports__fees': '/reports/fees',
   'reports__services': '/reports/services',
 
-  // /staff is NOT here. It is not a page — see STAFF_APP below.
+  // The staff clock-in/clock-out page. Shell-less, noindex, unlinked. See
+  // STAFF_APP below for what it talks to.
+  staff: '/staff',
 
   // ── System ───────────────────────────────────────────────────────────────
   // /404 answers HTTP **200** on Webflow, so no status check will tell you it
@@ -187,6 +188,7 @@ export const UNLISTED = new Set([
   'welcome__samoa__success',
   'reports__fees',
   'reports__services',
+  'staff',
   '404',
 ]);
 
@@ -362,8 +364,6 @@ export const DROPPED = {
   // Its eight redirects are in redirects.config.mjs; its 8 documents still
   // migrate, because they feed clinic cards across the site.
   templateRoutedButRedirected: ['/clinic'],
-  // /staff is NOT dropped — it is a separate workstream. See STAFF_APP.
-
   // The zh and ko locale subtrees — 329 live, indexed URLs. Phase 2, by
   // decision 1 above. This is the one entry in DROPPED that WAS public and
   // indexed, and it is deliberately not in redirects.config.mjs: a 301 from
@@ -373,52 +373,39 @@ export const DROPPED = {
 };
 
 /**
- * `/staff` IS AN APPLICATION, NOT A PAGE. SEPARATE WORKSTREAM.
+ * `/staff` — THE STAFF CLOCK-IN / CLOCK-OUT PAGE. PORTED IN 0.1.5.
  *
- * It is absent from PAGES and absent from DROPPED, because it is neither
- * ported nor abandoned: it has to be reverse-engineered and then given a
- * hosting decision of its own. Recorded here so it cannot fall between the two
- * lists, which is exactly what would have happened — it reads as just another
- * unlisted static page, and it was in the port until this was looked at.
+ * It was held out of the first cut-over as "an application, not a page" and
+ * the site went live without it, which the PM had not approved. It is an
+ * ordinary entry in PAGES now. This block is the record of what it depends on,
+ * none of which lives in this repo.
  *
- * WHAT IT ACTUALLY IS (read off the live page, 2026-11-16):
+ * WHAT IT IS (read off the Webflow page, 2026-12-07):
  *
- *   - A username + password form POSTing to an **n8n webhook** at
- *     `sygnal-n8n-clone-u1282.vm.elestio.app/webhook/<uuid>`. So authentication
- *     is a self-hosted n8n workflow on an Elestio VM, not Webflow and not
- *     anything in this repo. The webhook id is in the live markup, i.e. public.
- *   - An IP check via `api.ipify.org`. The page's own copy says "It can only be
- *     accessed from our private network", so there is network-level gating
- *     logic somewhere beyond the form.
- *   - **Application logic loaded from CodePen** —
- *     `codepen.io/memetican/pen/KwPGpbj/<hash>.js`. That is the part most
- *     likely to be lost: it is not in this repo, not in Webflow, and not in
- *     version control anywhere. Capture it before anything is decommissioned.
- *   - MailerLite (`static.mailerlite.com`) and the Timely booking widget.
- *   - Copy reading "LOG IN AGAIN to change your status", implying a staff
- *     status/roster toggle rather than a plain gate.
+ *   - A username + password form that the browser POSTs straight to a
+ *     **Flowflare** hook (`authEndpoint` below). Flowflare stays the backend
+ *     (PM, 2026-12-07); nothing here proxies or replaces it. The hook answers
+ *     the CORS preflight for any origin, so the form works from this site.
+ *   - The hook replies with a message and an `action`. A `formSubmitSuccess`
+ *     hook in `head-extra.staff.html` adds `.logged-in` to the success panel
+ *     when the action is a log-in. The same form logs a person out again,
+ *     hence "LOG IN AGAIN to change your status".
+ *   - A client-side IP check: an inline script at the foot of the body asks
+ *     `api.ipify.org` for the visitor's address and shows either the form or a
+ *     "Private Page" notice. The allowed addresses are hardcoded in that
+ *     script. This hides the form; it does not protect the hook.
+ *   - No nav and no footer, `noindex`, absent from the sitemap.
  *
- * It renders with NO nav and NO footer, which is consistent with it being an
- * app shell that happens to live on the marketing site's domain.
+ * `n8n/timesheet.json` is the workflow the form used BEFORE it moved to
+ * Flowflare. It is kept as a description of the logic, not as what runs.
  *
- * OPEN QUESTIONS, none of which this migration should answer unilaterally:
- *
- *   1. Where does it get hosted? It does not have to stay on this domain, and
- *      an on-demand route in the ported Worker is only one of the options.
- *   2. Does the n8n workflow survive as-is, and who owns that VM?
- *   3. The CodePen script must be pulled into source control regardless of the
- *      hosting answer. It is the single point of unrecoverable loss here.
- *   4. What is the actual security model? A public webhook id plus a
- *      client-side IP lookup is not one, so "it can only be accessed from our
- *      private network" needs verifying rather than inheriting.
- *
- * Until (1) is answered, /staff is simply not part of the ported surface: no
- * route, no entry in the sitemap, no redirect.
+ * The one change made to the ported page is in `web/src/pages/[...slug].astro`
+ * — see STAFF_DESIGNER_RULE there.
  */
 export const STAFF_APP = {
   path: '/staff',
   webflowPageTitle: 'Staff Login',
-  authEndpoint: 'https://sygnal-n8n-clone-u1282.vm.elestio.app/webhook/',
-  logicHostedAt: 'https://codepen.io/memetican/pen/KwPGpbj',
-  status: 'needs reverse-engineering and a hosting decision',
+  authEndpoint: 'https://flowflare.sygnal.com/hooks/',
+  ipLookup: 'https://api.ipify.org',
+  status: 'ported in 0.1.5',
 };

@@ -1,0 +1,31 @@
+<link rel="alternate" hrefLang="x-default" href="https://www.ponsonbydoctors.co.nz/staff"/>
+<link rel="alternate" hrefLang="en" href="https://www.ponsonbydoctors.co.nz/staff"/>
+<link rel="alternate" hrefLang="zh" href="https://www.ponsonbydoctors.co.nz/zh/staff"/>
+<link rel="alternate" hrefLang="ko" href="https://www.ponsonbydoctors.co.nz/ko/staff"/>
+<meta content="noindex" name="robots"/>
+<link href="https://www.ponsonbydoctors.co.nz/staff" rel="canonical"/>
+<!-- Sygnal Attributes 5 | Forms | Form Submit Success Event -->
+<script>
+window.sa5 = window.sa5 || [];
+window.sa5.push(['formSubmitSuccess', 
+  (form, data) => {
+    // Check to verify the custom field data is loaded
+
+  const loginSuccessElement = document.getElementById('login-success');
+  if (loginSuccessElement && data?.action == "logged in") {
+    loginSuccessElement.classList.add('logged-in');
+  }
+
+    	return;
+  }]); 
+</script>
+<!-- Sygnal Attributes 5 | Forms | Form Submit Success Event -->
+<script>
+window.sa5 = window.sa5 || [];
+window.sa5.push(['formSubmitFail', 
+  (form, data) => {
+    // Check to verify the custom field data is loaded
+
+    	return;
+  }]); 
+</script>
