@@ -1,6 +1,6 @@
 ---
 id: 4pvnfh5cIIXTE98qrgyylM
-version: 2
+format-version: 2
 ---
 
 <p></p>
@@ -93,9 +93,62 @@ Two things to check with your client before writing copy. First, what's in each 
 
 I can draft the page outline or the copy for any of them if that's useful.
 
-<p></p>
 
-<p></p>
+
+The new site is close to the live one: every page, redirect, sitemap entry and piece of SEO metadata matches, and nothing loads from Webflow. There is one real regression, on `/services`, plus three gaps that need fixes or decisions before cut-over. I changed no code.
+
+## What matches
+
+-   **Pages and redirects:** I checked all 194 English paths on the live site (sitemap, a crawl from home, and the unlisted pages). Local returns the same result for every one: 182 load, 11 redirect to the same targets, 1 is a 404.
+
+-   **Sitemap and robots.txt:** the local sitemap lists 163 URLs and all of them load. The only difference is the 9 old `/clinic/*` and `/category/birth-control` addresses, which now redirect, so leaving them out is right. robots.txt is identical.
+
+-   **SEO:** titles, descriptions, canonicals, robots tags, H1s, Open Graph text and structured data match on every page. Share images now come from Sanity or local copies.
+
+-   **Content:** no visible text is missing on any page.
+
+-   **No Webflow dependency:**
+
+    -   None of the 539 local URLs reference a Webflow address in their HTML, and there are no references to the `.webflow.io` staging site.
+
+    -   All 213 local CSS, JS and image files load.
+
+    -   In the browser, `/`, `/services`, `/clinics/skin` and `/contact` made no requests to Webflow.
+
+    -   The local `webflow.js` still contains Webflow addresses, but they never get used: the site ID attribute has been removed, so no form can submit to Webflow.
+
+-   **Features working:** the clinic-page filters (8 of 8 items on both sites), the page animations, the current-page highlighting in the nav, and the contact form, which now posts to Sygnal Studio.
+
+## Issues, by severity
+
+1.  `/services` **only shows 9 of 56 services.** On live, the "Next" button loads the next 9 services. On local the site is pre-built, so every "Next" page is the same first page, and the filters only search those 9. I confirmed this by clicking Next in the browser. No other page uses pagination. **Decision for you:** show all 56 services on one page and drop the paging, or keep 9 per page and page through them in the browser.
+
+2.  **The language switcher links to 344 pages that don't exist.** Every page links to its Chinese (`/zh`) and Korean (`/ko`) version, and those return 404 locally. [BaseLayout.astro](vscode-webview://10389kl819n1oq007gbgo29djitavetbhtbp555f5ks7h8gvggue/web/src/layouts/BaseLayout.astro) already marks this as a decision to make before going live. Pointing the links back at Webflow would bring the dependency back, so I'd recommend hiding the switcher.
+
+3.  **Lists on the non-CMS pages are frozen copies of the Webflow HTML.** The individual service, concern, article, doctor, category and partner pages read from Sanity. The lists on the other 44 pages do not: the home and `/consult` testimonials, the `/services` list, the nav search dropdown, and others. They match the live site today, but edits in Sanity won't appear in them. The testimonials already differ from live, because Webflow shuffled them after we copied the page; no review content is lost.
+
+4.  **Search is narrower than live.** It only searches Sanity content, not pages like `/fees/*` or `/clinics/*`, and it stops at 25 results with no paging. For example, "iron infusion" finds 2 results locally and 8 live. This is a known limitation, already documented in [search.ts](vscode-webview://10389kl819n1oq007gbgo29djitavetbhtbp555f5ks7h8gvggue/web/src/lib/search.ts).
+
+5.  **Minor spacing change:** the empty spacer paragraphs in rich text were dropped, which removes about 47 blank lines across 31 article, service and concern pages. Those pages will be slightly tighter vertically. All other rich-text differences don't change how the text looks.
+
+**Expected losses from leaving Webflow:**
+
+-   Webflow's own analytics script goes away.
+
+-   The 329 Chinese and Korean URLs drop, as already agreed.
+
+-   Live hides email addresses from bots using a Cloudflare setting; that only carries over if it's switched on for the new Cloudflare zone.
+
+**Also wrong on the live site, so not caused by the port:** one Timely booking iframe has a literal `{{wf cat-id}}` in its address, and 10 pages have Timely iframes with an empty category.
+
+## Not tested
+
+-   **Form submissions:** I didn't submit any forms, because they post to Sygnal Studio, n8n and usebasin. I only checked where each form sends its data.
+
+-   **The other three domains:** pointing them at the new site happens at cut-over.
+
+-   **Visual comparison:** I checked rendered behaviour only in the browser spot-checks above, with no side-by-side screenshots.
+
 
 <p></p>
 

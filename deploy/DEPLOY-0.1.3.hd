@@ -1,0 +1,74 @@
+---
+id: 5qVNGc2JjyGLMwJgu1qchN
+title: "Deploy — v0.1.3"
+version: 2
+date: 2026-12-06
+description: "Production deploy runbook for pd v0.1.3."
+tags:
+  - deploy
+  - prod
+  - runbook
+---
+
+# Deploy — v0.1.3
+
+First release of the Astro + Sanity site, taking `www.ponsonbydoctors.co.nz` over from Webflow. No migration and no secrets: the Sanity dataset is already imported and this release only reads it.
+
+## Deploy
+
+- [ ] **1.** In the Cloudflare dashboard, open DNS for `ponsonbydoctors.co.nz` and write down the `www` record exactly — type, target and proxy status. Step 5 replaces it, and this note is the only restore copy.
+
+- [ ] **2.** Deploy the Worker with the route still commented out. This publishes `site-pd` to its `workers.dev` URL only and creates the `SESSION` KV namespace on first run; nothing public changes.
+
+  ```bash
+  npm run deploy
+  ```
+
+- [ ] **3.** Check the Worker renders the one on-demand route, using the `workers.dev` URL step 2 printed. Expect `200`. Anything else: stop here, production is untouched.
+
+  ```bash
+  curl -s -o /dev/null -w "%{http_code}\n" "https://<workers.dev url from step 2>/search?query=flu"
+  ```
+
+- [ ] **4.** In `wrangler.prod.jsonc`, change `"workers_dev": true` to `"workers_dev": false,` and uncomment the `routes` block holding `www.ponsonbydoctors.co.nz`. It is the only route.
+
+> [!WARNING]
+> Step 5 is the cut-over. The moment it succeeds, `www.ponsonbydoctors.co.nz` is served by the Worker and its DNS record is replaced. Do not remove the domains from the Webflow site: the apex and both `.nz` hostnames redirect to `www` from there, and Webflow is the rollback target.
+
+- [ ] **5.** Deploy again to attach the hostname.
+
+  ```bash
+  npm run deploy
+  ```
+
+- [ ] **6.** Confirm the live host is serving the new site. Expect a number above `0`; Webflow returns `0`. If it is still `0` after a few minutes, roll back.
+
+  ```bash
+  curl -s https://www.ponsonbydoctors.co.nz/services/immigration-medicals | grep -c "cdn.sanity.io"
+  ```
+
+- [ ] **7.** Deploy the Studio to `pd.sanity.studio`, so the content can be edited.
+
+  ```bash
+  npm run studio:deploy
+  ```
+
+- [ ] **8.** Commit the `wrangler.prod.jsonc` change from step 4, then tag that commit and push the tag.
+
+  ```bash
+  git tag -a v0.1.3 -m "Release 0.1.3 — Astro + Sanity site replaces Webflow"
+  ```
+
+  ```bash
+  git push origin v0.1.3
+  ```
+
+## If it goes wrong
+
+- **1.** This release is fully reversible. It writes nothing to the Sanity dataset, so there is no data to restore — rolling back is DNS only.
+
+- [ ] **2.** In the Cloudflare dashboard, open Workers → `site-pd` → Settings → Domains & Routes and remove `www.ponsonbydoctors.co.nz`.
+
+- [ ] **3.** In DNS for `ponsonbydoctors.co.nz`, recreate the `www` record exactly as written down in step 1 of the deploy. Webflow serves the site again as soon as it resolves.
+
+- [ ] **4.** In `wrangler.prod.jsonc`, comment the `routes` block back out and restore `"workers_dev": true`, so the next deploy does not cut over again.

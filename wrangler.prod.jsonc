@@ -43,23 +43,22 @@
 	"observability": { "enabled": true },
 
 	// Review on the *.workers.dev URL first.
-	"workers_dev": true
+	"workers_dev": true,
 
-	// ── ROUTES ARE COMMENTED OUT ON PURPOSE ────────────────────────────────────
+	// ── THE ROUTE IS COMMENTED OUT ON PURPOSE ──────────────────────────────────
 	//
 	// Attaching a custom domain takes that hostname the moment the deploy
-	// succeeds and replaces whatever DNS record serves it today. For the
-	// production domains THAT IS THE CUT-OVER from Webflow. Uncomment in two
-	// stages, and add the comma after `"workers_dev": true` above:
-	//
-	// "routes": [
-	//	// 1. Staging, on Sygnal's own zone. Safe at any time.
-	//	{ "pattern": "pd.sygnal.cloud", "custom_domain": true }
-	//
-	//	// 2. Cut-over. All four hostnames the Webflow site answers on.
-	//	// { "pattern": "www.ponsonbydoctors.co.nz", "custom_domain": true },
-	//	// { "pattern": "ponsonbydoctors.co.nz", "custom_domain": true },
-	//	// { "pattern": "www.ponsonbydoctors.nz", "custom_domain": true },
-	//	// { "pattern": "ponsonbydoctors.nz", "custom_domain": true }
-	// ]
+	// succeeds and replaces whatever DNS record serves it today. THAT IS THE
+	// CUT-OVER from Webflow. To cut over, add a comma after `"workers_dev": true`
+	// above and uncomment:
+	
+	"routes": [
+		{ "pattern": "pd.sygnal.cloud", "custom_domain": true }, 
+//		{ "pattern": "www.ponsonbydoctors.co.nz", "custom_domain": true }
+	]
+	
+	// THIS IS THE ONLY VALID ROUTE (PM, 2026-12-06). The Worker serves the
+	// canonical host and nothing else. The apex and the two `.nz` hostnames the
+	// Webflow site also answered on are NOT attached here; whether they redirect
+	// to this host is DNS/redirect configuration outside this file.
 }

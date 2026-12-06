@@ -146,7 +146,8 @@ find it.
 - [ ] Check DNS with `nslookup -type=NS`
 - [ ] **You:** deploy to `workers.dev` and review
 - [ ] **You:** attach the route — this is the cut-over
-- [ ] **You:** point all four domains (`.co.nz` and `.nz`, ±www)
+- [ ] **You:** decide what the apex and the two `.nz` hostnames do. The Worker
+      route is `www.ponsonbydoctors.co.nz` only; Webflow answered on all four.
 - [ ] **You:** deploy the Studio and click through the desk by hand
 
 ## Open workstreams — not part of the port

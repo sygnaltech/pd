@@ -15,12 +15,18 @@
  *
  *   home        has its own index.astro (CMS lists + JSON-LD go there)
  *   404         has its own 404.astro, which must set status 404
+ *   search      has its own search.astro: the one page rendered on request
  *   template:*  the six collection TEMPLATES are not pages. They have no route
  *               of their own; §6 consumes them from the manifest to render
  *               /services/<slug>, /concern/<slug> and so on. Including them
  *               here would publish the sample item at the collection's base
  *               path — e.g. the Immigration Medicals page served at
  *               /services — which looks like a working page and is wrong.
+ *
+ * ── THE ONE PLACE A STATIC PAGE IS CHANGED ────────────────────────────────
+ *
+ * The /clinics/* pages get their service cards linked. On the live site those
+ * cards go nowhere; see src/cms/clinic-cards.ts.
  *
  * `build.format: 'file'` turns `/clinics/skin` into `clinics/skin.html`, which
  * is what the live site serves and what `npm run verify` looks for. Do not
@@ -29,10 +35,11 @@
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import manifest from '../data/pages.json';
+import { store } from '../lib/cms';
+import { linkClinicCards } from '../cms/clinic-cards';
 
 export function getStaticPaths() {
   return Object.entries(manifest.pages)
-    // `search` has its own route file: it is the one page rendered on request.
     .filter(
       ([slug, page]) => !page.template && slug !== 'home' && slug !== '404' && slug !== 'search',
     )
@@ -44,6 +51,19 @@ export function getStaticPaths() {
 }
 
 const { slug } = Astro.props as { slug: string };
+
+const fragments = import.meta.glob<string>('../html/main.clinics__*.html', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+});
+
+let body: string | undefined;
+if (slug.startsWith('clinics__')) {
+  const main = fragments[`../html/main.${slug}.html`];
+  if (main === undefined) throw new Error(`missing fragment main.${slug}.html`);
+  body = linkClinicCards(slug, main, await store());
+}
 ---
 
-<BaseLayout slug={slug} />
+<BaseLayout slug={slug} body={body} />

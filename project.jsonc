@@ -20,7 +20,7 @@
 		"siteId": "62296a1920ec667f814208e2"
 	},
 	"sanity": {
-		"projectId": "1imswpwr",
+		"projectId": "otjlyor87",
 		"dataset": "production",
 		"studioHost": "pd",
 		// Sanity versions its API by URL path segment, so this cannot be empty.
