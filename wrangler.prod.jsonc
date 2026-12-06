@@ -13,17 +13,22 @@
 	"name": "site-pd",
 	"account_id": "9095ee3415dc7ee4e497da2a3c8d1992", // Sygnal
 	"compatibility_date": "2026-11-10",
-
 	// The adapter's server entry. Already bundled by the build, hence no_bundle.
 	"main": "./web/dist/server/entry.mjs",
 	"no_bundle": true,
-	"rules": [{ "type": "ESModule", "globs": ["**/*.js", "**/*.mjs"] }],
+	"rules": [
+		{
+			"type": "ESModule",
+			"globs": [
+				"**/*.js",
+				"**/*.mjs"
+			]
+		}
+	],
 	"upload_source_maps": true,
-
 	"assets": {
 		"binding": "ASSETS",
 		"directory": "./web/dist/client"
-
 		// `not_found_handling` IS DELIBERATELY ABSENT.
 		//
 		// "404-page" is answered by the asset layer BEFORE the Worker runs, and
@@ -32,33 +37,48 @@
 		// 404 page for every search. Without it, an unmatched path reaches the
 		// Worker, which renders /search or the ported 404 page with a real 404.
 	},
-
 	// Declared by the adapter. Neither is used by this site's own code; they are
 	// carried because the adapter's runtime expects the bindings to exist.
 	// The KV namespace has no id on purpose: Wrangler provisions it on first
 	// deploy.
-	"kv_namespaces": [{ "binding": "SESSION" }],
-	"images": { "binding": "IMAGES" },
-
-	"observability": { "enabled": true },
-
+	"kv_namespaces": [
+		{
+			"binding": "SESSION",
+			"id": "6ff541996ac74596bc584b89737dd41a"
+		}
+	],
+	"images": {
+		"binding": "IMAGES"
+	},
+	"observability": {
+		"enabled": true
+	},
 	// Review on the *.workers.dev URL first.
 	"workers_dev": true,
-
-	// ── THE ROUTE IS COMMENTED OUT ON PURPOSE ──────────────────────────────────
-	//
-	// Attaching a custom domain takes that hostname the moment the deploy
-	// succeeds and replaces whatever DNS record serves it today. THAT IS THE
-	// CUT-OVER from Webflow. To cut over, add a comma after `"workers_dev": true`
-	// above and uncomment:
-	
 	"routes": [
-		{ "pattern": "pd.sygnal.cloud", "custom_domain": true }, 
-//		{ "pattern": "www.ponsonbydoctors.co.nz", "custom_domain": true }
+		// STAGING, on Sygnal's own zone.
+		//
+		// A ZONE ROUTE, NOT A CUSTOM DOMAIN, and that is load-bearing. The
+		// sygnal.cloud zone has a wildcard handler in front of every subdomain: any
+		// hostname with nothing more specific answers a bare 9-byte "Not found".
+		// Attached as a custom domain, this Worker sat BEHIND that handler and was
+		// never reached — the deploy succeeded and every URL 404'd. A route with a
+		// more specific pattern than the wildcard wins, so the request comes here.
+		{
+			"pattern": "pd.sygnal.cloud/*",
+			"zone_name": "sygnal.cloud"
+		}
+
+		// PRODUCTION — commented out on purpose. Uncommenting it IS THE CUT-OVER
+		// from Webflow: a custom domain takes the hostname the moment the deploy
+		// succeeds and replaces the DNS record that serves it today. Add a comma
+		// after the staging entry above, and set `workers_dev` to false.
+		//
+		// { "pattern": "www.ponsonbydoctors.co.nz", "custom_domain": true }
+		//
+		// This is the only valid production hostname (PM, 2026-12-06). The apex and
+		// the two `.nz` hostnames the Webflow site also answered on are not
+		// attached here; whether they redirect to it is configured outside this
+		// file.
 	]
-	
-	// THIS IS THE ONLY VALID ROUTE (PM, 2026-12-06). The Worker serves the
-	// canonical host and nothing else. The apex and the two `.nz` hostnames the
-	// Webflow site also answered on are NOT attached here; whether they redirect
-	// to this host is DNS/redirect configuration outside this file.
 }
