@@ -30,6 +30,9 @@
  *
  * /staff loses one Designer-only CSS rule; see STAFF_DESIGNER_RULE below.
  *
+ * /contact gains the spam-trap fields its form endpoint expects; see
+ * withSpamTraps below.
+ *
  * `build.format: 'file'` turns `/clinics/skin` into `clinics/skin.html`, which
  * is what the live site serves and what `npm run verify` looks for. Do not
  * switch to `'directory'`: it would make every ported URL a redirect to a
@@ -54,7 +57,7 @@ export function getStaticPaths() {
 
 const { slug } = Astro.props as { slug: string };
 
-const fragments = import.meta.glob<string>('../html/main.{clinics__*,staff}.html', {
+const fragments = import.meta.glob<string>('../html/main.{clinics__*,staff,contact}.html', {
   query: '?raw',
   import: 'default',
   eager: true,
@@ -79,7 +82,67 @@ const fragments = import.meta.glob<string>('../html/main.{clinics__*,staff}.html
 const STAFF_DESIGNER_RULE =
   /html:not\(\[data-wf-domain\]\)\s*\[wfu-switch-case\]\s*\{[^}]*\}\s*/;
 
+/**
+ * ── /contact: THE SPAM TRAPS WEBFLOW'S MARKUP DOES NOT CARRY ──────────────
+ *
+ * The contact form posts to a Sygnal Studio form endpoint. Studio scores a
+ * submission on two fields the Webflow form was never given, so without them
+ * both checks are silently off and only content scoring stands between a bot
+ * and the inbox:
+ *
+ *   the honeypot   a text input no person can see or reach. Anything that
+ *                  fills it is filed as spam outright.
+ *   `_ts`          when the page was rendered, in ms. A submission that
+ *                  arrives sooner than the form's minimum delay is scored as
+ *                  a script.
+ *
+ * Injected here rather than written into `main.contact.html` so the fragment
+ * stays the verbatim Webflow body and a re-extract cannot drop them.
+ *
+ * THE HONEYPOT NAME MUST EQUAL THE FORM'S SETTING IN STUDIO, character for
+ * character. A mismatch does not error: the trap becomes an ordinary field,
+ * bots fill it, nothing is caught, and its value is stored as data.
+ *
+ * It is moved off-screen, NOT `display:none` or `hidden` — bots skip fields
+ * the browser reports as hidden. `tabindex`, `autocomplete` and `aria-hidden`
+ * keep keyboard, autofill and screen-reader users out of it. It must never
+ * gain a label, a placeholder or `required`: each invites a person to fill it.
+ *
+ * `_ts` IS STAMPED BY THE INLINE SCRIPT, IN THE BROWSER. Never give the input
+ * a value here: this file runs at build time, so the timestamp would be baked
+ * into the HTML and every submission would read as days old. That fails
+ * quietly — the timing check simply stops firing.
+ *
+ * The SA5 form handler sends `new FormData(form)`, so both fields travel with
+ * the post without it knowing about them.
+ *
+ * It throws when the form is not found, because a re-extract that moved the
+ * form to another endpoint would otherwise ship it untrapped with nothing
+ * failing.
+ */
+const STUDIO_FORM_OPEN =
+  /<form\b[^>]*\baction="https:\/\/studio\.sygnal\.com\/api\/forms\/submit\/[^"]+"[^>]*>/;
+const HONEYPOT_FIELD = '_gotcha';
+const SPAM_TRAPS =
+  `<input type="text" name="${HONEYPOT_FIELD}" tabindex="-1" autocomplete="off" aria-hidden="true" ` +
+  `style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"/>` +
+  `<input type="hidden" name="_ts"/>` +
+  `<script>document.currentScript.previousElementSibling.value = Date.now();</` +
+  `script>`;
+
+const withSpamTraps = (main: string): string => {
+  if (!STUDIO_FORM_OPEN.test(main)) {
+    throw new Error('main.contact.html: no form posting to the Studio endpoint was found');
+  }
+  return main.replace(STUDIO_FORM_OPEN, (open) => open + SPAM_TRAPS);
+};
+
 let body: string | undefined;
+if (slug === 'contact') {
+  const main = fragments['../html/main.contact.html'];
+  if (main === undefined) throw new Error('missing fragment main.contact.html');
+  body = withSpamTraps(main);
+}
 if (slug === 'staff') {
   const main = fragments['../html/main.staff.html'];
   if (main === undefined) throw new Error('missing fragment main.staff.html');
