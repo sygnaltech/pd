@@ -73,7 +73,8 @@
  * tight against the panel's edge. The right padding is 44px, not 30, to clear
  * the close button in the panel's corner, which is a bare X with no fill. On
  * opening, focus goes to the panel and not to the X, so the X shows no focus
- * ring until somebody tabs to it. And
+ * ring until somebody tabs to it. Below 768px, where the X lies over the
+ * image, it is white with a shadow so it reads on any photograph. And
  * below 768px the
  * image goes above the text and the headings are smaller: the Webflow rules
  * have no narrow layout of their own, only a fixed 650px width.
@@ -95,8 +96,10 @@ const STYLE =
   `.spop_panel{position:relative;display:flex;flex-direction:column;width:100%;max-width:440px;max-height:100%;` +
   `overflow:hidden;border-radius:10px;background-color:var(--white);cursor:auto;box-shadow:1px 0 18px #0003}` +
   `.spop_close{position:absolute;top:8px;right:8px;z-index:1;width:32px;height:32px;padding:6px;border:0;` +
-  `border-radius:8px;background-color:transparent;color:var(--heading-black);line-height:0;cursor:pointer}` +
-  `.spop_close:hover{color:var(--primary-color)}` +
+  `border-radius:8px;background-color:transparent;color:var(--white);line-height:0;cursor:pointer;` +
+  `filter:drop-shadow(0 0 2px #000c)}` +
+  `.spop_plain .spop_close{color:var(--heading-black);filter:none}` +
+  `.spop_plain .spop_close:hover{color:var(--primary-color)}` +
   `.spop_close:focus,.spop_panel:focus{outline:none}` +
   `.spop_close:focus-visible{outline:2px solid var(--primary-color);outline-offset:1px}` +
   `.spop_close svg{display:block;width:20px;height:20px}` +
@@ -113,6 +116,8 @@ const STYLE =
   `@media screen and (min-width:768px){` +
   `.spop{padding:25px}` +
   `.spop_panel{flex-direction:row;max-width:650px;max-height:80svh}` +
+  `.spop_close{color:var(--heading-black);filter:none}` +
+  `.spop_close:hover{color:var(--primary-color)}` +
   `.spop_side{width:40%;height:auto}` +
   `.spop_body{display:flex;flex-direction:column;justify-content:space-between;padding:32px 44px 40px 40px}` +
   `.spop_plain .spop_body{padding-top:32px}` +
