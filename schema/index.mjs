@@ -196,7 +196,11 @@ function fieldFor([, name, kind, title, extra = {}]) {
     case 'number':
       return { ...base, type: 'number' };
     case 'boolean':
-      return { ...base, type: 'boolean' };
+      return {
+        ...base,
+        type: 'boolean',
+        ...(extra.initial === undefined ? {} : { initialValue: extra.initial }),
+      };
     case 'datetime':
       return { ...base, type: 'datetime' };
     case 'option':

@@ -37,6 +37,9 @@
  * /services lists the clinics as tiles in place of the filterable service
  * list; see src/cms/clinic-tiles.ts.
  *
+ * /enrol/start shows a message in place of its enrolment form while enrolment
+ * is switched off in Sanity; see src/cms/enrolment.ts.
+ *
  * `build.format: 'file'` turns `/clinics/skin` into `clinics/skin.html`, which
  * is what the live site serves and what `npm run verify` looks for. Do not
  * switch to `'directory'`: it would make every ported URL a redirect to a
@@ -45,6 +48,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import manifest from '../data/pages.json';
 import { clinicTiles } from '../cms/clinic-tiles';
+import { enrolmentBody } from '../cms/enrolment';
+import { store } from '../lib/cms';
 
 export function getStaticPaths() {
   return Object.entries(manifest.pages)
@@ -66,7 +71,7 @@ export function getStaticPaths() {
 const { slug } = Astro.props as { slug: string };
 
 const fragments = import.meta.glob<string>(
-  '../html/{main.{staff,contact,services,home},nav}.html',
+  '../html/{main.{staff,contact,services,home,enrol__start},nav}.html',
   {
     query: '?raw',
     import: 'default',
@@ -170,6 +175,11 @@ if (slug === 'services') {
   if (nav === undefined) throw new Error('missing fragment nav.html');
   if (home === undefined) throw new Error('missing fragment main.home.html');
   body = clinicTiles(main, nav, home);
+}
+if (slug === 'enrol__start') {
+  const main = fragments['../html/main.enrol__start.html'];
+  if (main === undefined) throw new Error('missing fragment main.enrol__start.html');
+  body = enrolmentBody(main, await store());
 }
 ---
 

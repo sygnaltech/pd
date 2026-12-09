@@ -1,0 +1,50 @@
+---
+id: 7hXc2Rk9PvTqLm4BnWz6Yd
+title: "Enrolment Switch"
+format-version: 2
+date: 2026-12-10
+---
+
+# Enrolment Switch
+
+Online enrolment can be switched off in Sanity. While it is off, `/enrol/start` shows a message where the enrolment form was.
+
+The switch is read at build time by [`web/src/cms/enrolment.ts`](../web/src/cms/enrolment.ts), called from [`web/src/pages/[...slug].astro`](../web/src/pages/[...slug].astro).
+
+## The setting
+
+A document type of its own, **Site settings**, declared under `NATIVE` in [`schema/model.mjs`](../schema/model.mjs).
+
+| Field | Purpose |
+| --- | --- |
+| Name | A label for the document. Not shown on the site. |
+| Online enrolment open? | On: the form is shown. Off: the message is shown instead. |
+| Message shown while enrolment is closed | Rich text. Left empty, the page says that online enrolment is currently unavailable. |
+
+There must be one Site settings document and no more. The build stops with an error if it finds two.
+
+Until a Site settings document exists, and for one that has never touched the switch, enrolment is open.
+
+## Switching enrolment off
+
+1. Open **Site settings** in the Studio. Create the document if there is none, and give it a name.
+2. Turn **Online enrolment open?** off.
+3. Optionally write the message.
+4. Publish, then rebuild and deploy the site.
+
+> [!IMPORTANT]
+> The page is static. The switch does nothing on the site until the next build and deploy, in either direction.
+
+Switching it back on is the same steps with the switch on.
+
+## What changes on the page
+
+Only `/enrol/start`, and only the form.
+
+- The form's embed is removed from the page, not hidden. It cannot be loaded or submitted while enrolment is off.
+- The message appears in its place, in a card.
+- The rest of the page is unchanged. Its "Let's begin" button still scrolls down, and now arrives at the message.
+
+`/enrol` and the other enrolment pages are not affected by the switch.
+
+For a notice that needs no build, use a pop-up; see [Pop-ups](popups.hd). A pop-up informs but does not remove the form.

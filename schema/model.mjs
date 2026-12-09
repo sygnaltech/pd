@@ -373,6 +373,25 @@ export const NATIVE = {
       [null, 'order', 'number', 'Order'],
     ],
   },
+
+  /**
+   * SITE SETTINGS. Switches for the site as a whole, which belong to no
+   * collection. ONE document of this type is expected; the build refuses two,
+   * because nothing could say which of them is in force.
+   *
+   * `enrolmentOpen` decides whether /enrol/start shows the enrolment form or a
+   * message in its place; see web/src/cms/enrolment.ts. It is ON for a document
+   * that has never set it, and with no settings document at all, so nothing
+   * about the site changes until somebody switches it off.
+   */
+  siteSettings: {
+    title: 'Site settings',
+    path: null,
+    fields: [
+      [null, 'enrolmentOpen', 'boolean', 'Online enrolment open?', { initial: true }],
+      [null, 'enrolmentClosedMessage', 'rich', 'Message shown while enrolment is closed'],
+    ],
+  },
 };
 
 /** Fields added to a Webflow-born type. Keyed by that type's name. */
