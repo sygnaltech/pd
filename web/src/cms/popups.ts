@@ -57,8 +57,22 @@
  * ── WHERE IT GOES ─────────────────────────────────────────────────────────
  *
  * On every page that has the site's nav. The two standalone report pages have
- * no shell and get no pop-up; see BaseLayout. Its backdrop and panel follow
- * the search overlay's (src/cms/search-overlay.ts), and it sits above it.
+ * no shell and get no pop-up; see BaseLayout. It sits above the search
+ * overlay (src/cms/search-overlay.ts) and shares its backdrop colour.
+ *
+ * ── THE PANEL IS WEBFLOW'S MODAL, BY ITS OWN NUMBERS ──────────────────────
+ *
+ * From 768px up the panel is the Webflow modal's dimensions, read out of the
+ * ported stylesheet's `.modal*` rules: 650px wide, 10px corners, the image a
+ * 40% column on the left, the content padded 20/30/40/40 and capped at 80svh.
+ * The body carries Webflow's own `modal_rtb` class and the buttons
+ * `modal_button`, so headings, lists, quotes and buttons take the original
+ * rules straight from the stylesheet rather than a copy of them here.
+ *
+ * Two departures. The right padding is 44px, not 30, to clear the close
+ * button in the panel's corner. And below 768px the
+ * image goes above the text and the headings are smaller: the Webflow rules
+ * have no narrow layout of their own, only a fixed 650px width.
  *
  * THE WEBFLOW MODAL LIBRARY IS STILL LOADED by head-custom.html, and the nav
  * still carries its empty list. Both are the verbatim port and do nothing.
@@ -75,35 +89,37 @@ const STYLE =
   `padding:16px;background-color:#074b7ecc;cursor:pointer}` +
   `.spop[hidden],.spop [hidden]{display:none!important}` +
   `.spop_panel{position:relative;display:flex;flex-direction:column;width:100%;max-width:440px;max-height:100%;` +
-  `overflow:hidden;border-radius:20px;background-color:var(--white);cursor:auto;box-shadow:1px 0 18px #0003}` +
-  `.spop_close{position:absolute;top:12px;right:12px;z-index:1;width:40px;height:40px;padding:8px;border:0;` +
-  `border-radius:12px;background-color:var(--primary-color);color:var(--white);line-height:0;cursor:pointer}` +
-  `.spop_close svg{display:block;width:24px;height:24px}` +
-  `.spop_image{flex:none;display:block;width:100%;height:180px;object-fit:cover}` +
-  `.spop_body{flex:1;min-height:0;overflow-y:auto;padding:24px 20px;color:var(--heading-black)}` +
-  `.spop_panel.spop_plain .spop_body{padding-top:60px}` +
+  `overflow:hidden;border-radius:10px;background-color:var(--white);cursor:auto;box-shadow:1px 0 18px #0003}` +
+  `.spop_close{position:absolute;top:8px;right:8px;z-index:1;width:32px;height:32px;padding:6px;border:0;` +
+  `border-radius:8px;background-color:var(--primary-color);color:var(--white);line-height:0;cursor:pointer}` +
+  `.spop_close svg{display:block;width:20px;height:20px}` +
+  `.spop_side{flex:none;position:relative;height:180px}` +
+  `.spop_plain .spop_side{display:none}` +
+  `.spop_image{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}` +
+  `.spop_body{flex:1;min-height:0;overflow-y:auto;padding:20px 20px 28px;color:var(--heading-black)}` +
+  `.spop_plain .spop_body{padding-top:48px}` +
   `.spop_content>:first-child{margin-top:0}` +
-  `.spop_content>:last-child{margin-bottom:0}` +
-  `.spop_content h1{font-size:28px;line-height:1.2}` +
-  `.spop_content h2{font-size:22px;line-height:1.25}` +
-  `.spop_content h3{font-size:18px;line-height:1.3}` +
-  `.spop_buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}` +
-  `.spop_buttons .button{text-align:center}` +
+  `.spop_content.modal_rtb h1{font-size:30px;line-height:1.15}` +
+  `.spop_content.modal_rtb h2{font-size:24px;line-height:1.2}` +
+  `.spop_buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}` +
+  `.spop_buttons .modal_button{text-align:center}` +
   `@media screen and (min-width:768px){` +
-  `.spop{padding:24px}` +
-  `.spop_panel{flex-direction:row;max-width:820px}` +
-  `.spop_panel.spop_plain{max-width:560px}` +
-  `.spop_image{width:42%;height:auto;min-height:320px}` +
-  `.spop_body{padding:40px 64px 40px 36px}` +
-  `.spop_panel.spop_plain .spop_body{padding-top:40px}}` +
+  `.spop{padding:25px}` +
+  `.spop_panel{flex-direction:row;max-width:650px;max-height:80svh}` +
+  `.spop_side{width:40%;height:auto}` +
+  `.spop_body{display:flex;flex-direction:column;justify-content:space-between;padding:20px 44px 40px 40px}` +
+  `.spop_plain .spop_body{padding-top:20px}` +
+  `.spop_content.modal_rtb h1{font-size:42px;line-height:2.6rem}` +
+  `.spop_content.modal_rtb h2{font-size:32px;line-height:2rem}}` +
   `</style>`;
 
 const MARKUP =
   `<div class="spop" hidden>` +
   `<div class="spop_panel" role="dialog" aria-modal="true" aria-label="Notice">` +
   `<button type="button" class="spop_close" aria-label="Close">${CLOSE_ICON}</button>` +
-  `<img class="spop_image" alt="" hidden/>` +
-  `<div class="spop_body"><div class="spop_content"></div><div class="spop_buttons" hidden></div></div>` +
+  `<div class="spop_side"><img class="spop_image" alt="" hidden/></div>` +
+  `<div class="spop_body"><div class="spop_content modal_rtb w-richtext"></div>` +
+  `<div class="spop_buttons" hidden></div></div>` +
   `</div></div>`;
 
 const script = (endpoint: string): string =>
@@ -131,7 +147,7 @@ const script = (endpoint: string): string =>
   `else{image.hidden=true;panel.classList.add('spop_plain');}` +
   `buttons.textContent='';` +
   `(p.buttons||[]).forEach(function(b,i){if(!b||!b.url)return;` +
-  `var a=document.createElement('a');a.className='button w-button';a.href=b.url;` +
+  `var a=document.createElement('a');a.className='modal_button w-button';a.href=b.url;` +
   `a.textContent=b.label||b.url;a.addEventListener('click',remember);buttons.appendChild(a);});` +
   `buttons.hidden=!buttons.children.length;` +
   `before=document.activeElement;o.hidden=false;` +
