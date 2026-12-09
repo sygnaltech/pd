@@ -3,8 +3,8 @@
  *
  * THIS IS A DELIBERATE DEPARTURE FROM THE LIVE SITE.
  *
- * One full-screen overlay holds a search box and the list of clinics. Two
- * things open it:
+ * One modal overlay holds a search box and the list of clinics. Two things
+ * open it:
  *
  *   the appointment button   at every width. On Webflow it is a plain link to
  *                            /services; here it opens the overlay, so "make an
@@ -45,8 +45,14 @@
  * THE SEARCH BUTTON FOLLOWS THE HAMBURGER IN THE MARKUP because both float
  * right, and the later of two right floats is the one that lands on the left.
  *
- * From 768px up the overlay's content is held to a centred column, so the
- * clinic list does not sit against the left edge of a wide screen.
+ * IT IS A MODAL, NOT A FULL-SCREEN PAGE. A panel sits on a dimmed backdrop, and
+ * the backdrop is the big exit: a click or tap anywhere outside the panel
+ * closes it, as do the X and Escape. The panel is only as tall as its content
+ * and keeps a margin on every side at every width, so there is always backdrop
+ * to hit — on a phone too. A long result list scrolls inside the panel.
+ *
+ * The close test is `e.target === the backdrop`, not "outside the panel": a
+ * click that starts on a result and bubbles up must not close it.
  *
  * Every pattern throws when it stops matching, because a re-extract that
  * reworded the nav would otherwise ship a button that opens nothing — or a
@@ -89,16 +95,20 @@ const STYLE =
   `@media screen and (max-width:767px){` +
   `#${SEARCH_ITEM_ID}{display:none}` +
   `.msearch_open{display:block;float:right;margin-right:10px}}` +
-  `.msearch{position:fixed;inset:0;z-index:10000;display:flex;flex-direction:column;` +
-  `background-color:var(--light-background)}` +
+  `.msearch{position:fixed;inset:0;z-index:10000;display:flex;justify-content:center;align-items:flex-start;` +
+  `padding:16px;background-color:#074b7ecc;cursor:pointer}` +
   `.msearch[hidden],.msearch [hidden]{display:none!important}` +
+  `.msearch_panel{display:flex;flex-direction:column;width:100%;max-width:560px;max-height:100%;` +
+  `overflow:hidden;border-radius:20px;background-color:var(--light-background);cursor:auto;` +
+  `box-shadow:1px 0 18px #0003}` +
   `.msearch_bar{display:flex;align-items:center;gap:10px;padding:16px 20px;border-bottom:1px solid #1414141c}` +
   `.msearch_form{flex:1;margin:0}` +
   `.msearch_input.w-input{height:48px;margin-bottom:0;font-size:16px}` +
-  `.msearch_body{flex:1;overflow-y:auto;padding:20px 20px 32px}` +
+  `.msearch_body{flex:1;min-height:0;overflow-y:auto;padding:20px 20px 24px}` +
   `@media screen and (min-width:768px){` +
-  `.msearch_bar{padding:24px max(20px,calc(50% - 360px))}` +
-  `.msearch_body{padding:28px max(20px,calc(50% - 360px)) 48px}}` +
+  `.msearch{padding:8vh 24px 24px}` +
+  `.msearch_bar{padding:20px 28px}` +
+  `.msearch_body{padding:24px 28px 28px}}` +
   `.msearch_group .header_section-heading{margin-bottom:8px}` +
   `.msearch_group+.msearch_group{margin-top:20px}` +
   `.msearch_clinic{display:flex;align-items:center;gap:14px;padding:8px 0;color:var(--heading-black);` +
@@ -137,6 +147,7 @@ const SCRIPT =
   `if(site)site.addEventListener('click',function(e){e.preventDefault();input.form.submit();});` +
   `openers.forEach(function(b){b.addEventListener('click',show);});` +
   `close.addEventListener('click',hide);` +
+  `o.addEventListener('click',function(e){if(e.target===o)hide();});` +
   `input.addEventListener('input',filter);` +
   `document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!o.hidden)hide();});` +
   `})();</` +
@@ -186,7 +197,8 @@ export function withSearchOverlay(nav: string, home: string): string {
     `${icon}</button>`;
 
   const overlay =
-    `<div class="msearch" role="dialog" aria-modal="true" aria-label="Search" hidden>` +
+    `<div class="msearch" hidden>` +
+    `<div class="msearch_panel" role="dialog" aria-modal="true" aria-label="Search">` +
     `<div class="msearch_bar">` +
     `<form action="/search" method="get" role="search" class="msearch_form">` +
     `<input class="text-field-2 w-input msearch_input" type="search" name="query" maxlength="256" ` +
@@ -199,7 +211,7 @@ export function withSearchOverlay(nav: string, home: string): string {
     `<h2 class="header_section-heading">Our Clinics</h2>${clinics}</div>` +
     `<div class="msearch_group" data-ms-group="services" hidden>` +
     `<h2 class="header_section-heading">Services</h2>${services}</div>` +
-    `</div></div>`;
+    `</div></div></div>`;
 
   return nav
     .replace(HAMBURGER, () => HAMBURGER + searchButton)
