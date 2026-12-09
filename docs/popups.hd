@@ -52,4 +52,7 @@ Removing either value removes the embed from every page at the next build.
 
 The Webflow site's Modals and Alerts collections were migrated to Sanity as `modal` and `alert` documents. Nothing on the site reads them. They are kept as a record of past wording; a pop-up to be shown again is recreated in Studio.
 
-The Webflow modal library is still loaded by the ported page head, and the nav still carries its empty list. Both are part of the verbatim port and do nothing.
+The Webflow modal library is still loaded by the ported page head, and is still in use. The nav's Modals list is empty and shows nothing, but some pages carry modals of their own that the library opens. `/enrol/start` has two: a notice that opens a second after the page loads, and an eligibility modal opened from a link in the copy.
+
+> [!NOTE]
+> Those are part of the ported page, not pop-ups, and are not managed in Studio. On a page that has one, it and a Studio pop-up can both open, one over the other.

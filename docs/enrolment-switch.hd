@@ -43,6 +43,7 @@ Only `/enrol/start`, and only the form.
 
 - The form's embed is removed from the page, not hidden. It cannot be loaded or submitted while enrolment is off.
 - The message appears in its place, in a card.
+- The page's own notice about the mandatory first consultation, which opens a second after the page loads and ends in a "Continue" button into the form, is removed with it.
 - The rest of the page is unchanged. Its "Let's begin" button still scrolls down, and now arrives at the message.
 
 `/enrol` and the other enrolment pages are not affected by the switch.

@@ -79,8 +79,12 @@
  * image goes above the text and the headings are smaller: the Webflow rules
  * have no narrow layout of their own, only a fixed 650px width.
  *
- * THE WEBFLOW MODAL LIBRARY IS STILL LOADED by head-custom.html, and the nav
- * still carries its empty list. Both are the verbatim port and do nothing.
+ * THE WEBFLOW MODAL LIBRARY IS STILL LOADED by head-custom.html, AND IT IS
+ * STILL IN USE. The nav's Modals list is empty and shows nothing, but pages
+ * carry modals of their own that the library opens: /enrol/start has a notice
+ * on a timer and an eligibility modal opened from a link. Those are part of
+ * the ported page, not pop-ups, and Studio knows nothing of them. On a page
+ * that has one, it and a Studio pop-up can both open.
  */
 import project from '../lib/project';
 

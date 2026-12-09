@@ -34,6 +34,16 @@
  * The `#form` anchor is kept, because the page's "Let's begin" button scrolls
  * to it. It now arrives at the message.
  *
+ * ── CLOSED ALSO REMOVES THE PAGE'S OWN NOTICE ─────────────────────────────
+ *
+ * A second after it loads, the page opens a modal telling a new patient what
+ * enrolling involves: a mandatory first consultation and its fee, with a
+ * "Continue" button into the form. With no form to continue to it is wrong,
+ * and it sat on top of the closed message. It is taken out with the form.
+ *
+ * The eligibility modal, opened from a link in the page's copy, is left: it
+ * is reference material a visitor asks for, not a step in enrolling.
+ *
  * ── THE MESSAGE ───────────────────────────────────────────────────────────
  *
  * The setting's own rich text, where it has any; a plain line otherwise, so
@@ -49,9 +59,13 @@
  * and nothing failing.
  */
 import { rich, type Doc, type Store } from '../lib/cms';
+import { Tpl } from '../lib/tpl';
 
 const FORM =
   /(<div id="form">)<div class="w-embed w-iframe w-script"><iframe\b[\s\S]*?<\/iframe>[\s\S]*?<\/script><\/div>(<\/div>)(?=<div class="section-clinics">)/;
+
+/** The page's "before you enrol" notice, shown by the Webflow modal library on a timer. */
+const NOTICE_MODAL = '[wfu-modal="notice"][wfu-modal-trigger-timer]';
 
 const DEFAULT_MESSAGE = '<p>Online enrolment is currently unavailable.</p>';
 
@@ -88,10 +102,16 @@ export function enrolmentBody(main: string, cms: Store): string {
   if (enrolmentOpen(cms)) return main;
 
   const message = rich(siteSettings(cms)?.enrolmentClosedMessage).trim() || DEFAULT_MESSAGE;
-  return main.replace(
+  const closed = main.replace(
     FORM,
     (_m, open: string, close: string) =>
       `${open}<div class="enrol-closed"><div class="enrol-closed_card w-richtext">${message}</div></div>` +
       `${STYLE}${close}`,
   );
+
+  // The page's own notice, which opens a second after it loads. `one` throws
+  // if it is not there, or if there is more than one.
+  const t = new Tpl('enrol__start', closed);
+  t.one(NOTICE_MODAL).remove();
+  return t.toString();
 }
