@@ -353,6 +353,25 @@ const canonical = new URL(page.path, SITE_ORIGIN).href;
     */}
     <Fragment set:html={headCustom} />
     <Fragment set:html={filterAlternates(headExtra)} />
+
+    {/*
+      THE HERO'S TWO BUTTONS NEED A GAP.
+      On / and /consult the first hero slide carries "Book an appointment" and
+      "Enrol with us" as the two variations of a Webflow Optimize experiment.
+      Webflow showed a visitor one of them; without its script both render, and
+      their wrappers are `display:contents`, so the two buttons sit flush
+      against each other with no whitespace between them.
+      Making the wrapper a wrapping flex row gives one gap that holds both side
+      by side and when the second button wraps under the first. A hero with a
+      single button, which is every other slide, looks exactly as it did.
+    */}
+    <style is:inline>
+      .hero-content-button {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+    </style>
   </head>
 
   <body set:html={body} />
