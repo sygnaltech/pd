@@ -126,6 +126,10 @@ if (main === undefined) {
  * > and it needs an explicit answer before going live — hide the switcher, or
  * > point those two at Webflow. Both are a one-line change here, which is the
  * > whole reason the hrefs were markered rather than baked in.
+ * >
+ * > ANSWERED FOR NOW BY HIDING IT: see SHOW_LOCALE_SWITCHER below. While that
+ * > is false the nav carries no locale markers and this substitution is a
+ * > no-op.
  */
 const LOCALE_PREFIX: Record<string, string> = { en: '', zh: '/zh', ko: '/ko' };
 
@@ -134,6 +138,60 @@ const withLocales = (html: string): string =>
     /\{\{wf:locale:([a-z-]+)\}\}/g,
     (_m, iso: string) => `${LOCALE_PREFIX[iso] ?? ''}${page.path === '/' ? '' : page.path}` || '/',
   );
+
+/**
+ * ── THE LANGUAGE SWITCHER IS SUPPRESSED, NOT DELETED ──────────────────────
+ *
+ * The top bar is four columns on Webflow: call us, hours, search, language.
+ * The language column is left out of the built page for now, and the other
+ * three share the bar's width evenly.
+ *
+ * `SHOW_LOCALE_SWITCHER` IS THE WHOLE SWITCH. Set it to true and the bar is
+ * Webflow's four columns again, byte for byte — `nav.html` still carries the
+ * switcher and nothing here edits it.
+ *
+ * It is REMOVED from the output rather than hidden with CSS, because its zh and
+ * ko links point at pages this build does not produce (see the note on
+ * LOCALE_PREFIX above). A hidden link is still a link to a crawler.
+ *
+ * The style block that takes its place does two things:
+ *
+ *   768px and up    three equal columns instead of four, stretched to the
+ *                   container. The stylesheet shrink-wraps the bar to its
+ *                   content, which four columns happened to fill and three
+ *                   do not.
+ *   767px and down  the bar is already two columns there, so the search item
+ *                   would sit alone beside an empty cell; it spans the row
+ *                   instead. It is addressed by its id because the stylesheet
+ *                   places it by id below 480px, and a class cannot outrank
+ *                   that.
+ *
+ * Both patterns throw when they stop matching, because a re-extract that
+ * reworded the bar would otherwise bring the switcher back with nothing
+ * failing.
+ */
+const SHOW_LOCALE_SWITCHER = false;
+
+const LOCALE_SWITCHER =
+  /<div id="w-node-[^"]+" class="top-bar-contact-item v2"><div class="header-text-styled is-lang\b[\s\S]*?<\/nav><\/div><\/div><\/div><\/div>(?=<\/div><\/div><div class="header_sep">)/;
+const SEARCH_ITEM_ID = 'w-node-f520b5f5-238e-57ac-cd3c-746a23ebab04-73767b5e';
+
+const THREE_COLUMN_BAR_STYLE =
+  `<style>` +
+  `@media screen and (min-width:768px){.header_contact-wrapper{grid-template-columns:1fr 1fr 1fr;justify-self:stretch;width:100%}}` +
+  `@media screen and (max-width:767px){#${SEARCH_ITEM_ID}{grid-column:1/-1}}` +
+  `</style>`;
+
+const withLocaleSwitcher = (html: string): string => {
+  if (SHOW_LOCALE_SWITCHER) return html;
+  if (!LOCALE_SWITCHER.test(html)) {
+    throw new Error('nav.html: the top bar language switcher was not found');
+  }
+  if (!html.includes(`id="${SEARCH_ITEM_ID}"`)) {
+    throw new Error('nav.html: the top bar search item was not found');
+  }
+  return html.replace(LOCALE_SWITCHER, () => THREE_COLUMN_BAR_STYLE);
+};
 
 /**
  * ── THE APPOINTMENT BUTTON OPENS A CLINIC MENU ────────────────────────────
@@ -210,7 +268,7 @@ const withAppointmentMenu = (html: string): string => {
  */
 const body = withLocales(
   main
-    .replace('<!--wf:nav-->', withLocales(withAppointmentMenu(nav)))
+    .replace('<!--wf:nav-->', withLocales(withAppointmentMenu(withLocaleSwitcher(nav))))
     .replace('<!--wf:footer-->', footer),
 );
 
