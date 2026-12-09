@@ -45,6 +45,12 @@
  * Runs AFTER `linkClinicCards`. A card is tied to its Service by the link that
  * step gave it, so the name-matching rule lives in one place.
  *
+ * THE SCRIPT LOOKS THE CARDS UP ON EACH CLICK, NOT WHEN IT STARTS. It sits
+ * inside the row, and the row is above the list, so when the browser runs it
+ * the cards have not been parsed yet. Collecting them up front collected
+ * nothing: the tabs changed colour and filtered no cards at all, which is how
+ * the first version shipped.
+ *
  * The buttons reuse the Cosmetic page's own button classes, which every clinic
  * page's stylesheet already carries. They are `div`s there too; `role`,
  * `tabindex` and the key handler are what make them operable from a keyboard.
@@ -65,9 +71,9 @@ const SCRIPT =
   `<script>(function(){` +
   `var group=document.currentScript.closest('[data-tag-filter]');` +
   `var tabs=[].slice.call(group.querySelectorAll('[data-tag]'));` +
-  `var cards=[].slice.call(document.querySelectorAll('[data-tags]'));` +
   `function pick(tab){` +
   `var tag=tab.getAttribute('data-tag');` +
+  `var cards=[].slice.call(document.querySelectorAll('[data-tags]'));` +
   `tabs.forEach(function(t){var on=t===tab;` +
   `t.setAttribute('data-tag-current',on?'true':'');t.setAttribute('aria-pressed',on?'true':'false');});` +
   `cards.forEach(function(c){` +
