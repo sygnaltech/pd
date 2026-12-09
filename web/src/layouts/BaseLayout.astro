@@ -28,6 +28,7 @@
  * page as source code.
  */
 import { SITE_ORIGIN } from '../lib/project';
+import { withMobileSearch } from '../cms/mobile-search';
 
 interface Props {
   /** Manifest key, e.g. `hours` or `clinics__skin`. */
@@ -160,35 +161,27 @@ const withLocales = (html: string): string =>
  *                   container. The stylesheet shrink-wraps the bar to its
  *                   content, which four columns happened to fill and three
  *                   do not.
- *   767px and down  the bar is already two columns there, so the search item
- *                   would sit alone beside an empty cell; it spans the row
- *                   instead. It is addressed by its id because the stylesheet
- *                   places it by id below 480px, and a class cannot outrank
- *                   that.
+ *   767px and down  nothing to do. The bar is two columns there and the search
+ *                   item is hidden at that width (src/cms/mobile-search.ts),
+ *                   which leaves call us and hours as one full row.
  *
- * Both patterns throw when they stop matching, because a re-extract that
- * reworded the bar would otherwise bring the switcher back with nothing
- * failing.
+ * The pattern throws when it stops matching, because a re-extract that reworded
+ * the bar would otherwise bring the switcher back with nothing failing.
  */
 const SHOW_LOCALE_SWITCHER = false;
 
 const LOCALE_SWITCHER =
   /<div id="w-node-[^"]+" class="top-bar-contact-item v2"><div class="header-text-styled is-lang\b[\s\S]*?<\/nav><\/div><\/div><\/div><\/div>(?=<\/div><\/div><div class="header_sep">)/;
-const SEARCH_ITEM_ID = 'w-node-f520b5f5-238e-57ac-cd3c-746a23ebab04-73767b5e';
 
 const THREE_COLUMN_BAR_STYLE =
   `<style>` +
   `@media screen and (min-width:768px){.header_contact-wrapper{grid-template-columns:1fr 1fr 1fr;justify-self:stretch;width:100%}}` +
-  `@media screen and (max-width:767px){#${SEARCH_ITEM_ID}{grid-column:1/-1}}` +
   `</style>`;
 
 const withLocaleSwitcher = (html: string): string => {
   if (SHOW_LOCALE_SWITCHER) return html;
   if (!LOCALE_SWITCHER.test(html)) {
     throw new Error('nav.html: the top bar language switcher was not found');
-  }
-  if (!html.includes(`id="${SEARCH_ITEM_ID}"`)) {
-    throw new Error('nav.html: the top bar search item was not found');
   }
   return html.replace(LOCALE_SWITCHER, () => THREE_COLUMN_BAR_STYLE);
 };
@@ -257,6 +250,17 @@ const withAppointmentMenu = (html: string): string => {
 };
 
 /**
+ * The nav, with this site's departures from the Webflow shell applied.
+ *
+ * THE ORDER MATTERS. The mobile search goes first because it reads the nav as
+ * Webflow wrote it: the appointment menu puts a second copy of the "Our
+ * Clinics" list into the markup, and anything reading the clinics after that
+ * would find every one of them twice.
+ */
+const shell = (html: string): string =>
+  withAppointmentMenu(withLocaleSwitcher(withMobileSearch(html, frag('main.home.html') ?? '')));
+
+/**
  * Substitute the shell back into the body, in place.
  *
  * A page may legitimately have NO shell — on this site /reports/fees and
@@ -268,7 +272,7 @@ const withAppointmentMenu = (html: string): string => {
  */
 const body = withLocales(
   main
-    .replace('<!--wf:nav-->', withLocales(withAppointmentMenu(withLocaleSwitcher(nav))))
+    .replace('<!--wf:nav-->', withLocales(shell(nav)))
     .replace('<!--wf:footer-->', footer),
 );
 

@@ -12,16 +12,8 @@
  * the verbatim Webflow body and a re-extract cannot undo it. Everything outside
  * the one section is untouched: the banner, the partner strip, the footer.
  *
- * NOTHING ABOUT A CLINIC IS WRITTEN DOWN HERE. Both sources are markup the site
- * already ships:
- *
- *   nav.html         the "Our Clinics" dropdown — which clinics exist, in what
- *                    order, what each is called, its icon and its URL
- *   main.home.html   the home page's clinic bar — each clinic's colour
- *
- * So a clinic added to the nav appears here, and a renamed one is renamed here.
- * A clinic the bar does not carry has no colour of its own and takes the site's
- * primary colour, which is what its icon sits on in the nav.
+ * NOTHING ABOUT A CLINIC IS WRITTEN DOWN HERE. The clinics come from the nav
+ * and the home page's clinic bar; see src/cms/clinics.ts.
  *
  * THE TILE IS THE SERVICE CARD, class for class (`collection-item`,
  * `service-item`, `service-icon`, `service-title`, `simple-link`), so its
@@ -38,12 +30,7 @@
  * reworded the section would otherwise ship the old service list — or an empty
  * section — with nothing failing.
  */
-
-const NAV_CLINIC =
-  /<a hf-lsd-link="ignore" href="(\/clinics\/[^"]+)" class="nav_dropdown-link tight w-inline-block"><div class="div-block-23"><div class="div-block-24"><img src="([^"]+)"[^>]*\/><\/div><div>([^<]+)<\/div>/g;
-
-const BAR_COLOUR =
-  /<a href="(\/clinics\/[^"]+)" class="w-inline-block"><div class="clinic-item-wrapper"><div style="background-color:(#[0-9a-fA-F]{3,8})"/g;
+import { readClinics } from './clinics';
 
 /** The whole services-area-wrapper, up to the closers of its container and section. */
 const SERVICES_AREA =
@@ -62,15 +49,8 @@ const TILES_STYLE =
   `</style>`;
 
 export function clinicTiles(main: string, nav: string, home: string): string {
-  const colours = new Map<string, string>();
-  for (const [, href, colour] of home.matchAll(BAR_COLOUR)) colours.set(href, colour);
-  if (colours.size === 0) {
-    throw new Error('main.home.html: the clinic bar was not found');
-  }
-
-  const tiles = [...nav.matchAll(NAV_CLINIC)].map(([, href, icon, name]) => {
-    const colour = colours.get(href) ?? 'var(--primary-color)';
-    return (
+  const tiles = readClinics(nav, home).map(
+    ({ href, icon, name, colour }) =>
       `<div role="listitem" class="collection-item w-dyn-item">` +
       `<a href="${href}" class="service-item w-inline-block">` +
       `<div class="service-icon" style="background-color:${colour}">` +
@@ -78,12 +58,8 @@ export function clinicTiles(main: string, nav: string, home: string): string {
       `<div class="service-link"><h3 class="service-title">${name}</h3></div>` +
       `<div class="simple-link"><div class="simple-readmore-link">+  LEARN more</div>` +
       `<div class="simple-link-underline"></div></div>` +
-      `</a></div>`
-    );
-  });
-  if (tiles.length === 0) {
-    throw new Error('nav.html: no clinics were found in the "Our Clinics" dropdown');
-  }
+      `</a></div>`,
+  );
 
   if (!SERVICES_AREA.test(main)) {
     throw new Error('main.services.html: the services-area-wrapper section was not found');
