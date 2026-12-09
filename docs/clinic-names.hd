@@ -1,0 +1,34 @@
+---
+id: 7qtfda6inJ00xv1NqoBLnq
+title: "Clinic Names"
+format-version: 2
+date: 2026-12-09
+---
+
+# Clinic Names
+
+A clinic's name on the site comes from its Clinic document in Sanity. Rename a clinic in the Studio, rebuild, and the new name appears everywhere the old one did.
+
+Implemented in [`web/src/cms/clinic-names.ts`](../web/src/cms/clinic-names.ts) and applied to every page by [`web/src/layouts/BaseLayout.astro`](../web/src/layouts/BaseLayout.astro).
+
+## The two names
+
+| Field | Where it shows |
+| --- | --- |
+| `name` | The nav's clinic list, hero and banner headings, the clinic page's title, the search overlay. |
+| `shortName` | The clinic bar, the clinic label on a service card, and the clinic page's "*short name* Services" heading. |
+
+Because the heading appends "Services", a short name that itself ends in "Services" reads twice. Keep the short name to the clinic's bare name.
+
+## What does not change
+
+- **The URL.** A clinic's page path and slug are separate fields. Renaming a clinic leaves its address alone.
+- **Body copy.** A name is replaced only where it is the whole text of an element or the whole value of an attribute. A sentence that mentions the clinic is left as written.
+- **Other labels.** Button text such as a hero slide's call to action is copy, not the clinic's name, and is not touched.
+
+## How it works
+
+The ported pages carry Webflow's snapshot of each clinic's names. At build time the full name is read from the nav's clinic list and the short name from the home page's clinic bar, and each is compared with the Clinic document matched by page path. Where they differ, the snapshot's name is replaced with Sanity's across the assembled page.
+
+A clinic whose names still match the snapshot is left untouched.
+

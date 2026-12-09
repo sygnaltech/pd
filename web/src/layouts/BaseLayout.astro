@@ -29,6 +29,8 @@
  */
 import { SITE_ORIGIN } from '../lib/project';
 import { withSearchOverlay } from '../cms/search-overlay';
+import { clinicRenames, renameClinics, renameTitle } from '../cms/clinic-names';
+import { store } from '../lib/cms';
 
 interface Props {
   /** Manifest key, e.g. `hours` or `clinics__skin`. */
@@ -204,11 +206,27 @@ const shell = (html: string): string =>
  * absent because the live page has no nav, and `npm run verify` compares tag
  * counts against that same live page.
  */
-const body = withLocales(
+const assembled = withLocales(
   main
     .replace('<!--wf:nav-->', withLocales(shell(nav)))
     .replace('<!--wf:footer-->', footer),
 );
+
+/**
+ * Clinic names follow Sanity; see src/cms/clinic-names.ts.
+ *
+ * LAST, over the whole assembled page, so that everything built from the
+ * snapshot's names — the nav, the search overlay's clinic list, the /services
+ * tiles — is renamed with the rest and by the one rule.
+ *
+ * This reads the CMS on every page, and that includes /search, the one route
+ * rendered on request. The store is fetched once and held, so a search costs
+ * one extra fetch per Worker start and not one per request.
+ */
+const renames = clinicRenames(nav, frag('main.home.html') ?? '', await store());
+const body = renameClinics(assembled, renames);
+const title = renameTitle(page.title, renames);
+const ogTitle = renameTitle(page.ogTitle, renames);
 
 /**
  * PHASE 1 IS EN-ONLY, SO THE zh AND ko `hreflang` ALTERNATES MUST NOT SHIP.
@@ -256,14 +274,14 @@ const canonical = new URL(page.path, SITE_ORIGIN).href;
       which is what happened on the reference site's first run and what the
       structural verifier caught.
     */}
-    <title>{page.title}</title>
+    <title>{title}</title>
     {/*
       `!== undefined`, not truthiness: Webflow emits these with an EMPTY content
       for a CMS item whose bound field is blank, and a bound page passes ''.
     */}
     {page.description !== undefined && <meta name="description" content={page.description} />}
 
-    {page.ogTitle && <meta property="og:title" content={page.ogTitle} />}
+    {ogTitle && <meta property="og:title" content={ogTitle} />}
     {page.ogDescription !== undefined && (
       <meta property="og:description" content={page.ogDescription} />
     )}
@@ -272,7 +290,7 @@ const canonical = new URL(page.path, SITE_ORIGIN).href;
       the head fragments, on the understanding that they are re-emitted here,
       so they are. Webflow fills them from the same values as the og: pair.
     */}
-    {page.ogTitle && <meta name="twitter:title" content={page.ogTitle} />}
+    {ogTitle && <meta name="twitter:title" content={ogTitle} />}
     {page.ogDescription !== undefined && (
       <meta name="twitter:description" content={page.ogDescription} />
     )}
