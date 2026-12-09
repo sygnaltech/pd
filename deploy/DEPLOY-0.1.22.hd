@@ -1,0 +1,57 @@
+---
+title: Deploy — v0.1.22
+format-version: 2
+date: '2026-12-10T00:00:00.000Z'
+description: Production deploy runbook for pd v0.1.22.
+tags:
+  - deploy
+  - prod
+  - runbook
+id: 5KMKBwaZ2Z4hyYM6Km3O9i
+---
+
+# Deploy — v0.1.22
+
+Ships the Sanity-built clinic pages, their redirects, tag filter links and the search box focus change. No migration, no schema change, no new secrets or infrastructure, and nothing is written to the dataset, so there is no backup step.
+
+## Deploy
+
+- [x] **1.** Build and deploy the site to production. The command checks the dataset is production, regenerates the redirects, builds from the published Sanity content, and deploys.
+
+```bash
+npm run deploy
+```
+
+- [ ] **2.** Confirm the new build is live. Expect `301 https://www.ponsonbydoctors.co.nz/clinics/general`. A `200` means the previous build is still being served: stop and roll back.
+
+```bash
+curl -s -o /dev/null -w "%{http_code} %{redirect_url}\n" https://www.ponsonbydoctors.co.nz/clinics/immigration
+```
+
+- [x] **3.** Tag the release.
+
+```bash
+git tag -a v0.1.22 -m "Release 0.1.22 — clinic pages built from Sanity, with redirects and tag filter links"
+```
+
+- [x] **4.** Push the tag.
+
+```bash
+git push origin v0.1.22
+```
+
+## If it goes wrong
+
+**1.** This release is fully reversible. It changes no data, so rolling back the code is the whole of it.
+
+- [ ] **2.** Roll the Worker back to the previous deployment.
+
+```bash
+npx wrangler rollback --config wrangler.prod.jsonc
+```
+
+- [ ] **3.** Confirm the previous build is serving again. Expect `200`.
+
+```bash
+curl -s -o /dev/null -w "%{http_code}\n" https://www.ponsonbydoctors.co.nz/clinics/immigration
+```
