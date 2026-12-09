@@ -50,6 +50,26 @@
  * nothing: the tabs changed colour and filtered no cards at all, which is how
  * the first version shipped.
  *
+ * ── THE SELECTED TAB IS IN THE ADDRESS ────────────────────────────────────
+ *
+ * Each tag tab has a fragment, `#<the tag's name as a slug>`, derived from the
+ * tag's name at build time (`tagSlug`). Picking a tab writes its fragment into
+ * the address; "All services" clears it. A page opened with a tab's fragment
+ * opens on that tab, so a copied address or an ad's landing URL carries the
+ * filter with it. A fragment that is no tab's is ignored.
+ *
+ * The address is rewritten with `history.replaceState`, not `location.hash`:
+ * clicking through tabs must not fill the back button with filter states, and
+ * must not scroll. `hashchange` is still listened for, which is what makes a
+ * link to a fragment from the same page work.
+ *
+ * THE FRAGMENT IS APPLIED ONCE THE DOCUMENT HAS PARSED, for the same reason
+ * the cards are looked up late: when this script runs they do not exist yet.
+ *
+ * RENAMING A TAG CHANGES ITS FRAGMENT, and links carrying the old one open on
+ * "All services". Two tags on one page whose names make the same slug fail
+ * the build, because one of them could never be linked to.
+ *
  * The buttons reuse the Cosmetic page's own button classes, which every clinic
  * page's stylesheet already carries. They are `div`s there too; `role`,
  * `tabindex` and the key handler are what make them operable from a keyboard.
@@ -79,16 +99,42 @@ const SCRIPT =
   `var has=(' '+c.getAttribute('data-tags')+' ').indexOf(' '+tag+' ')!==-1;` +
   `c.style.display=!tag||has?'':'none';});` +
   `}` +
+  `function choose(tab){` +
+  `pick(tab);` +
+  `var slug=tab.getAttribute('data-tag-slug');` +
+  `try{history.replaceState(null,'',slug?'#'+slug:location.pathname+location.search);}catch(e){}` +
+  `}` +
+  `function fromHash(){` +
+  `var hash=location.hash.slice(1);` +
+  `try{hash=decodeURIComponent(hash);}catch(e){}` +
+  `hash=hash.toLowerCase();` +
+  `if(!hash){pick(tabs[0]);return;}` +
+  `var match=tabs.filter(function(t){return t.getAttribute('data-tag-slug')===hash;})[0];` +
+  `if(match)pick(match);` +
+  `}` +
   `tabs.forEach(function(tab){` +
-  `tab.addEventListener('click',function(){pick(tab);});` +
+  `tab.addEventListener('click',function(){choose(tab);});` +
   `tab.addEventListener('keydown',function(e){` +
-  `if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(tab);}});` +
+  `if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(tab);}});` +
   `});` +
+  `window.addEventListener('hashchange',fromHash);` +
+  `if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fromHash);` +
+  `else fromHash();` +
   `})();</` +
   `script>`;
 
-const tab = (id: string, label: string, current: boolean): string =>
+/** A tag's name as the fragment that selects its tab: lower case, hyphenated. */
+export const tagSlug = (name: string): string =>
+  name
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+
+const tab = (id: string, slug: string, label: string, current: boolean): string =>
   `<div class="div-2" role="button" tabindex="0" data-tag="${escapeAttr(id)}" ` +
+  `data-tag-slug="${escapeAttr(slug)}" ` +
   `data-tag-current="${current ? 'true' : ''}" aria-pressed="${current ? 'true' : 'false'}">` +
   `<div class="div"><div>${escapeHtml(label)}</div></div></div>`;
 
@@ -124,10 +170,25 @@ export function tagClinicCards(slug: string, main: string, clinic: Doc, cms: Sto
   const shown = tags.filter((tag) => used.has(tag._id));
   if (shown.length === 0) return main;
 
+  const slugs = new Map<string, Doc>();
+  for (const tag of shown) {
+    const s = tagSlug(tag.name ?? '');
+    if (!s) {
+      throw new Error(`${slug}: the tag "${tag.name}" has no letters or digits to make a fragment from`);
+    }
+    const clash = slugs.get(s);
+    if (clash) {
+      throw new Error(
+        `${slug}: the tags "${clash.name}" and "${tag.name}" both make the fragment "#${s}"; rename one`,
+      );
+    }
+    slugs.set(s, tag);
+  }
+
   const row =
     `<div class="filter-button-group" data-tag-filter=""><div class="div-4">` +
-    tab('', 'All services', true) +
-    shown.map((tag) => tab(tag._id, tag.name, false)).join('') +
+    tab('', '', 'All services', true) +
+    [...slugs].map(([s, tag]) => tab(tag._id, s, tag.name, false)).join('') +
     `</div>${STYLE}${SCRIPT}</div>`;
 
   // Webflow's own category row, on the one page that has it.

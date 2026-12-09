@@ -63,3 +63,23 @@ A small inline script, emitted with the row, shows a list item when the selected
 
 The tabs reuse the Cosmetic page's filter button classes, so they match the existing buttons. They respond to click, Enter and Space.
 
+## Linking to a tab
+
+Every tag tab has an address of its own: the clinic page's address followed by `#` and the tag's name as a slug.
+
+```
+/clinics/<clinic>#<tag-name-as-a-slug>
+```
+
+The slug is the tag's name in lower case, with each run of anything other than letters and digits replaced by one hyphen. It is derived at build time; there is no field for it in Sanity.
+
+- Picking a tab puts its fragment in the address bar, so the address can be copied at any point and sent on. Picking "All services" removes it.
+- Opening an address that carries a tab's fragment opens the page with that tab selected. This is the form to use for an ad's landing URL. Tracking parameters go before the `#`, as usual.
+- A fragment that matches no tab is ignored and the page opens on "All services".
+- Picking tabs does not add entries to the browser's history and does not scroll the page.
+
+> [!WARNING]
+> Renaming a tag changes its fragment. Links and ads that use the old one still open the clinic page, but on "All services". Check for links in use before renaming a tag.
+
+Two tags on the same clinic page whose names make the same slug fail the build, with an error naming both. Rename one.
+
