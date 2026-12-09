@@ -136,6 +136,69 @@ const withLocales = (html: string): string =>
   );
 
 /**
+ * ── THE APPOINTMENT BUTTON OPENS A CLINIC MENU ────────────────────────────
+ *
+ * On Webflow the header's appointment button is a plain link to /services.
+ * Here it is a click-to-open dropdown listing the clinics, each linking to that
+ * clinic's own page.
+ *
+ * Done here rather than in `nav.html` so the fragment stays the verbatim
+ * Webflow shell and a re-extract cannot undo it.
+ *
+ * THE LIST IS NOT WRITTEN OUT A SECOND TIME. It is the nav's own "Our Clinics"
+ * dropdown list, lifted as-is, so the two menus cannot disagree about which
+ * clinics exist, what they are called or which icon each one carries.
+ *
+ * It is a real Webflow dropdown (`w-dropdown`, `data-hover="false"`), so
+ * webflow.js gives it what the other nav dropdowns have — open on click, close
+ * on outside click and Escape, ARIA state, and the inline expansion inside the
+ * collapsed mobile menu. The button keeps `header_button`, so its colour,
+ * radius and hover are the stylesheet's own.
+ *
+ * THE STYLE BLOCK ONLY UNDOES WHAT `w-dropdown-toggle` ADDS to the button
+ * (padding, top alignment) and hangs the list from the button's right edge —
+ * the button sits at the end of the bar, and a left-hung list runs off the
+ * container. Below 992px webflow.js lays the list out in flow, and it is inset
+ * to line up with the button.
+ *
+ * Both patterns throw when they do not match, because a re-extract that
+ * reworded either would otherwise ship the old plain link with nothing failing.
+ */
+const APPOINTMENT_BUTTON =
+  /<a href="\/services" class="header_button w-inline-block">(<div class="header-button"><img\b[^>]*\bclass="header-calendar-icon"\/><h6 class="header-button-text">appointment<\/h6><\/div>)<\/a>/;
+const CLINIC_MENU_LIST =
+  /<div class="dropdown-nav-link">Our Clinics<\/div><\/div><nav class="nav_dropdown-list w-dropdown-list">([\s\S]*?)<\/nav>/;
+
+const APPOINTMENT_MENU_STYLE =
+  `<style>` +
+  `.nav_dropdown.is-appointment .header_button{padding:0;vertical-align:baseline}` +
+  `.nav_dropdown.is-appointment .header_button.w--open{background-color:var(--secondary-color)}` +
+  `@media screen and (min-width:992px){` +
+  `.nav_dropdown.is-appointment .nav_dropdown-list{left:auto;right:0;` +
+  `border-bottom-right-radius:0;border-bottom-left-radius:20px}}` +
+  `@media screen and (max-width:991px){` +
+  `.nav_dropdown.is-appointment .nav_dropdown-list{margin:6px 20px 0}}` +
+  `</style>`;
+
+const withAppointmentMenu = (html: string): string => {
+  const clinics = CLINIC_MENU_LIST.exec(html)?.[1];
+  if (!clinics) {
+    throw new Error('nav.html: the "Our Clinics" dropdown list was not found');
+  }
+  if (!APPOINTMENT_BUTTON.test(html)) {
+    throw new Error('nav.html: the header appointment button was not found');
+  }
+  return html.replace(
+    APPOINTMENT_BUTTON,
+    (_m, button: string) =>
+      `<div data-hover="false" data-delay="100" class="nav_dropdown is-appointment w-dropdown">` +
+      `<div class="header_button w-dropdown-toggle">${button}</div>` +
+      `<nav class="nav_dropdown-list w-dropdown-list">${clinics}</nav>` +
+      `</div>${APPOINTMENT_MENU_STYLE}`,
+  );
+};
+
+/**
  * Substitute the shell back into the body, in place.
  *
  * A page may legitimately have NO shell — on this site /reports/fees and
@@ -146,7 +209,9 @@ const withLocales = (html: string): string =>
  * counts against that same live page.
  */
 const body = withLocales(
-  main.replace('<!--wf:nav-->', withLocales(nav)).replace('<!--wf:footer-->', footer),
+  main
+    .replace('<!--wf:nav-->', withLocales(withAppointmentMenu(nav)))
+    .replace('<!--wf:footer-->', footer),
 );
 
 /**
