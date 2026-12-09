@@ -58,8 +58,13 @@ export const REDIRECTS = [
   // is the SOURCE and /clinics/<slug> the TARGET.
   {
     from: '/clinic/corporate-health-clinic',
-    to: '/clinics/corporate-health-clinic',
-    why: 'Clinics collection detail route retired in favour of the static /clinics/ folder; already 301 on Webflow.',
+    to: '/clinics/general',
+    why: 'Clinics collection detail route retired on Webflow; the Corporate Health clinic has since been folded into General Health.',
+  },
+  {
+    from: '/clinics/corporate-health-clinic',
+    to: '/clinics/general',
+    why: 'Corporate Health clinic folded into General Health; it has no services, so it has no page.',
   },
   {
     from: '/clinic/cosmetic-clinic',
@@ -73,8 +78,13 @@ export const REDIRECTS = [
   },
   {
     from: '/clinic/immigration',
-    to: '/clinics/immigration',
-    why: 'Clinics collection detail route retired in favour of the static /clinics/ folder; already 301 on Webflow.',
+    to: '/clinics/general',
+    why: 'Clinics collection detail route retired on Webflow; the Immigration clinic has since been folded into General Health.',
+  },
+  {
+    from: '/clinics/immigration',
+    to: '/clinics/general',
+    why: 'Immigration clinic folded into General Health; it has no services, so it has no page.',
   },
   {
     from: '/clinic/sexual-health',
