@@ -23,11 +23,11 @@
  *               path — e.g. the Immigration Medicals page served at
  *               /services — which looks like a working page and is wrong.
  *
- * ── THE TWO PLACES A STATIC PAGE IS CHANGED ───────────────────────────────
+ *   clinics__*  the clinic pages are built from Sanity by clinics/[slug].astro:
+ *               one per Clinic that has services, with that clinic's services
+ *               as its cards. See src/cms/clinic-page.ts.
  *
- * The /clinics/* pages get their service cards linked. On the live site those
- * cards go nowhere; see src/cms/clinic-cards.ts. Where the clinic's services
- * are tagged they also get a row of filter tabs; see src/cms/clinic-tags.ts.
+ * ── THE PLACES A STATIC PAGE IS CHANGED ───────────────────────────────────
  *
  * /staff loses one Designer-only CSS rule; see STAFF_DESIGNER_RULE below.
  *
@@ -44,15 +44,17 @@
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import manifest from '../data/pages.json';
-import { store } from '../lib/cms';
-import { linkClinicCards } from '../cms/clinic-cards';
 import { clinicTiles } from '../cms/clinic-tiles';
-import { tagClinicCards } from '../cms/clinic-tags';
 
 export function getStaticPaths() {
   return Object.entries(manifest.pages)
     .filter(
-      ([slug, page]) => !page.template && slug !== 'home' && slug !== '404' && slug !== 'search',
+      ([slug, page]) =>
+        !page.template &&
+        slug !== 'home' &&
+        slug !== '404' &&
+        slug !== 'search' &&
+        !slug.startsWith('clinics__'),
     )
     .map(([slug, page]) => ({
       // Astro wants the path WITHOUT a leading slash for a rest parameter.
@@ -64,7 +66,7 @@ export function getStaticPaths() {
 const { slug } = Astro.props as { slug: string };
 
 const fragments = import.meta.glob<string>(
-  '../html/{main.{clinics__*,staff,contact,services,home},nav}.html',
+  '../html/{main.{staff,contact,services,home},nav}.html',
   {
     query: '?raw',
     import: 'default',
@@ -168,12 +170,6 @@ if (slug === 'services') {
   if (nav === undefined) throw new Error('missing fragment nav.html');
   if (home === undefined) throw new Error('missing fragment main.home.html');
   body = clinicTiles(main, nav, home);
-}
-if (slug.startsWith('clinics__')) {
-  const main = fragments[`../html/main.${slug}.html`];
-  if (main === undefined) throw new Error(`missing fragment main.${slug}.html`);
-  const cms = await store();
-  body = tagClinicCards(slug, linkClinicCards(slug, main, cms), cms);
 }
 ---
 

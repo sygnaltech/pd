@@ -9,12 +9,16 @@
 /clinic/general /clinics/general 301
 # Clinics collection detail route retired in favour of the static /clinics/ folder; already 301 on Webflow.
 /clinic/immigration /clinics/immigration 301
-# Clinics collection detail route retired in favour of the static /clinics/ folder; already 301 on Webflow.
-/clinic/sexual-health /clinics/sexual-health 301
+# Clinics collection detail route retired on Webflow; the Sexual Health clinic has since been folded into General Health.
+/clinic/sexual-health /clinics/general 301
+# Sexual Health clinic folded into General Health; it has no services, so it has no page.
+/clinics/sexual-health /clinics/general 301
 # Clinics collection detail route retired in favour of the static /clinics/ folder; already 301 on Webflow.
 /clinic/skin /clinics/skin 301
-# Clinics collection detail route retired in favour of the static /clinics/ folder; already 301 on Webflow.
-/clinic/urgent-care /clinics/urgent-care 301
+# Clinics collection detail route retired on Webflow; the A&E Urgent Care clinic has since been folded into General Health.
+/clinic/urgent-care /clinics/general 301
+# A&E Urgent Care clinic folded into General Health; it has no services, so it has no page.
+/clinics/urgent-care /clinics/general 301
 # Clinics collection detail route retired in favour of the static /clinics/ folder; already 301 on Webflow.
 /clinic/wellness /clinics/wellness 301
 # Birth Control category merged into Sexual Health; already 301 on Webflow. Only the target carries a document.

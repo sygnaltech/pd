@@ -1,0 +1,53 @@
+---
+id: 1eN4D1zSGB4m3wKcDBRMHc
+title: Clinic Refactor
+format-version: 2
+date: '2026-12-09T00:00:00.000Z'
+---
+
+# Clinic Refactor
+
+We're in the process of refactoring clinics, including moving services between clinics, and tagging them. Here's what you need to know.
+
+Where the data is. The work itself is directed from the conversation.
+
+## Google Sheet (source of truth)
+
+How services are grouped into clinics and what they are tagged with.
+
+-   Spreadsheet: `SERVICES-AUDIT`, ID `1BMBw1MJE9BS__NgzNfEpZOEmQkyrcy8I4qnAMv6dypk`
+
+-   Tab: `SERVICES-AUDIT` (gid `1679927281`). Ignore `Copy of SERVICES-AUDIT`.
+
+-   Access: the Google Sheets connector.
+
+| Column | Holds |
+| --- | --- |
+| A | Clinic |
+| B | Tags |
+| C | Service name |
+| D | Slug |
+| E | Sanity ID |
+| F | Notes on whether Sanity matches the row. Write notes here only. |
+
+The `Remaining` section at the bottom is undecided.
+
+The sheet is edited live. Re-read it before every write and find rows by their content, not by row number.
+
+## Sanity (what the site builds from)
+
+-   Project `1imswpwr`, dataset `production`. It is the only dataset, so writes are live content.
+
+-   Access: the `sanity-pd` MCP server. Writes land as drafts and must be published.
+
+| Type | Key fields |
+| --- | --- |
+| `clinic` | `name`, `shortName`, `slug`, `pagePath` |
+| `service` | `name`, `slug`, `clinic` (one), `tags` (many) |
+| `serviceTag` | `name`, `clinic` (one), `order` |
+
+A tag belongs to one clinic. A service carries only tags of its own clinic, so moving a service to another clinic means moving or replacing its tags too.
+
+## Site
+
+Static. Nothing in Sanity shows until the site is rebuilt and deployed. See docs/clinic-tag-filtering.hd and docs/clinic-names.hd.

@@ -30,6 +30,7 @@
 import { SITE_ORIGIN } from '../lib/project';
 import { withSearchOverlay } from '../cms/search-overlay';
 import { clinicRenames, renameClinics, renameTitle } from '../cms/clinic-names';
+import { dropPagelessClinics } from '../cms/clinic-page';
 import { store } from '../lib/cms';
 
 interface Props {
@@ -223,8 +224,11 @@ const assembled = withLocales(
  * rendered on request. The store is fetched once and held, so a search costs
  * one extra fetch per Worker start and not one per request.
  */
-const renames = clinicRenames(nav, frag('main.home.html') ?? '', await store());
-const body = renameClinics(assembled, renames);
+const cms = await store();
+const renames = clinicRenames(nav, frag('main.home.html') ?? '', cms);
+// A clinic with no services has no page, so nothing lists it; see
+// src/cms/clinic-page.ts.
+const body = dropPagelessClinics(renameClinics(assembled, renames), cms);
 const title = renameTitle(page.title, renames);
 const ogTitle = renameTitle(page.ogTitle, renames);
 

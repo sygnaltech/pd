@@ -1,0 +1,55 @@
+---
+id: 7NVWORkuTD5B4EcuUo0HK0
+title: "Clinic Pages"
+format-version: 2
+date: 2026-12-09
+---
+
+# Clinic Pages
+
+The `/clinics/*` pages are built from Sanity. Which pages exist, and which service cards each one shows, both follow the Clinic and Service documents.
+
+Implemented in [`web/src/cms/clinic-page.ts`](../web/src/cms/clinic-page.ts) and routed by [`web/src/pages/clinics/[slug].astro`](../web/src/pages/clinics/[slug].astro).
+
+## Which clinics have a page
+
+A clinic has a page when at least one service names it as its clinic. The page's address is the clinic's `pagePath`, which must be `/clinics/<slug>`.
+
+A clinic with no services has no page. It is also left out of:
+
+- the sitemap
+- the nav's "Our Clinics" list
+- the clinic bar on every page that has one
+- the clinic tiles on `/services`
+- the clinic list in the search overlay
+
+The Clinic document itself can stay in Sanity. Give it a service again and its page and links come back on the next build.
+
+## The cards
+
+A clinic page shows one card for every service whose clinic is that clinic, ordered by the service's `order` field. Moving a service to another clinic moves its card to that clinic's page.
+
+Each card takes its title from the service, its clinic label from the clinic's short name, and its category label and icon from the service's category.
+
+Where the clinic's services are tagged, the page also gets a row of filter tabs; see [Clinic Tag Filtering](clinic-tag-filtering.hd).
+
+## The rest of the page
+
+Everything around the cards is the clinic's ported markup: the hero, the clinic bar and the feature strip. That part is not built from Sanity, apart from the clinic's names; see [Clinic Names](clinic-names.hd).
+
+A clinic created in the Studio after the port has no markup of its own. Its page borrows the General Health page's layout, with the clinic's own colour, image, name and short name. Such a clinic gets a page, a sitemap entry and its cards, but it is not added to the nav, the clinic bars, the `/services` tiles or the search overlay, which still list only the clinics that were ported.
+
+## Retiring a clinic
+
+1. Move its services to another clinic and retag them from that clinic's tags.
+2. Publish, then rebuild. The clinic's page and links are gone.
+3. Add a redirect from the old address in [`migration-scripts/redirects.config.mjs`](../migration-scripts/redirects.config.mjs), so existing links and search results still land somewhere.
+
+> [!NOTE]
+> A redirect is not removed automatically. If a retired clinic is given services again, delete its redirect, or the redirect will keep answering in place of the page.
+
+Links to a clinic that sit inside written copy, such as a hero slide's button, are not removed with the clinic. The redirect is what catches them.
+
+## Seeing a change locally
+
+The dev server reads Sanity once when it starts and keeps that copy. After publishing a change, restart the dev server to see it.

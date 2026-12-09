@@ -78,8 +78,13 @@ export const REDIRECTS = [
   },
   {
     from: '/clinic/sexual-health',
-    to: '/clinics/sexual-health',
-    why: 'Clinics collection detail route retired in favour of the static /clinics/ folder; already 301 on Webflow.',
+    to: '/clinics/general',
+    why: 'Clinics collection detail route retired on Webflow; the Sexual Health clinic has since been folded into General Health.',
+  },
+  {
+    from: '/clinics/sexual-health',
+    to: '/clinics/general',
+    why: 'Sexual Health clinic folded into General Health; it has no services, so it has no page.',
   },
   {
     from: '/clinic/skin',
@@ -88,8 +93,13 @@ export const REDIRECTS = [
   },
   {
     from: '/clinic/urgent-care',
-    to: '/clinics/urgent-care',
-    why: 'Clinics collection detail route retired in favour of the static /clinics/ folder; already 301 on Webflow.',
+    to: '/clinics/general',
+    why: 'Clinics collection detail route retired on Webflow; the A&E Urgent Care clinic has since been folded into General Health.',
+  },
+  {
+    from: '/clinics/urgent-care',
+    to: '/clinics/general',
+    why: 'A&E Urgent Care clinic folded into General Health; it has no services, so it has no page.',
   },
   {
     from: '/clinic/wellness',

@@ -2,6 +2,7 @@
  * /sitemap.xml — generated from the same sources the routes are.
  *
  * Static pages come from the extraction manifest; CMS pages from the dataset.
+ * The clinic pages are CMS pages: one per Clinic that has services.
  * Adding a document therefore adds its URL, and a slug that changes cannot
  * leave a stale entry behind, because nothing here is a list anyone maintains.
  *
@@ -25,6 +26,7 @@
  */
 import type { APIRoute } from 'astro';
 
+import { clinicsWithPages } from '../cms/clinic-page';
 import { store } from '../lib/cms';
 import { SITE_ORIGIN } from '../lib/project';
 import { pages } from '../data/pages.json';
@@ -42,11 +44,17 @@ export const GET: APIRoute = async () => {
   const entries: { path: string; lastmod?: string }[] = [];
 
   for (const [key, page] of Object.entries(pages as Record<string, { path: string; template: boolean }>)) {
+    // The clinic pages are built from Sanity, below.
+    if (key.startsWith('clinics__')) continue;
     if (page.template || UNLISTED.has(key) || redirected.has(page.path)) continue;
     entries.push({ path: page.path });
   }
 
   const cms = await store();
+  for (const clinic of clinicsWithPages(cms)) {
+    if (redirected.has(clinic.pagePath)) continue;
+    entries.push({ path: clinic.pagePath, lastmod: clinic._updatedAt });
+  }
   for (const [type, def] of Object.entries(MODEL as Record<string, { path: string | null }>)) {
     if (!def.path) continue;
     for (const doc of cms.of(type)) {

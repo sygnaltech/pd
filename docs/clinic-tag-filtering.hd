@@ -9,7 +9,7 @@ date: 2026-12-09
 
 A row of tabs above the service cards on a clinic page. "All services" is first and selected; each other tab is a tag, and picking one shows only the cards carrying that tag.
 
-Tags live in Sanity. The row is built into the page at build time by [`web/src/cms/clinic-tags.ts`](../web/src/cms/clinic-tags.ts), called from [`web/src/pages/[...slug].astro`](../web/src/pages/[...slug].astro) for every `/clinics/*` page.
+Tags live in Sanity. The row is built into the page at build time by [`web/src/cms/clinic-tags.ts`](../web/src/cms/clinic-tags.ts), called from [`web/src/cms/clinic-page.ts`](../web/src/cms/clinic-page.ts) for every clinic page.
 
 This is separate from [Clinic Category Filtering](clinic-category-filtering.hd), the older Webflow filter that compares one category per card. Tags are many-to-many, which that filter cannot express.
 
@@ -40,17 +40,11 @@ A row appears when the clinic has at least one tag carried by at least one card 
 - A clinic whose tags are all unused gets no row.
 - On the Cosmetic clinic page, the tag row replaces Webflow's category row once that clinic has tags in use. Until then Webflow's row stays.
 
-## Cards from other clinics
+## Which cards are on the page
 
-The cards on a clinic page are Webflow's list for that page, not "every service whose clinic is this one". The General Health page, for instance, shows services that belong to the urgent care, sexual health and immigration clinics.
+The cards on a clinic page are that clinic's services and nothing else; see [Clinic Pages](clinic-pages.hd). A service does not need a tag to have a card. An untagged service shows under "All services" and under no tab.
 
-A page's tabs are its own clinic's tags only. A card whose service belongs to another clinic carries that other clinic's tags, which are ignored here: the card shows under "All services" and under no tab.
-
-## Tagged services that are not on the page
-
-Webflow's list can also leave out a service that does belong to the clinic. Tagging such a service adds a card for it to its clinic's page, after the existing cards. Without that, its tab would have nothing to show.
-
-Only tagged services are added, and no card is ever removed. An untagged service that Webflow's list omits stays off the page.
+A page's tabs are its own clinic's tags only. A service moved in from another clinic may still carry that clinic's tags. Those are ignored here, so its card shows under "All services" and under no tab until it is retagged.
 
 ## Editing tags
 

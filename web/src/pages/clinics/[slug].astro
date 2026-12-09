@@ -1,0 +1,32 @@
+---
+/**
+ * A clinic page, one per Clinic document that has services.
+ *
+ * Which pages exist and what cards each shows both come from Sanity; see
+ * src/cms/clinic-page.ts. The manifest's `clinics__*` entries are no longer
+ * routes of their own — `[...slug].astro` skips them — and serve only as the
+ * layout each clinic is rendered into.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { store } from '../../lib/cms';
+import {
+  clinicManifestSlug,
+  clinicParam,
+  clinicsWithPages,
+  renderClinic,
+} from '../../cms/clinic-page';
+
+export async function getStaticPaths() {
+  const cms = await store();
+  return clinicsWithPages(cms).map((doc) => ({
+    params: { slug: clinicParam(doc) },
+    props: { id: doc._id },
+  }));
+}
+
+const cms = await store();
+const doc = cms.all.find((d) => d._id === Astro.props.id)!;
+const bound = renderClinic(doc, cms);
+---
+
+<BaseLayout slug={clinicManifestSlug(doc)} bound={bound} />

@@ -33,33 +33,16 @@
  * only offers a service the tags of its own clinic, so that is also every tag
  * a service of this clinic can carry.
  *
- * A CARD CAN CARRY ANOTHER CLINIC'S TAGS, AND THAT IS NOT AN ERROR. The cards
- * on a clinic page are Webflow's list, which is not "the services whose clinic
- * is this one": the General Health page shows the STI, urgent care and
- * immigration services, each of which belongs to another clinic and is tagged
- * there. Those tags mean nothing on this page, so they are ignored here. Such
- * a card shows under "All services" and under no tab.
- *
- * ── TAGGING A SERVICE PUTS IT ON ITS CLINIC'S PAGE ────────────────────────
- *
- * The other direction of the same mismatch: Webflow's list can also LEAVE OUT
- * a service that does belong to the clinic. Tag such a service and its tab
- * would have no card to show, so the tab would be dropped and the tag would
- * look broken from the Studio.
- *
- * So a service of this clinic that carries one of this clinic's tags, and has
- * no card on the page, is given one, after Webflow's cards and in site order.
- * The card is a copy of one already on the page with its link, title, clinic
- * and category rewritten, and its icon taken from the service's category, which
- * is where Webflow's cards get theirs.
- *
- * Nothing is ever removed, and an untagged service is never added: a page
- * changes only for services someone has tagged.
+ * A CARD CAN STILL CARRY ANOTHER CLINIC'S TAGS. Moving a service to another
+ * clinic does not clear the tags it had, and those belong to the clinic it
+ * left. They mean nothing on this page, so they are ignored here: such a card
+ * shows under "All services" and under no tab until it is retagged.
  *
  * ── ORDER OF OPERATIONS ───────────────────────────────────────────────────
  *
- * Runs AFTER `linkClinicCards`. A card is tied to its Service by the link that
- * step gave it, so the name-matching rule lives in one place.
+ * Runs AFTER the cards are built from the clinic's services, in
+ * src/cms/clinic-page.ts. Every card is already this clinic's and already
+ * linked, and a card is tied to its Service by that link.
  *
  * THE SCRIPT LOOKS THE CARDS UP ON EACH CLICK, NOT WHEN IT STARTS. It sits
  * inside the row, and the row is above the list, so when the browser runs it
@@ -71,7 +54,7 @@
  * page's stylesheet already carries. They are `div`s there too; `role`,
  * `tabindex` and the key handler are what make them operable from a keyboard.
  */
-import { bySeq, img, type Doc, type Store } from '../lib/cms';
+import { bySeq, type Doc, type Store } from '../lib/cms';
 import { escapeAttr, escapeHtml } from '../lib/portable';
 import { Tpl } from '../lib/tpl';
 
@@ -109,13 +92,7 @@ const tab = (id: string, label: string, current: boolean): string =>
   `data-tag-current="${current ? 'true' : ''}" aria-pressed="${current ? 'true' : 'false'}">` +
   `<div class="div"><div>${escapeHtml(label)}</div></div></div>`;
 
-export function tagClinicCards(slug: string, main: string, cms: Store): string {
-  const clinicSlug = slug.replace(/^clinics__/, '');
-  const clinic = cms.of('clinic').find((c) => c.slug?.current === clinicSlug);
-  if (!clinic) {
-    throw new Error(`${slug}: no Clinic document has the slug "${clinicSlug}"`);
-  }
-
+export function tagClinicCards(slug: string, main: string, clinic: Doc, cms: Store): string {
   const tags = bySeq(cms.of('serviceTag').filter((t) => t.clinic?._ref === clinic._id));
   if (tags.length === 0) return main;
   const own = new Set(tags.map((t) => t._id));
@@ -126,34 +103,6 @@ export function tagClinicCards(slug: string, main: string, cms: Store): string {
 
   const t = new Tpl(slug, main);
   const used = new Set<string>();
-
-  // A tagged service of this clinic that Webflow's list leaves out gets a card.
-  const present = new Set(
-    t.all('.services-area-2 a.service-item').map((card) => card.getAttribute('href') ?? ''),
-  );
-  const missing = bySeq(
-    cms.of('service').filter(
-      (s) =>
-        s.clinic?._ref === clinic._id &&
-        !present.has(`/services/${s.slug.current}`) &&
-        cms.list(s.tags).some((tag) => own.has(tag._id)),
-    ),
-  );
-  if (missing.length > 0) {
-    const list = t.one('.services-area-2 .services-collection-list');
-    const pattern = t.all('.collection-item', null, list)[0];
-    for (const service of missing) {
-      const item = pattern.cloneNode(true) as typeof pattern;
-      const category = cms.get(service.category);
-      t.one('a.service-item', item).setAttribute('href', `/services/${service.slug.current}`);
-      t.one('.service-title', item).textContent = service.name;
-      t.one('.clinic-name', item).textContent = clinic.shortName ?? clinic.name;
-      t.one('.service-name', item).textContent = category?.name ?? '';
-      const icon = img(category?.icon);
-      if (icon) t.one('.service-icon img', item).setAttribute('src', icon);
-      list.appendChild(item);
-    }
-  }
 
   for (const card of t.all('.services-area-2 a.service-item')) {
     const href = card.getAttribute('href') ?? '';
