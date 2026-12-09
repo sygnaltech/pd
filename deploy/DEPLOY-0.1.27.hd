@@ -1,0 +1,63 @@
+---
+title: Deploy — v0.1.27
+format-version: 2
+date: '2026-12-10T00:00:00.000Z'
+description: Production deploy runbook for pd v0.1.27.
+tags:
+  - deploy
+  - prod
+  - runbook
+id: 1rUQez3cuVHFBEcs7cURyS
+---
+
+# Deploy — v0.1.27
+
+Ships the Studio pop-up embed and the enrolment switch, with one additive schema change: a new Site settings document type. No existing data is touched and nothing is written to the dataset, so there is no backup step.
+
+## Deploy
+
+- [x] **1.** Deploy the Sanity Studio, so the new Site settings type is available to editors. The command checks the dataset is production first.
+
+```bash
+npm run studio:deploy
+```
+
+- [x] **2.** Build and deploy the site to production. The command checks the dataset is production, regenerates the redirects, builds from the published Sanity content, and deploys.
+
+```bash
+npm run deploy
+```
+
+- [ ] **3.** Confirm the new build is live. Expect `1`, the pop-up embed on the home page. A `0` means the previous build is still being served: stop and roll back.
+
+```bash
+curl -s https://www.ponsonbydoctors.co.nz/ | grep -c 'class="spop"'
+```
+
+- [x] **4.** Tag the release.
+
+```bash
+git tag -a v0.1.27 -m "Release 0.1.27 — Studio pop-ups and the enrolment switch"
+```
+
+- [x] **5.** Push the tag.
+
+```bash
+git push origin v0.1.27
+```
+
+## If it goes wrong
+
+**1.** This release is fully reversible by rolling back the site alone. The Site settings type is additive and safe to leave in the Studio: the previous build does not read it.
+
+- [ ] **2.** Roll the Worker back to the previous deployment.
+
+```bash
+npx wrangler rollback --config wrangler.prod.jsonc
+```
+
+- [ ] **3.** Confirm the previous build is serving again. Expect `0`.
+
+```bash
+curl -s https://www.ponsonbydoctors.co.nz/ | grep -c 'class="spop"'
+```
