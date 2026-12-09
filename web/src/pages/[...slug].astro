@@ -33,6 +33,9 @@
  * /contact gains the spam-trap fields its form endpoint expects; see
  * withSpamTraps below.
  *
+ * /services lists the clinics as tiles in place of the filterable service
+ * list; see src/cms/clinic-tiles.ts.
+ *
  * `build.format: 'file'` turns `/clinics/skin` into `clinics/skin.html`, which
  * is what the live site serves and what `npm run verify` looks for. Do not
  * switch to `'directory'`: it would make every ported URL a redirect to a
@@ -42,6 +45,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import manifest from '../data/pages.json';
 import { store } from '../lib/cms';
 import { linkClinicCards } from '../cms/clinic-cards';
+import { clinicTiles } from '../cms/clinic-tiles';
 
 export function getStaticPaths() {
   return Object.entries(manifest.pages)
@@ -57,11 +61,14 @@ export function getStaticPaths() {
 
 const { slug } = Astro.props as { slug: string };
 
-const fragments = import.meta.glob<string>('../html/main.{clinics__*,staff,contact}.html', {
-  query: '?raw',
-  import: 'default',
-  eager: true,
-});
+const fragments = import.meta.glob<string>(
+  '../html/{main.{clinics__*,staff,contact,services,home},nav}.html',
+  {
+    query: '?raw',
+    import: 'default',
+    eager: true,
+  },
+);
 
 /**
  * ── /staff: ONE CSS RULE THAT MEANS SOMETHING ELSE OFF WEBFLOW ────────────
@@ -150,6 +157,15 @@ if (slug === 'staff') {
     throw new Error('main.staff.html: the Designer-only [wfu-switch-case] rule was not found');
   }
   body = main.replace(STAFF_DESIGNER_RULE, '');
+}
+if (slug === 'services') {
+  const main = fragments['../html/main.services.html'];
+  const nav = fragments['../html/nav.html'];
+  const home = fragments['../html/main.home.html'];
+  if (main === undefined) throw new Error('missing fragment main.services.html');
+  if (nav === undefined) throw new Error('missing fragment nav.html');
+  if (home === undefined) throw new Error('missing fragment main.home.html');
+  body = clinicTiles(main, nav, home);
 }
 if (slug.startsWith('clinics__')) {
   const main = fragments[`../html/main.${slug}.html`];
