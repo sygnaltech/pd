@@ -46,6 +46,12 @@ The cards on a clinic page are Webflow's list for that page, not "every service 
 
 A page's tabs are its own clinic's tags only. A card whose service belongs to another clinic carries that other clinic's tags, which are ignored here: the card shows under "All services" and under no tab.
 
+## Tagged services that are not on the page
+
+Webflow's list can also leave out a service that does belong to the clinic. Tagging such a service adds a card for it to its clinic's page, after the existing cards. Without that, its tab would have nothing to show.
+
+Only tagged services are added, and no card is ever removed. An untagged service that Webflow's list omits stays off the page.
+
 ## Editing tags
 
 1. Create a **Service tag**, give it a name, pick its clinic, and optionally set an order.
