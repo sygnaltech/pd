@@ -1,0 +1,83 @@
+---
+id: 3Ex4EObbyTCccS0ijxjaui
+title: Deploy — v0.1.14
+format-version: 2
+date: '2026-12-09T00:00:00.000Z'
+description: Production deploy runbook for pd v0.1.14.
+tags:
+  - deploy
+  - prod
+  - runbook
+---
+
+# Deploy — v0.1.14
+
+Ships a Sanity schema change (additive: a new `serviceTag` type and a `tags` field on services) and a content seed of 24 tags onto 33 services. The backup is precautionary; rolling back the site does not need it.
+
+## Deploy
+
+- [x] **1.** Export the production dataset, assets included, to a file outside the repo. This is the only restore copy.
+
+```bash
+npm --workspace studio exec -- sanity dataset export production ../../pd-pre-0.1.14.tar.gz
+```
+
+- [x] **2.** Deploy the Studio and its schema. `--schema-required` makes the command fail if the schema does not deploy, which is the part the seed depends on.
+
+```bash
+npm run studio:deploy -- --schema-required
+```
+
+- [x] **3.** Ask Claude to run the tag seed (24 service tags, 33 services, then publish). It is refused until step 2 has landed.
+
+> [!WARNING]
+> Steps 2, 3 and 4 are order-dependent. The seed is rejected before the schema is deployed, and a site deployed before the seed ships with no tab rows.
+
+- [x] **4.** Build and deploy the site.
+
+```bash
+npm run deploy
+```
+
+- [ ] **5.** Confirm the site is serving. Expect `200`; anything else, stop and roll back.
+
+```bash
+curl -s -o /dev/null -w "%{http_code}" https://www.ponsonbydoctors.co.nz/clinics/skin
+```
+
+- [ ] **6.** Confirm the seed reached the page. Expect `1`; `0` means the tags were not in the build, so re-run step 4 after checking step 3.
+
+```bash
+curl -s https://www.ponsonbydoctors.co.nz/clinics/skin | grep -c "data-tag-filter"
+```
+
+- [x] **7.** Tag the release.
+
+```bash
+git tag -a v0.1.14 -m "Release 0.1.14 — clinic tag filters, search overlay, clinic tiles on /services"
+```
+
+- [x] **8.** Push the tag.
+
+```bash
+git push origin v0.1.14
+```
+
+## If it goes wrong
+
+**1.** The schema change and the seed are additive and safe to leave in place. A site built from the previous code ignores both, so roll back the site alone.
+
+- [ ] **2.** Roll the Worker back to the previous deployment.
+
+```bash
+npx wrangler rollback --config wrangler.prod.jsonc
+```
+
+- [ ] **3.** Only if the seed damaged content: restore the documents from the step 1 export.
+
+```bash
+npm --workspace studio exec -- sanity dataset import ../../pd-pre-0.1.14.tar.gz production --replace
+```
+
+> [!CAUTION]
+> The import overwrites every document in the export with its backed-up copy, discarding any edits made in the Studio since step 1. It does not remove the new tag documents.
