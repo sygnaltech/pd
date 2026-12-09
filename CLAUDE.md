@@ -1,10 +1,12 @@
 
 
-
-Ponsonby Doctors site ID is 62296a1920ec667f814208e2 
+This is a Sanity + Astro site 
 
 
 Public origin is https://www.ponsonbydoctors.co.nz
 
-Staging origin is https://ponsonbydoctors.webflow.io 
 
+
+Services spreadsheet for tracking, and work is here. 
+
+https://docs.google.com/spreadsheets/d/1BMBw1MJE9BS__NgzNfEpZOEmQkyrcy8I4qnAMv6dypk/edit?gid=1679927281#gid=1679927281 
