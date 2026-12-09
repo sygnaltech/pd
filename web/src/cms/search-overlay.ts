@@ -37,10 +37,12 @@
  * navigation and opens the overlay; without JavaScript the link still works,
  * and /services is the page of clinic tiles — the same choice, as a page.
  *
- * THE BOX IS NOT FOCUSED WHEN THE OVERLAY OPENS, on purpose. Focusing it raises
- * a phone's on-screen keyboard, which covers the lower half of the clinic list
- * — the one-tap list is the point of the empty state. The font is 16px because
- * iOS zooms the page on focus for anything smaller.
+ * THE BOX IS FOCUSED WHEN THE OVERLAY OPENS, BUT ONLY WHERE THERE IS A MOUSE.
+ * With a hovering, fine pointer the visitor can type straight away. On a touch
+ * device it is NOT focused, on purpose: focusing it raises the on-screen
+ * keyboard, which covers the lower half of the clinic list — the one-tap list
+ * is the point of the empty state. There the close button takes focus instead.
+ * The font is 16px because iOS zooms the page on focus for anything smaller.
  *
  * THE SEARCH BUTTON FOLLOWS THE HAMBURGER IN THE MARKUP because both float
  * right, and the later of two right floats is the one that lands on the left.
@@ -140,7 +142,8 @@ const SCRIPT =
   `services.hidden=!q;` +
   `}` +
   `function show(e){if(e)e.preventDefault();opener=this;o.hidden=false;` +
-  `document.documentElement.style.overflow='hidden';close.focus();}` +
+  `document.documentElement.style.overflow='hidden';` +
+  `(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches?input:close).focus();}` +
   `function hide(){o.hidden=true;document.documentElement.style.overflow='';input.value='';filter();` +
   `if(opener&&opener.offsetParent!==null)opener.focus();}` +
   `var site=o.querySelector('[data-ms-action="search"]');` +
