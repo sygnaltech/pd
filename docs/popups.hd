@@ -1,0 +1,55 @@
+---
+id: 4tQm8Zc1LrVbXe6NwHy2Ks
+title: "Pop-ups"
+format-version: 2
+date: 2026-12-10
+---
+
+# Pop-ups
+
+A notice shown over the page when it loads: a closure, a holiday's hours, an offer.
+
+Pop-ups are written and switched on in Sygnal Studio's **Popups** app, in the practice's Studio account. They are not in Sanity and not in this repository. A change in Studio reaches visitors within about a minute, with no build and no deploy.
+
+The embed that shows them is [`web/src/cms/popups.ts`](../web/src/cms/popups.ts), added to every page by [`web/src/layouts/BaseLayout.astro`](../web/src/layouts/BaseLayout.astro).
+
+## What Studio controls
+
+| Setting | Effect |
+| --- | --- |
+| On/off | Off is never shown, whatever its dates say. |
+| Page path | An exact path is that page only. A path ending in `/*` is that path and everything beneath it. `/*` is every page. |
+| Start and end | Judged by Studio's clock in UTC, not the visitor's device. Either may be left open. |
+| Order | Where several are eligible on one page, the first in Studio's list is the one shown. |
+| After closing | Never again, every page view, or again after a number of days. |
+| Content | Markdown body, an optional image, and up to two buttons. |
+
+There is no draft state. A pop-up that is on and inside its dates is live, and so is any edit to it.
+
+## What the site does
+
+When a page loads it asks Studio for the pop-ups eligible on that path, and shows the first one this browser has not already closed. One pop-up per page view at most.
+
+Closing means the X, a click outside the panel, Escape, or following one of the pop-up's buttons. The browser remembers it.
+
+> [!NOTE]
+> A pop-up edited after a visitor closed it is treated as new and shown to them again. This is deliberate: the same pop-up is commonly re-used for the next closure with new dates and wording, and everybody who closed the last one would otherwise never see it. It also means correcting a live pop-up shows it once more to people who had closed it.
+
+The two standalone report pages, which have no site navigation, do not show pop-ups.
+
+If Studio cannot be reached, no pop-up is shown and the page is otherwise unaffected.
+
+## Configuration
+
+Two values under `studio` in [`project.jsonc`](../project.jsonc): Studio's origin and the account's embed key. The key is public by design. It is in every page's source and can only read pop-ups that are switched on.
+
+> [!WARNING]
+> Rotating the embed key in Studio stops pop-ups on the site until the new key is put in `project.jsonc` and the site is deployed.
+
+Removing either value removes the embed from every page at the next build.
+
+## The Webflow modals
+
+The Webflow site's Modals and Alerts collections were migrated to Sanity as `modal` and `alert` documents. Nothing on the site reads them. They are kept as a record of past wording; a pop-up to be shown again is recreated in Studio.
+
+The Webflow modal library is still loaded by the ported page head, and the nav still carries its empty list. Both are part of the verbatim port and do nothing.

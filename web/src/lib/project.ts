@@ -33,6 +33,7 @@ export interface ProjectConfig {
     studioHost: string;
     apiVersion?: string;
   };
+  studio?: { origin?: string; popupsKey?: string };
   cloudflare?: {
     accountId?: string;
     zone?: string;

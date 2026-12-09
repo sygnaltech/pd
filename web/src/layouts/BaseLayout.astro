@@ -32,6 +32,7 @@ import { withSearchOverlay } from '../cms/search-overlay';
 import { clinicRenames, renameClinics, renameTitle } from '../cms/clinic-names';
 import { dropPagelessClinics } from '../cms/clinic-page';
 import { orderClinics } from '../cms/clinic-order';
+import { popupsEmbed } from '../cms/popups';
 import { store } from '../lib/cms';
 
 interface Props {
@@ -230,7 +231,12 @@ const renames = clinicRenames(nav, frag('main.home.html') ?? '', cms);
 // A clinic with no services has no page, so nothing lists it; see
 // src/cms/clinic-page.ts. What is left is put in the order the Clinic
 // documents give; see src/cms/clinic-order.ts.
-const body = orderClinics(dropPagelessClinics(renameClinics(assembled, renames), cms), cms);
+// Pop-ups come from Studio when the page loads; see src/cms/popups.ts. Only a
+// page with the site's nav gets the embed: the standalone report pages are
+// documents, not pages of the site, and a notice over one is noise.
+const popups = main.includes('<!--wf:nav-->') ? popupsEmbed() : '';
+const body =
+  orderClinics(dropPagelessClinics(renameClinics(assembled, renames), cms), cms) + popups;
 const title = renameTitle(page.title, renames);
 const ogTitle = renameTitle(page.ogTitle, renames);
 

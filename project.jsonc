@@ -29,6 +29,15 @@
 		// site's read client.
 		"apiVersion": "vX"
 	},
+	"studio": {
+		// Sygnal Studio, which serves the site's pop-ups; see
+		// web/src/cms/popups.ts. The embed key is one per Studio account and is
+		// PUBLIC BY DESIGN: it sits in every page's source and can only read
+		// pop-ups that are switched on. Rotating it in Studio means changing it
+		// here and deploying, and pop-ups stop showing in between.
+		"origin": "https://studio.sygnal.com",
+		"popupsKey": "3GNAvJ7KjcocMEJU0bVDRYB1"
+	},
 	"cloudflare": {
 		"accountId": "9095ee3415dc7ee4e497da2a3c8d1992", // Sygnal
 		"zone": "sygnal.cloud",

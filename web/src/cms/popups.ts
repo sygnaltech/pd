@@ -1,0 +1,157 @@
+/**
+ * Pop-ups, served by Sygnal Studio and shown by this embed.
+ *
+ * THIS IS A DELIBERATE DEPARTURE FROM THE LIVE SITE.
+ *
+ * On Webflow the pop-ups were a CMS collection, Modals, rendered into every
+ * page and shown by a library script. Those documents came across to Sanity
+ * and nothing reads them: a static site would need a rebuild and a deploy to
+ * put up a closure notice, which is exactly the thing a pop-up is for.
+ *
+ * So the pop-ups live in Studio's Popups app instead, and the page asks Studio
+ * which one to show WHEN IT LOADS. Switching one on, or editing it, reaches
+ * visitors within about a minute with no build.
+ *
+ * ── WHAT STUDIO DECIDES, AND WHAT THIS DECIDES ────────────────────────────
+ *
+ * Studio decides everything about WHICH pop-ups are eligible: the on/off
+ * toggle, the page path, the date window (by its own clock, never the
+ * visitor's), and the priority order. The endpoint returns only pop-ups that
+ * pass all of those, already in order, with the body rendered to HTML.
+ *
+ * This script decides one thing: which of those the visitor HAS ALREADY
+ * CLOSED. It shows the first one they have not, and only ever one per page
+ * view.
+ *
+ * ── WHAT "ALREADY CLOSED" MEANS ───────────────────────────────────────────
+ *
+ * Closing a pop-up — the X, the backdrop, Escape, or following one of its
+ * buttons — records the time and the pop-up's `updated_at` in localStorage,
+ * under its id. Studio's three behaviours are then:
+ *
+ *   once     not shown again
+ *   always   shown on every matching page view; nothing is recorded
+ *   days     shown again once that many days have passed
+ *
+ * A POP-UP EDITED SINCE THE VISITOR CLOSED IT COUNTS AS NEW, for `once` and
+ * `days` alike. This practice re-uses a pop-up for each new closure: the same
+ * one is given new dates and new wording. Keyed on the id alone, everybody who
+ * closed the last notice would never see the next. The price is that fixing a
+ * typo in a live pop-up shows it once more to people who had closed it.
+ *
+ * Where localStorage is unavailable nothing can be remembered, and the pop-up
+ * shows on every page view. That is the safe direction for a closure notice.
+ *
+ * ── FAILURE IS SILENT ─────────────────────────────────────────────────────
+ *
+ * No key configured, Studio unreachable, a response that is not the expected
+ * shape: no pop-up, no error on the page. A pop-up is never worth breaking a
+ * page for.
+ *
+ * ── THE BODY IS STUDIO'S HTML, INSERTED AS HTML ───────────────────────────
+ *
+ * `content_html` is the Markdown written in Studio, rendered there. It is
+ * first-party content from an account only the practice's own editors can
+ * write to, the same trust the rest of the page's CMS content has.
+ *
+ * ── WHERE IT GOES ─────────────────────────────────────────────────────────
+ *
+ * On every page that has the site's nav. The two standalone report pages have
+ * no shell and get no pop-up; see BaseLayout. Its backdrop and panel follow
+ * the search overlay's (src/cms/search-overlay.ts), and it sits above it.
+ *
+ * THE WEBFLOW MODAL LIBRARY IS STILL LOADED by head-custom.html, and the nav
+ * still carries its empty list. Both are the verbatim port and do nothing.
+ */
+import project from '../lib/project';
+
+const CLOSE_ICON =
+  `<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24">` +
+  `<path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"></path></svg>`;
+
+const STYLE =
+  `<style>` +
+  `.spop{position:fixed;inset:0;z-index:10001;display:flex;justify-content:center;align-items:center;` +
+  `padding:16px;background-color:#074b7ecc;cursor:pointer}` +
+  `.spop[hidden],.spop [hidden]{display:none!important}` +
+  `.spop_panel{position:relative;display:flex;flex-direction:column;width:100%;max-width:440px;max-height:100%;` +
+  `overflow:hidden;border-radius:20px;background-color:var(--white);cursor:auto;box-shadow:1px 0 18px #0003}` +
+  `.spop_close{position:absolute;top:12px;right:12px;z-index:1;width:40px;height:40px;padding:8px;border:0;` +
+  `border-radius:12px;background-color:var(--primary-color);color:var(--white);line-height:0;cursor:pointer}` +
+  `.spop_close svg{display:block;width:24px;height:24px}` +
+  `.spop_image{flex:none;display:block;width:100%;height:180px;object-fit:cover}` +
+  `.spop_body{flex:1;min-height:0;overflow-y:auto;padding:24px 20px;color:var(--heading-black)}` +
+  `.spop_panel.spop_plain .spop_body{padding-top:60px}` +
+  `.spop_content>:first-child{margin-top:0}` +
+  `.spop_content>:last-child{margin-bottom:0}` +
+  `.spop_content h1{font-size:28px;line-height:1.2}` +
+  `.spop_content h2{font-size:22px;line-height:1.25}` +
+  `.spop_content h3{font-size:18px;line-height:1.3}` +
+  `.spop_buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}` +
+  `.spop_buttons .button{text-align:center}` +
+  `@media screen and (min-width:768px){` +
+  `.spop{padding:24px}` +
+  `.spop_panel{flex-direction:row;max-width:820px}` +
+  `.spop_panel.spop_plain{max-width:560px}` +
+  `.spop_image{width:42%;height:auto;min-height:320px}` +
+  `.spop_body{padding:40px 64px 40px 36px}` +
+  `.spop_panel.spop_plain .spop_body{padding-top:40px}}` +
+  `</style>`;
+
+const MARKUP =
+  `<div class="spop" hidden>` +
+  `<div class="spop_panel" role="dialog" aria-modal="true" aria-label="Notice">` +
+  `<button type="button" class="spop_close" aria-label="Close">${CLOSE_ICON}</button>` +
+  `<img class="spop_image" alt="" hidden/>` +
+  `<div class="spop_body"><div class="spop_content"></div><div class="spop_buttons" hidden></div></div>` +
+  `</div></div>`;
+
+const script = (endpoint: string): string =>
+  `<script>(function(){` +
+  `var o=document.querySelector('.spop');if(!o||!window.fetch)return;` +
+  `var panel=o.querySelector('.spop_panel'),close=o.querySelector('.spop_close'),` +
+  `image=o.querySelector('.spop_image'),content=o.querySelector('.spop_content'),` +
+  `buttons=o.querySelector('.spop_buttons');` +
+  `var current=null,before=null;` +
+  `function seen(p){` +
+  `var mode=p.behavior&&p.behavior.mode;if(mode==='always')return false;` +
+  `var rec;try{rec=JSON.parse(localStorage.getItem('spop:'+p.id));}catch(e){return false;}` +
+  `if(!rec||rec.v!==p.updated_at)return false;` +
+  `if(mode==='days')return Date.now()-rec.at<(p.behavior.days||7)*864e5;` +
+  `return true;}` +
+  `function remember(){` +
+  `if(!current||(current.behavior&&current.behavior.mode==='always'))return;` +
+  `try{localStorage.setItem('spop:'+current.id,JSON.stringify({at:Date.now(),v:current.updated_at}));}catch(e){}}` +
+  `function hide(){if(o.hidden)return;remember();o.hidden=true;document.documentElement.style.overflow='';` +
+  `if(before&&before.focus)before.focus();}` +
+  `function show(p){current=p;` +
+  `content.innerHTML=p.content_html||'';` +
+  `if(p.image&&p.image.url){image.src=p.image.url;image.alt=p.image.alt||'';image.hidden=false;` +
+  `panel.classList.remove('spop_plain');}` +
+  `else{image.hidden=true;panel.classList.add('spop_plain');}` +
+  `buttons.textContent='';` +
+  `(p.buttons||[]).forEach(function(b,i){if(!b||!b.url)return;` +
+  `var a=document.createElement('a');a.className='button w-button';a.href=b.url;` +
+  `a.textContent=b.label||b.url;a.addEventListener('click',remember);buttons.appendChild(a);});` +
+  `buttons.hidden=!buttons.children.length;` +
+  `before=document.activeElement;o.hidden=false;` +
+  `document.documentElement.style.overflow='hidden';close.focus();}` +
+  `close.addEventListener('click',hide);` +
+  `o.addEventListener('click',function(e){if(e.target===o)hide();});` +
+  `document.addEventListener('keydown',function(e){if(e.key==='Escape')hide();});` +
+  `fetch(${JSON.stringify(endpoint)}+encodeURIComponent(location.pathname))` +
+  `.then(function(r){return r.ok?r.json():null;})` +
+  `.then(function(d){var list=d&&d.popups;if(!list||!list.length)return;` +
+  `for(var i=0;i<list.length;i++){if(list[i]&&list[i].id&&!seen(list[i])){show(list[i]);return;}}})` +
+  `.catch(function(){});` +
+  `})();</` +
+  `script>`;
+
+/** The pop-up embed, or nothing when Studio is not configured for this site. */
+export function popupsEmbed(): string {
+  const origin = project.studio?.origin?.replace(/\/+$/, '');
+  const key = project.studio?.popupsKey;
+  if (!origin || !key) return '';
+  const endpoint = `${origin}/api/popups/serve?key=${encodeURIComponent(key)}&path=`;
+  return `${MARKUP}${STYLE}${script(endpoint)}`;
+}
