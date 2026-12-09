@@ -62,6 +62,10 @@ export default defineCliConfig({
    * Nested under `deployment` as required from @sanity/cli 8.x — a top-level
    * `autoUpdates` still builds but warns, and a setting that is merely warned
    * about is one that stops being honoured at some later version.
+   *
+   * `appId` names the deployed Studio application, so `sanity deploy` goes to
+   * it without prompting. It is the id the CLI printed on the first deploy
+   * that asked, and is an identifier, not a credential.
    */
-  deployment: { autoUpdates: false },
+  deployment: { autoUpdates: false, appId: 'e68jr31y0bhxn1pdv97gegvb' },
 });
