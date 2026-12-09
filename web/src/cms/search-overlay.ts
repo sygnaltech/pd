@@ -1,12 +1,18 @@
 /**
- * Search on a phone: a button beside the hamburger, opening an overlay.
+ * The search overlay, and the two buttons that open it.
  *
  * THIS IS A DELIBERATE DEPARTURE FROM THE LIVE SITE.
  *
- * On Webflow the top bar's search box is the same at every width. Below 768px
- * — Webflow's mobile-landscape breakpoint — it is hidden here, and a search
- * button sits just left of the hamburger instead. It opens a full-screen
- * overlay holding the search box. Above 767px nothing changes.
+ * One full-screen overlay holds a search box and the list of clinics. Two
+ * things open it:
+ *
+ *   the appointment button   at every width. On Webflow it is a plain link to
+ *                            /services; here it opens the overlay, so "make an
+ *                            appointment" starts with picking a clinic.
+ *   a search button          below 768px only — Webflow's mobile-landscape
+ *                            breakpoint. It sits just left of the hamburger,
+ *                            and the top bar's own search box is hidden at
+ *                            that width. Above 767px the top bar is unchanged.
  *
  * Done at build time rather than in `nav.html` so the fragment stays the
  * verbatim Webflow shell and a re-extract cannot undo it.
@@ -21,22 +27,30 @@
  *
  * NEITHER LIST IS WRITTEN OUT HERE. The clinics come from src/cms/clinics.ts.
  * The services are the top bar's own autocomplete list, lifted as-is, so the
- * overlay finds exactly what the desktop box finds and matches on the same two
- * attributes. In the copy those attributes are renamed from `wfu-autocomplete-*`
- * to `data-ms-*`: the desktop box's script owns the `wfu-` names, and a second
- * set of them outside its container is not something it was written for.
+ * overlay finds exactly what the top bar's box finds and matches on the same
+ * two attributes. In the copy those attributes are renamed from
+ * `wfu-autocomplete-*` to `data-ms-*`: the top bar's script owns the `wfu-`
+ * names, and a second set of them outside its container is not something it
+ * was written for.
+ *
+ * THE APPOINTMENT BUTTON STAYS A LINK TO /services. The script cancels the
+ * navigation and opens the overlay; without JavaScript the link still works,
+ * and /services is the page of clinic tiles — the same choice, as a page.
  *
  * THE BOX IS NOT FOCUSED WHEN THE OVERLAY OPENS, on purpose. Focusing it raises
- * the on-screen keyboard, which covers the lower half of the clinic list — the
- * one-tap list is the point of the empty state. The font is 16px because iOS
- * zooms the page on focus for anything smaller.
+ * a phone's on-screen keyboard, which covers the lower half of the clinic list
+ * — the one-tap list is the point of the empty state. The font is 16px because
+ * iOS zooms the page on focus for anything smaller.
  *
- * THE BUTTON FOLLOWS THE HAMBURGER IN THE MARKUP because both float right, and
- * the later of two right floats is the one that lands on the left.
+ * THE SEARCH BUTTON FOLLOWS THE HAMBURGER IN THE MARKUP because both float
+ * right, and the later of two right floats is the one that lands on the left.
+ *
+ * From 768px up the overlay's content is held to a centred column, so the
+ * clinic list does not sit against the left edge of a wide screen.
  *
  * Every pattern throws when it stops matching, because a re-extract that
- * reworded the nav would otherwise ship a phone layout with no search at all —
- * the top bar's box hidden and nothing put in its place.
+ * reworded the nav would otherwise ship a button that opens nothing — or a
+ * phone layout with no search at all.
  */
 import { readClinics } from './clinics';
 
@@ -49,11 +63,15 @@ const SEARCH_ICON = new RegExp(
 
 const SERVICE_LIST = /<nav class="dropdown-list-3 w-dropdown-list">([\s\S]*?)<\/nav>/;
 
-/** The list's last row, "Search the site", which the desktop script wires up itself. */
+/** The list's last row, "Search the site", which the top bar's script wires up itself. */
 const SITE_SEARCH_ITEM = '<a wfu-autocomplete-item-action="search" href="#"';
 
 const HAMBURGER =
   '<div class="nav_menu-mobile w-nav-button"><div class="nav_menu-mobile-icon w-icon-nav-menu"></div></div>';
+
+/** The header's appointment button: the opening tag only, so its contents stay Webflow's. */
+const APPOINTMENT_BUTTON =
+  /<a href="\/services" class="header_button w-inline-block">(?=<div class="header-button"><img\b[^>]*\bclass="header-calendar-icon"\/>)/;
 
 const HEADER_CLOSE = /<\/header>\s*$/;
 
@@ -78,10 +96,14 @@ const STYLE =
   `.msearch_form{flex:1;margin:0}` +
   `.msearch_input.w-input{height:48px;margin-bottom:0;font-size:16px}` +
   `.msearch_body{flex:1;overflow-y:auto;padding:20px 20px 32px}` +
+  `@media screen and (min-width:768px){` +
+  `.msearch_bar{padding:24px max(20px,calc(50% - 360px))}` +
+  `.msearch_body{padding:28px max(20px,calc(50% - 360px)) 48px}}` +
   `.msearch_group .header_section-heading{margin-bottom:8px}` +
   `.msearch_group+.msearch_group{margin-top:20px}` +
   `.msearch_clinic{display:flex;align-items:center;gap:14px;padding:8px 0;color:var(--heading-black);` +
   `font-family:Poppins,sans-serif;font-size:17px;font-weight:500;text-decoration:none}` +
+  `.msearch_clinic:hover{color:var(--primary-color)}` +
   `.msearch_clinic .category-item-icon{flex:none;width:48px;height:48px;margin:0}` +
   `.msearch_clinic .category-bar-icon{width:100%;height:100%;padding:9px}` +
   `.msearch .find_list-item{padding-left:0;padding-right:0;color:var(--heading-black)}` +
@@ -89,34 +111,38 @@ const STYLE =
 
 const SCRIPT =
   `<script>(function(){` +
-  `var o=document.querySelector('.msearch'),open=document.querySelector('.msearch_open');` +
-  `if(!o||!open)return;` +
+  `var o=document.querySelector('.msearch');` +
+  `var openers=[].slice.call(document.querySelectorAll('.msearch_open,[data-ms-open]'));` +
+  `if(!o||!openers.length)return;` +
   `var close=o.querySelector('.msearch_close'),input=o.querySelector('.msearch_input');` +
   `var clinics=o.querySelector('[data-ms-group="clinics"]'),services=o.querySelector('[data-ms-group="services"]');` +
   `var rows=[].slice.call(o.querySelectorAll('[data-ms-match]'));` +
+  `var opener=null;` +
   `function filter(){` +
-  `var q=input.value.trim().toLowerCase(),inClinics=0,inServices=0;` +
+  `var q=input.value.trim().toLowerCase(),inClinics=0;` +
   `rows.forEach(function(a){` +
   `var text=(a.getAttribute('data-ms-match')+' '+(a.getAttribute('data-ms-secondary')||'')).toLowerCase();` +
   `var hit=!q||text.indexOf(q)>-1,row=a.closest('[role="listitem"]')||a;` +
   `row.hidden=!hit;` +
-  `if(hit){if(clinics.contains(a))inClinics++;else inServices++;}` +
+  `if(hit&&clinics.contains(a))inClinics++;` +
   `});` +
   `clinics.hidden=!inClinics;` +
   `services.hidden=!q;` +
   `}` +
+  `function show(e){if(e)e.preventDefault();opener=this;o.hidden=false;` +
+  `document.documentElement.style.overflow='hidden';close.focus();}` +
+  `function hide(){o.hidden=true;document.documentElement.style.overflow='';input.value='';filter();` +
+  `if(opener&&opener.offsetParent!==null)opener.focus();}` +
   `var site=o.querySelector('[data-ms-action="search"]');` +
   `if(site)site.addEventListener('click',function(e){e.preventDefault();input.form.submit();});` +
-  `function show(){o.hidden=false;document.documentElement.style.overflow='hidden';close.focus();}` +
-  `function hide(){o.hidden=true;document.documentElement.style.overflow='';input.value='';filter();open.focus();}` +
-  `open.addEventListener('click',show);` +
+  `openers.forEach(function(b){b.addEventListener('click',show);});` +
   `close.addEventListener('click',hide);` +
   `input.addEventListener('input',filter);` +
   `document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!o.hidden)hide();});` +
   `})();</` +
   `script>`;
 
-export function withMobileSearch(nav: string, home: string): string {
+export function withSearchOverlay(nav: string, home: string): string {
   const icon = SEARCH_ICON.exec(nav)?.[1];
   if (!icon) throw new Error('nav.html: the top bar search item was not found');
 
@@ -126,6 +152,9 @@ export function withMobileSearch(nav: string, home: string): string {
   }
   if (!nav.includes(HAMBURGER)) {
     throw new Error('nav.html: the mobile menu button was not found');
+  }
+  if (!APPOINTMENT_BUTTON.test(nav)) {
+    throw new Error('nav.html: the header appointment button was not found');
   }
   if (!HEADER_CLOSE.test(nav)) {
     throw new Error('nav.html: the closing </header> was not found');
@@ -152,7 +181,7 @@ export function withMobileSearch(nav: string, home: string): string {
     )
     .join('');
 
-  const button =
+  const searchButton =
     `<button type="button" class="msearch_open" aria-label="Search" aria-haspopup="dialog">` +
     `${icon}</button>`;
 
@@ -173,6 +202,11 @@ export function withMobileSearch(nav: string, home: string): string {
     `</div></div>`;
 
   return nav
-    .replace(HAMBURGER, () => HAMBURGER + button)
+    .replace(HAMBURGER, () => HAMBURGER + searchButton)
+    .replace(
+      APPOINTMENT_BUTTON,
+      () =>
+        `<a href="/services" data-ms-open="" aria-haspopup="dialog" class="header_button w-inline-block">`,
+    )
     .replace(HEADER_CLOSE, () => `${overlay}${STYLE}${SCRIPT}</header>`);
 }
