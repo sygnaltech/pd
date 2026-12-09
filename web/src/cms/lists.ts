@@ -6,7 +6,7 @@
  * whose markup really is identical across templates is shared here. Each
  * binder takes the `.w-dyn-list` element it is to fill.
  */
-import { created, img, longDate, type Doc, type Store } from '../lib/cms';
+import { bySeq, created, img, longDate, type Doc, type Store } from '../lib/cms';
 import type { El, Tpl } from '../lib/tpl';
 
 /**
@@ -64,16 +64,12 @@ export function relatedClinics(
 }
 
 /**
- * The row of clinic tiles: every Featured clinic, oldest first.
- *
- * No clinic has a Seq, so the order is Webflow's default for this list, which
- * is creation order.
+ * The row of clinic tiles: every Featured clinic, in the order the Clinic
+ * documents give — the same order every other clinic list is put in by
+ * src/cms/clinic-order.ts.
  */
 export function clinicBar(t: Tpl, list: El, cms: Store): void {
-  const clinics = cms
-    .of('clinic')
-    .filter((c) => c.featured)
-    .sort((a, b) => created(a).localeCompare(created(b)));
+  const clinics = bySeq(cms.of('clinic').filter((c) => c.featured));
 
   t.list(list, clinics, (item, clinic) => {
     t.attr(t.one('a.w-inline-block', item), 'href', clinic.pagePath);

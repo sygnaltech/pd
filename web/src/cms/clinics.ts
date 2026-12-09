@@ -5,9 +5,13 @@
  * build needs the clinics — the /services tiles, the mobile search overlay —
  * it reads them from the two places Webflow rendered them:
  *
- *   nav.html         the "Our Clinics" dropdown — which clinics exist, in what
- *                    order, what each is called, its icon and its URL
+ *   nav.html         the "Our Clinics" dropdown — which clinics exist, what
+ *                    each is called, its icon and its URL
  *   main.home.html   the home page's clinic bar — each clinic's colour
+ *
+ * The order they come back in is the nav's, and is not the order they are
+ * shown in: every list built from them is sorted afterwards by the Clinic
+ * documents' Order; see src/cms/clinic-order.ts.
  *
  * So a clinic added to the nav appears everywhere, and a renamed one is renamed
  * everywhere. A clinic the bar does not carry has no colour of its own and

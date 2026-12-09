@@ -31,6 +31,7 @@ import { SITE_ORIGIN } from '../lib/project';
 import { withSearchOverlay } from '../cms/search-overlay';
 import { clinicRenames, renameClinics, renameTitle } from '../cms/clinic-names';
 import { dropPagelessClinics } from '../cms/clinic-page';
+import { orderClinics } from '../cms/clinic-order';
 import { store } from '../lib/cms';
 
 interface Props {
@@ -227,8 +228,9 @@ const assembled = withLocales(
 const cms = await store();
 const renames = clinicRenames(nav, frag('main.home.html') ?? '', cms);
 // A clinic with no services has no page, so nothing lists it; see
-// src/cms/clinic-page.ts.
-const body = dropPagelessClinics(renameClinics(assembled, renames), cms);
+// src/cms/clinic-page.ts. What is left is put in the order the Clinic
+// documents give; see src/cms/clinic-order.ts.
+const body = orderClinics(dropPagelessClinics(renameClinics(assembled, renames), cms), cms);
 const title = renameTitle(page.title, renames);
 const ogTitle = renameTitle(page.ogTitle, renames);
 
@@ -324,12 +326,29 @@ const canonical = new URL(page.path, SITE_ORIGIN).href;
       Making the wrapper a wrapping flex row gives one gap that holds both side
       by side and when the second button wraps under the first. A hero with a
       single button, which is every other slide, looks exactly as it did.
+
+      THE CLINIC BAR SPREADS OVER HOWEVER MANY CLINICS IT HOLDS.
+      The stylesheet lays the bar out as seven fixed columns, one per clinic
+      Webflow listed. A clinic without a page is dropped from the bar
+      (src/cms/clinic-page.ts), and the ones left then sat in columns sized by
+      their own text, bunched and unevenly spaced.
+      From 768px up the bar is one row of equal columns, as many as it has
+      clinics, so the icons are evenly spaced across the section whatever the
+      count. Below that the stylesheet's four- and three-column wrapping grids
+      are left as they are.
     */}
     <style is:inline>
       .hero-content-button {
         display: flex;
         flex-wrap: wrap;
         gap: 16px;
+      }
+      @media screen and (min-width: 768px) {
+        .clinic-bar_list {
+          grid-template-columns: none;
+          grid-auto-flow: column;
+          grid-auto-columns: minmax(0, 1fr);
+        }
       }
     </style>
   </head>

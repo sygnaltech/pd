@@ -25,6 +25,25 @@ A clinic with no services has no page. It is also left out of:
 
 The Clinic document itself can stay in Sanity. Give it a service again and its page and links come back on the next build.
 
+## The order of the clinics
+
+Every list of clinics follows the `order` field on the Clinic documents, lowest first:
+
+- the nav's "Our Clinics" list
+- the clinic bar on every page that has one
+- the clinic tiles on `/services`
+- the clinic list in the search overlay
+
+To move a clinic, change its Order in the Studio, publish, and rebuild. The numbers only need to be in the right sequence; leaving gaps between them makes it easy to slot a clinic in later. In the Studio, sorting the Clinic list by "Site order" shows the clinics as the site will.
+
+A clinic with no Order comes before every numbered one. Two clinics with the same Order keep the order they were created in.
+
+The related clinics on an article or a concern are not affected. They stay in the order listed on that document.
+
+Implemented in [`web/src/cms/clinic-order.ts`](../web/src/cms/clinic-order.ts).
+
+On screens 768px and wider the clinic bar is a single row, and the clinics share its width equally however many there are.
+
 ## The cards
 
 A clinic page shows one card for every service whose clinic is that clinic, ordered by the service's `order` field. Moving a service to another clinic moves its card to that clinic's page.
