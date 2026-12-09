@@ -334,3 +334,51 @@ export const MODEL = {
 
 /** Document type names, in desk order. */
 export const TYPES = Object.keys(MODEL);
+
+/**
+ * ── WHAT WAS NEVER IN WEBFLOW ─────────────────────────────────────────────
+ *
+ * `MODEL` is the Webflow CMS, row for row, and the converter and the verifier
+ * hold Sanity to it: a type or field added there is one they expect to find in
+ * the Webflow dump. Anything this site gained AFTER the migration is declared
+ * here instead, so those two keep describing the migration and nothing else.
+ *
+ * Read by `schema/index.mjs` (the Studio) and `web/src/lib/cms.ts` (the site).
+ * Not read by anything under `migration-scripts/`.
+ *
+ * Row shape is the model's, with `null` where the Webflow key would be.
+ *
+ * SERVICE TAGS. A clinic page lists its services, and a row of tabs filters
+ * that list. A tag is one tab:
+ *
+ *   - it belongs to exactly ONE clinic (`clinic`, required), so two clinics
+ *     can each have their own tag of the same name without sharing it
+ *   - a service carries any number of them (`service.tags`), and may only
+ *     carry tags of its own clinic
+ *
+ * Categories are deliberately not reused for this. A service has one category,
+ * four categories are shared between clinics, and `/category/<slug>` pages and
+ * the service template's lists are built on them as they stand.
+ *
+ * `scopeBy` names the field BOTH documents share: the Studio's picker offers
+ * only the tags whose `clinic` is the service's own `clinic`.
+ */
+export const NATIVE = {
+  serviceTag: {
+    title: 'Service tag',
+    path: null,
+    orderBy: 'order',
+    fields: [
+      [null, 'clinic', 'ref', 'Clinic', { to: 'clinic', required: true }],
+      [null, 'order', 'number', 'Order'],
+    ],
+  },
+};
+
+/** Fields added to a Webflow-born type. Keyed by that type's name. */
+export const NATIVE_FIELDS = {
+  service: [[null, 'tags', 'refs', 'Tags', { to: 'serviceTag', scopeBy: 'clinic' }]],
+};
+
+/** Native document type names. */
+export const NATIVE_TYPES = Object.keys(NATIVE);

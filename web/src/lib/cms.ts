@@ -14,7 +14,7 @@
  */
 import { imageUrl, liveClient } from './sanity';
 import { renderPortableText, type Block } from './portable';
-import { TYPES } from '../../../schema/model.mjs';
+import { NATIVE_TYPES, TYPES } from '../../../schema/model.mjs';
 
 export interface Ref {
   _ref: string;
@@ -61,7 +61,8 @@ async function load(): Promise<Store> {
   // show for it. This is one request per build; the CDN saves nothing here.
   const all = await liveClient.fetch<Doc[]>(
     `*[_type in $types] | order(_type asc, name asc)`,
-    { types: TYPES },
+    // The Webflow-born types, plus the ones this site gained afterwards.
+    { types: [...TYPES, ...NATIVE_TYPES] },
   );
   const byId = new Map(all.map((d) => [d._id, d]));
   const byType = new Map<string, Doc[]>();

@@ -9,6 +9,9 @@ date: 2026-10-20
 
 Client-side show/hide filtering of service cards on clinic pages, driven entirely by HTML attributes. A row of filter buttons sits above a Collection List of service cards; clicking a button shows the cards whose category matches and hides the rest.
 
+> [!NOTE]
+> A clinic page whose services are tagged in Sanity shows a tag row instead of this one. See [Clinic Tag Filtering](clinic-tag-filtering.hd).
+
 Implemented in [`src/filter.ts`](../src/filter.ts), wired up by [`src/page/clinic.ts`](../src/page/clinic.ts), which is routed from `/clinics/*` in [`src/routes.ts`](../src/routes.ts).
 
 ## Attribute contract

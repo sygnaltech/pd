@@ -26,7 +26,8 @@
  * ── THE TWO PLACES A STATIC PAGE IS CHANGED ───────────────────────────────
  *
  * The /clinics/* pages get their service cards linked. On the live site those
- * cards go nowhere; see src/cms/clinic-cards.ts.
+ * cards go nowhere; see src/cms/clinic-cards.ts. Where the clinic's services
+ * are tagged they also get a row of filter tabs; see src/cms/clinic-tags.ts.
  *
  * /staff loses one Designer-only CSS rule; see STAFF_DESIGNER_RULE below.
  *
@@ -46,6 +47,7 @@ import manifest from '../data/pages.json';
 import { store } from '../lib/cms';
 import { linkClinicCards } from '../cms/clinic-cards';
 import { clinicTiles } from '../cms/clinic-tiles';
+import { tagClinicCards } from '../cms/clinic-tags';
 
 export function getStaticPaths() {
   return Object.entries(manifest.pages)
@@ -170,7 +172,8 @@ if (slug === 'services') {
 if (slug.startsWith('clinics__')) {
   const main = fragments[`../html/main.${slug}.html`];
   if (main === undefined) throw new Error(`missing fragment main.${slug}.html`);
-  body = linkClinicCards(slug, main, await store());
+  const cms = await store();
+  body = tagClinicCards(slug, linkClinicCards(slug, main, cms), cms);
 }
 ---
 

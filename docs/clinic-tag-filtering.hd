@@ -1,0 +1,65 @@
+---
+id: 2jH5gFembKUpnJs98Z9w2c
+title: "Clinic Tag Filtering"
+format-version: 2
+date: 2026-12-09
+---
+
+# Clinic Tag Filtering
+
+A row of tabs above the service cards on a clinic page. "All services" is first and selected; each other tab is a tag, and picking one shows only the cards carrying that tag.
+
+Tags live in Sanity. The row is built into the page at build time by [`web/src/cms/clinic-tags.ts`](../web/src/cms/clinic-tags.ts), called from [`web/src/pages/[...slug].astro`](../web/src/pages/[...slug].astro) for every `/clinics/*` page.
+
+This is separate from [Clinic Category Filtering](clinic-category-filtering.hd), the older Webflow filter that compares one category per card. Tags are many-to-many, which that filter cannot express.
+
+## The content model
+
+Two additions, both declared under `NATIVE` in [`schema/model.mjs`](../schema/model.mjs) because neither ever existed in Webflow:
+
+| Where | Field | Purpose |
+| --- | --- | --- |
+| `serviceTag` (new document type) | `name` | The tab's label. |
+| | `clinic` | The one clinic the tag belongs to. Required. |
+| | `order` | Position in the row, ascending. Unset sorts first. |
+| `service` | `tags` | The tags this service carries. Any number. |
+
+A tag belongs to exactly one clinic. Two clinics that want a tag of the same name each create their own.
+
+A service may only carry tags of its own clinic. In the Studio, the tag picker on a service lists that service's clinic's tags and nothing else, and lists nothing until the service has a clinic.
+
+Categories are unchanged. A service still has one category, and `/category/<slug>` pages and the service page's lists are still built on them.
+
+## When a page gets a row
+
+No tags is the default, and a clinic page without any is rendered exactly as before.
+
+A row appears when the clinic has at least one tag carried by at least one card on its page.
+
+- A tag that no card carries gets no tab.
+- A clinic whose tags are all unused gets no row.
+- On the Cosmetic clinic page, the tag row replaces Webflow's category row once that clinic has tags in use. Until then Webflow's row stays.
+
+## Cards from other clinics
+
+The cards on a clinic page are Webflow's list for that page, not "every service whose clinic is this one". The General Health page, for instance, shows services that belong to the urgent care, sexual health and immigration clinics.
+
+A page's tabs are its own clinic's tags only. A card whose service belongs to another clinic carries that other clinic's tags, which are ignored here: the card shows under "All services" and under no tab.
+
+## Editing tags
+
+1. Create a **Service tag**, give it a name, pick its clinic, and optionally set an order.
+2. Open each service that should carry it and add it under **Tags**.
+3. Publish both, then rebuild the site. Pages are static, so nothing changes until the next build.
+
+> [!NOTE]
+> Moving a service to a different clinic does not remove its old tags. They stop appearing anywhere, because no page of the new clinic recognises them. Clear them and pick from the new clinic's tags.
+
+## How the row works in the page
+
+Each card's list item carries the ids of its tags in `data-tags`, space separated. Each tab carries one tag id in `data-tag`; "All services" carries an empty one.
+
+A small inline script, emitted with the row, shows a list item when the selected tab's id is empty or is one of the item's ids, and hides it otherwise. The selected tab has `data-tag-current="true"` and `aria-pressed="true"`.
+
+The tabs reuse the Cosmetic page's filter button classes, so they match the existing buttons. They respond to click, Enter and Space.
+
