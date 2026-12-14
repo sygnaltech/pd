@@ -12,6 +12,9 @@
  * answering 404 on the day the domain moves. The four whose TARGET differs from
  * Webflow's say so in their `why`.
  *
+ * ONE ENTRY IS NEITHER: /enrol/start, the last in the array, is a page on
+ * Webflow and goes to another site altogether. It is the only external target.
+ *
  * A THIRD GROUP, added later, is linked from nowhere at all and came from
  * Webflow's own redirect table — see the last section of the array.
  *
@@ -49,6 +52,15 @@
  * 301 is the only status used: these are permanent, and a 302 would tell
  * Google to keep the old URL in the index.
  */
+/**
+ * The practice's hosted enrolment form, on its patient-management system. The
+ * /enrol/start redirect below and the "ENROL TODAY!" buttons on /enrol (see
+ * web/src/cms/enrolment.ts) both read it from here.
+ */
+export const ENROL_FORM_URL =
+  'https://akl001publicregistration.indici.nz/patientenrollmentform' +
+  '?PracticeId=YdJokm4coZPP6UkAAbjbwQ%3D%3D&practiceID=YdJokm4coZPP6UkAAbjbwQ%3D%3D';
+
 export const REDIRECTS = [
   // ── The Clinics collection's dead detail route (8) ───────────────────────
   // The eight clinics were re-built as static pages in a /clinics/ folder and
@@ -264,6 +276,19 @@ export const REDIRECTS = [
       'DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to /services/whooping-cough, ' +
       'which answers 404 on the live site. Sent to the article for the same reason ' +
       'as /whooping-cough-test.',
+  },
+
+  // ── Our own decision, and the only one that leaves the site (1) ──────────
+  // NOT a Webflow redirect: /enrol/start is a live page there. Enrolment moved
+  // to the practice's hosted form, and this catches anyone who still arrives
+  // at the old page — from a bookmark, a search result, or the ported pages
+  // that link to it.
+  {
+    from: '/enrol/start',
+    to: ENROL_FORM_URL,
+    why:
+      'Enrolment moved to the hosted form. While this entry is here the ported ' +
+      '/enrol/start page is not built, and the Sanity enrolment switch has nothing to act on.',
   },
 ];
 

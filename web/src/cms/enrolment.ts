@@ -58,6 +58,7 @@
  * reworded the embed would otherwise leave the form in with enrolment closed
  * and nothing failing.
  */
+import { ENROL_FORM_URL } from '../../../migration-scripts/redirects.config.mjs';
 import { rich, type Doc, type Store } from '../lib/cms';
 import { Tpl } from '../lib/tpl';
 
@@ -78,6 +79,44 @@ const STYLE =
   `.enrol-closed_card>:last-child{margin-bottom:0}` +
   `@media screen and (max-width:767px){.enrol-closed{padding:40px 16px}.enrol-closed_card{padding:28px 20px}}` +
   `</style>`;
+
+/**
+ * ── /enrol: "ENROL TODAY!" GOES STRAIGHT TO THE ENROLMENT FORM ────────────
+ *
+ * ALSO A DELIBERATE DEPARTURE FROM THE LIVE SITE. Both of the page's "ENROL
+ * TODAY!" buttons pointed at /enrol/start. They now open the practice's
+ * hosted enrolment form itself, in a new tab.
+ *
+ * THESE BUTTONS DO NOT FOLLOW THE SWITCH ABOVE. They leave the site, so
+ * closing enrolment in Sanity changes /enrol/start and nothing here.
+ *
+ * /enrol/start ITSELF NOW REDIRECTS TO THE SAME FORM (redirects.config.mjs,
+ * which also holds the URL). While that entry stands the page is not built,
+ * `enrolmentBody` below is not called, and the switch does nothing at all.
+ * Remove the redirect and both come back as they were.
+ *
+ * Rewritten here rather than in `main.enrol.html` so the fragment stays the
+ * verbatim Webflow body and a re-extract cannot put the old link back. It
+ * throws unless it finds exactly the two buttons, for the same reason.
+ */
+const ENROL_FORM_HREF = (ENROL_FORM_URL as string).replaceAll('&', '&amp;');
+
+const ENROL_BUTTON = /<a href="\/enrol\/start"( class="button-large is-enrol w-button">ENROL TODAY!<\/a>)/g;
+const ENROL_BUTTONS = 2;
+
+/** The /enrol body, with its "ENROL TODAY!" buttons opening the hosted form in a new tab. */
+export function enrolButtons(main: string): string {
+  const found = main.match(ENROL_BUTTON)?.length ?? 0;
+  if (found !== ENROL_BUTTONS) {
+    throw new Error(
+      `main.enrol.html: expected ${ENROL_BUTTONS} "ENROL TODAY!" buttons linking to /enrol/start, found ${found}`,
+    );
+  }
+  return main.replace(
+    ENROL_BUTTON,
+    (_m, rest: string) => `<a href="${ENROL_FORM_HREF}" target="_blank" rel="noopener"${rest}`,
+  );
+}
 
 /** The one Site settings document, if there is one. */
 export function siteSettings(cms: Store): Doc | undefined {

@@ -7,6 +7,9 @@ date: 2026-12-10
 
 # Enrolment Switch
 
+> [!WARNING]
+> The switch currently does nothing. `/enrol/start` redirects to the practice's hosted enrolment form, so the page this switch changes is not built. The redirect is the `/enrol/start` entry in [`migration-scripts/redirects.config.mjs`](../migration-scripts/redirects.config.mjs); remove it and the page and the switch work again as described below.
+
 Online enrolment can be switched off in Sanity. While it is off, `/enrol/start` shows a message where the enrolment form was.
 
 The switch is read at build time by [`web/src/cms/enrolment.ts`](../web/src/cms/enrolment.ts), called from [`web/src/pages/[...slug].astro`](../web/src/pages/[...slug].astro).
@@ -47,5 +50,8 @@ Only `/enrol/start`, and only the form.
 - The rest of the page is unchanged. Its "Let's begin" button still scrolls down, and now arrives at the message.
 
 `/enrol` and the other enrolment pages are not affected by the switch.
+
+> [!WARNING]
+> The two "ENROL TODAY!" buttons on `/enrol` do not go to `/enrol/start`. They open the practice's hosted enrolment form directly, in a new tab, so they keep working while the switch is off. The address is `ENROL_FORM_URL` in [`migration-scripts/redirects.config.mjs`](../migration-scripts/redirects.config.mjs).
 
 For a notice that needs no build, use a pop-up; see [Pop-ups](popups.hd). A pop-up informs but does not remove the form.

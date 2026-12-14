@@ -69,3 +69,5 @@
 /whooping-cough-test /article/whooping-cough 301
 # DIFFERS FROM WEBFLOW ON PURPOSE. Webflow sends this to /services/whooping-cough, which answers 404 on the live site. Sent to the article for the same reason as /whooping-cough-test.
 /services/whooping-cough-test /article/whooping-cough 301
+# Enrolment moved to the hosted form. While this entry is here the ported /enrol/start page is not built, and the Sanity enrolment switch has nothing to act on.
+/enrol/start https://akl001publicregistration.indici.nz/patientenrollmentform?PracticeId=YdJokm4coZPP6UkAAbjbwQ%3D%3D&practiceID=YdJokm4coZPP6UkAAbjbwQ%3D%3D 301
