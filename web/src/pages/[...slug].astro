@@ -48,6 +48,9 @@
  * /enrol/start shows a message in place of its enrolment form while enrolment
  * is switched off in Sanity; see src/cms/enrolment.ts.
  *
+ * /casual gains the same hosted-form button under its intro copy and loses
+ * its embedded form section; see casualBody in src/cms/enrolment.ts.
+ *
  * `build.format: 'file'` turns `/clinics/skin` into `clinics/skin.html`, which
  * is what the live site serves and what `npm run verify` looks for. Do not
  * switch to `'directory'`: it would make every ported URL a redirect to a
@@ -57,7 +60,7 @@ import { REDIRECTS } from '../../../migration-scripts/redirects.config.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import manifest from '../data/pages.json';
 import { clinicTiles } from '../cms/clinic-tiles';
-import { enrolButtons, enrolmentBody } from '../cms/enrolment';
+import { casualBody, enrolButtons, enrolmentBody } from '../cms/enrolment';
 import { store } from '../lib/cms';
 
 export function getStaticPaths() {
@@ -82,7 +85,7 @@ export function getStaticPaths() {
 const { slug } = Astro.props as { slug: string };
 
 const fragments = import.meta.glob<string>(
-  '../html/{main.{staff,contact,services,home,enrol,enrol__start},nav}.html',
+  '../html/{main.{staff,contact,services,home,enrol,enrol__start,casual},nav}.html',
   {
     query: '?raw',
     import: 'default',
@@ -191,6 +194,11 @@ if (slug === 'enrol') {
   const main = fragments['../html/main.enrol.html'];
   if (main === undefined) throw new Error('missing fragment main.enrol.html');
   body = enrolButtons(main);
+}
+if (slug === 'casual') {
+  const main = fragments['../html/main.casual.html'];
+  if (main === undefined) throw new Error('missing fragment main.casual.html');
+  body = casualBody(main);
 }
 if (slug === 'enrol__start') {
   const main = fragments['../html/main.enrol__start.html'];

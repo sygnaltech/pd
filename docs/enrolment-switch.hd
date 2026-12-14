@@ -54,4 +54,7 @@ Only `/enrol/start`, and only the form.
 > [!WARNING]
 > The two "ENROL TODAY!" buttons on `/enrol` do not go to `/enrol/start`. They open the practice's hosted enrolment form directly, in a new tab, so they keep working while the switch is off. The address is `ENROL_FORM_URL` in [`migration-scripts/redirects.config.mjs`](../migration-scripts/redirects.config.mjs).
 
+> [!NOTE]
+> `/casual` carries the same "ENROL TODAY!" button, directly under its intro copy, opening the same hosted form in a new tab. The section below the intro that held the page's embedded form is removed from the built page. Neither follows the switch. The embedded form is still in the page fragment: to bring it back, stop calling `casualBody` for the page in [`web/src/pages/[...slug].astro`](../web/src/pages/[...slug].astro).
+
 For a notice that needs no build, use a pop-up; see [Pop-ups](popups.hd). A pop-up informs but does not remove the form.

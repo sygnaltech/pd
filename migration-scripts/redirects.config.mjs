@@ -54,8 +54,8 @@
  */
 /**
  * The practice's hosted enrolment form, on its patient-management system. The
- * /enrol/start redirect below and the "ENROL TODAY!" buttons on /enrol (see
- * web/src/cms/enrolment.ts) both read it from here.
+ * /enrol/start redirect below and the "ENROL TODAY!" buttons on /enrol and
+ * /casual (see web/src/cms/enrolment.ts) all read it from here.
  */
 export const ENROL_FORM_URL =
   'https://akl001publicregistration.indici.nz/patientenrollmentform' +

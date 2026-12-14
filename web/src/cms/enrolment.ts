@@ -118,6 +118,52 @@ export function enrolButtons(main: string): string {
   );
 }
 
+/**
+ * ── /casual: THE SAME BUTTON, AND NO EMBEDDED FORM ────────────────────────
+ *
+ * ALSO A DELIBERATE DEPARTURE FROM THE LIVE SITE. Casual registration moved
+ * to the same hosted form as enrolment, so the page changes in two places:
+ *
+ *   the button   the "ENROL TODAY!" button /enrol carries, same markup and
+ *                same address, placed directly under the intro copy
+ *   the form     the whole `#form` section below the intro, which held the
+ *                old embedded form, is removed: the iframe, both of its
+ *                scripts and the section's wrapper
+ *
+ * The form is REMOVED, NOT HIDDEN, for the reason given at the top of this
+ * file: a hidden form still loads and can still be submitted.
+ *
+ * To bring the embedded form back, stop calling `casualBody` for the page in
+ * [...slug].astro. The fragment still holds it.
+ *
+ * Like the /enrol buttons, this one does not follow the Sanity switch.
+ *
+ * Both patterns throw when they stop matching, so a re-extract cannot ship
+ * the page without its button or with the old form back in.
+ */
+const CASUAL_INTRO_END =
+  /(<div class="about-intro-content"><div class="rtb-white w-richtext">(?:(?!<div\b)[\s\S])*?<\/div>)(?=<\/div><\/div><\/div><\/article>)/;
+
+const CASUAL_FORM =
+  /<div id="form"><div class="w-embed w-iframe w-script"><iframe\b[\s\S]*?<\/iframe>[\s\S]*?<\/script><\/div><\/div>(?=<div class="section-clinics">)/;
+
+const CASUAL_BUTTON =
+  `<a href="${ENROL_FORM_HREF}" target="_blank" rel="noopener" ` +
+  `class="button-large is-enrol w-button">ENROL TODAY!</a>`;
+
+/** The /casual body: the hosted-form button under the intro copy, and no embedded form. */
+export function casualBody(main: string): string {
+  if (!CASUAL_INTRO_END.test(main)) {
+    throw new Error('main.casual.html: the intro copy the button goes under was not found');
+  }
+  if (!CASUAL_FORM.test(main)) {
+    throw new Error('main.casual.html: the embedded form section was not found');
+  }
+  return main
+    .replace(CASUAL_INTRO_END, (_m, intro: string) => intro + CASUAL_BUTTON)
+    .replace(CASUAL_FORM, '');
+}
+
 /** The one Site settings document, if there is one. */
 export function siteSettings(cms: Store): Doc | undefined {
   const all = cms.of('siteSettings');
